@@ -10,7 +10,7 @@ The [UHD catalogue](https://www.uhd.edu/academics/sciences/mathematics-statistic
 
 Take a central triangle and $m\ge1$ outer triangles, all disjoint. In each triangle designate one connector. Join each outer connector to the central connector, adding no other edges. The graph is connected and all new edges are bridges. Thus every vertex lies in exactly one triangle, so the denominator is (3$m+1$).
 
-Every triangle requires at least two vertices in any 2-dominating set. If both nonconnectors of a triangle are selected, this is immediate. Otherwise an omitted nonconnector has only its two neighbors within the triangle, so both must be selected. Conversely, choosing any two vertices in each triangle 2-dominates the whole graph. Hence (gamma_2=2$m+1$); there are exactly $3^{m+1}$ minimum sets.
+Every triangle requires at least two vertices in any 2-dominating set. If both nonconnectors of a triangle are selected, this is immediate. Otherwise an omitted nonconnector has only its two neighbors within the triangle, so both must be selected. Conversely, choosing any two vertices in each triangle 2-dominates the whole graph. Hence $\gamma_2=2(m+1)$; there are exactly $3^{m+1}$ minimum sets.
 
 The four transmission values are:
 
@@ -23,7 +23,7 @@ The four transmission values are:
 
 Each vertex contributes 2 within its own triangle. For an outer nonconnector the distances to the central triangle are (2,3,3) and to any other outer triangle (3,4,4). For an outer connector the corresponding lists are (1,2,2) and (2,3,3). From a central connector or nonconnector the respective lists to an outer triangle are (1,2,2) or (2,3,3). For $m\ge1$, the maximum is $11m-1$.
 
-Thus the claimed right-hand side is (lfloor11-12/$m+1$floor). For $m=4$ it equals 8 and (gamma_2=10). For $m\ge5$ it is at most 10 and $gamma_2\ge12$. The difference of the left and right sides is unbounded as $m$ increases.
+Thus the claimed right-hand side is $\lfloor11-12/(m+1)\rfloor$. For $m=4$ it equals 8 and $\gamma_2=10$. For $m\ge5$ it is at most 10 and $\gamma_2\ge12$. The difference of the left and right sides is unbounded as $m$ increases.
 
 ## Prior work and verification
 
