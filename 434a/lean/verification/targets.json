@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "targets": [
+    {
+      "id": "434a",
+      "kind": "conjecture",
+      "module": "Wowii.Proofs.C434a",
+      "theorem": "Wowii.Proofs.C434a.verified",
+      "spec_module": "Wowii.Spec.C434a",
+      "statement": "Wowii.Spec.C434a.statement",
+      "spec_sha256": "7f1d18d4633d4c0b8104b1c8d8c444ea246537f659a81061bf8bd506a6f13f26",
+      "source_review": "verification/source/434a.md"
+    },
+    {
+      "id": "434a-independent-max",
+      "kind": "supplement",
+      "module": "Wowii.Proofs.C434a",
+      "theorem": "Wowii.Proofs.C434a.verified_independent_max",
+      "spec_module": "Wowii.Spec.C434a",
+      "statement": "Wowii.Spec.C434a.independentMaxStatement",
+      "spec_sha256": "7f1d18d4633d4c0b8104b1c8d8c444ea246537f659a81061bf8bd506a6f13f26",
+      "source_review": "verification/source/434a.md"
+    },
+    {
+      "id": "434a-pure-two-low",
+      "kind": "supplement",
+      "module": "Wowii.Proofs.C434a",
+      "theorem": "Wowii.Proofs.C434a.verified_pure_two_low",
+      "spec_module": "Wowii.Spec.C434a",
+      "statement": "Wowii.Spec.C434a.pureTwoLowStatement",
+      "spec_sha256": "7f1d18d4633d4c0b8104b1c8d8c444ea246537f659a81061bf8bd506a6f13f26",
+      "source_review": "verification/source/434a.md"
+    },
+    {
+      "id": "434a-all-graphs",
+      "kind": "supplement",
+      "module": "Wowii.Proofs.C434a",
+      "theorem": "Wowii.Proofs.C434a.verified_all_graphs",
+      "spec_module": "Wowii.Spec.C434a",
+      "statement": "Wowii.Spec.C434a.allGraphsStatement",
+      "spec_sha256": "7f1d18d4633d4c0b8104b1c8d8c444ea246537f659a81061bf8bd506a6f13f26",
+      "source_review": "verification/source/434a.md"
+    }
+  ]
+}

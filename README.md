@@ -17,6 +17,7 @@ This repository is an archive for independently reviewed solutions to graph-theo
 | 381 | Independent Lean verification of an [earlier proved result](381/PRIOR-WORK.md); complete original tree domain | [English](381/en.md) · [中文](381/zh.md) | [Lean source](381/lean/Wowii/Proofs/C381.lean) · [Verification record](381/VERIFICATION.md) |
 | 401b | Earlier star-of-triangles counterexample, independently verified in Lean | [English](401b/en.md) · [中文](401b/zh.md) | [Lean](401b/lean/Wowii/Proofs/C401b.lean) · [Audit](401b/VERIFICATION.md) |
 | 432b | Proved: independent domination, distance parity, and a companion matching bound | [English](432b/en.md) · [中文](432b/zh.md) | [Lean source](432b/lean/Wowii/Proofs/C432b.lean) · [Verification record](432b/VERIFICATION.md) |
+| 434a | Proved and generalized: independent domination via complement degeneracy | [English](434a/en.md) · [中文](434a/zh.md) | [Lean](434a/lean/Wowii/Proofs/C434a.lean) · [Audit](434a/VERIFICATION.md) |
 | 446 | Independent Lean verification of Dubey’s earlier proof, with a general k-independence bound | [English](446/en.md) · [中文](446/zh.md) | [Lean](446/lean/Wowii/Proofs/C446.lean) · [Audit](446/VERIFICATION.md) |
 
 Each future entry will identify the exact official conjecture and scope, cite prior work, include self-contained English and Chinese proof notes (or an explicit counterexample), and provide a Lean formalization with reproducible verification information. Only results that pass full statement and axiom checks will be listed. Corrections, if needed, will be documented explicitly.
