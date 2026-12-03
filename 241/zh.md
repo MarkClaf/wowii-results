@@ -24,3 +24,7 @@ $$\gamma_t(G)\ge c(G[N[S]])+1.$$
 ## 形式化验证
 
 [Lean 源码](lean/Wowii/Proofs/C241.lean)与[审计记录](VERIFICATION.md)包含原题、去掉取整的版本及一般图加一界。上面的取等构造为数学证明，并非额外的 Lean 审计目标。AI 参与了复核、形式化和整理。
+
+## 先行工作补记
+
+[Gemini 4 Argon 的公开笔记](https://extremal-combinatorics-lab-650ebf.gitlab.io/)在第 241 号的树情形也给出了同一个分量论证：每个闭邻域分量至少取一个支配点，若恰好各取一个，则它们构成独立集，不可能是全支配集。这里另明确写出任意图版本、取等例和 Lean 审计，不主张首次给出树情形的这一证法。

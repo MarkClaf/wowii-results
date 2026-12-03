@@ -25,3 +25,7 @@ The distance between two centers of a tree is at most one. Indeed, let $x,y$ be 
 ## Formal verification
 
 See [Lean source](lean/Wowii/Proofs/C241.lean) and the [verification record](VERIFICATION.md) for all three audited declarations. The sharpness example above is a mathematical argument, not an additional Lean target. AI assisted with review, formalization and writing.
+
+## Additional prior-work note
+
+[Gemini 4 Argon’s public notebook](https://extremal-combinatorics-lab-650ebf.gitlab.io/) gives the same component argument for the tree case of 241: one chosen vertex in each closed-neighborhood component would form an independent set, which cannot be total dominating. This note separately states the arbitrary-graph version, its equality example and the Lean audit. We do not claim priority for the tree argument.
