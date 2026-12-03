@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "targets": [
+    {
+      "id": "446",
+      "kind": "conjecture",
+      "module": "Wowii.Proofs.C446",
+      "theorem": "Wowii.Proofs.C446.verified",
+      "spec_module": "Wowii.Spec.C446",
+      "statement": "Wowii.Spec.C446.statement",
+      "spec_sha256": "0636612cd863c9fcea6bd18a383b107305945b59d46b9f0bcf1ea9d00d76980e",
+      "source_review": "verification/source/446.md"
+    },
+    {
+      "id": "446-general",
+      "kind": "conjecture",
+      "module": "Wowii.Proofs.C446",
+      "theorem": "Wowii.Proofs.C446.verified_strong",
+      "spec_module": "Wowii.Spec.C446",
+      "statement": "Wowii.Spec.C446.strongStatement",
+      "spec_sha256": "0636612cd863c9fcea6bd18a383b107305945b59d46b9f0bcf1ea9d00d76980e",
+      "source_review": "verification/source/446.md"
+    },
+    {
+      "id": "446-unrestricted",
+      "kind": "conjecture",
+      "module": "Wowii.Proofs.C446",
+      "theorem": "Wowii.Proofs.C446.verified_unrestricted",
+      "spec_module": "Wowii.Spec.C446",
+      "statement": "Wowii.Spec.C446.unrestrictedStatement",
+      "spec_sha256": "0636612cd863c9fcea6bd18a383b107305945b59d46b9f0bcf1ea9d00d76980e",
+      "source_review": "verification/source/446.md"
+    }
+  ]
+}
