@@ -6,6 +6,7 @@ This repository is an archive for independently reviewed solutions to graph-theo
 
 | Conjecture | Result | Papers | Lean and verification |
 | --- | --- | --- | --- |
+| 321 | Proved: average eccentricity, maximum transmission, and well-total-domination | [English](321/en.md) · [中文](321/zh.md) | [Lean source](321/lean/Wowii/Proofs/C321.lean) · [Verification record](321/VERIFICATION.md) |
 | 381 | Independent Lean verification of an [earlier proved result](381/PRIOR-WORK.md); complete original tree domain | [English](381/en.md) · [中文](381/zh.md) | [Lean source](381/lean/Wowii/Proofs/C381.lean) · [Verification record](381/VERIFICATION.md) |
 
 Each future entry will identify the exact official conjecture and scope, cite prior work, include self-contained English and Chinese proof notes (or an explicit counterexample), and provide a Lean formalization with reproducible verification information. Only results that pass full statement and axiom checks will be listed. Corrections, if needed, will be documented explicitly.

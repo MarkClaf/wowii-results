@@ -1,5 +1,5 @@
 # Licenses
 
-- The original English and Chinese manuscript text in `381/en.md` and `381/zh.md` is available under [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/legalcode.en), to the extent licensable. For attribution, identify the paper title and link to this repository; indicate changes.
-- The original Lean package and verification tooling under `381/lean/` are available under [Apache License 2.0](381/lean/LICENSE), to the extent licensable. Imported dependencies remain under their respective upstream licenses.
+- The original English and Chinese manuscript text in `321/en.md`, `321/zh.md`, `381/en.md`, and `381/zh.md` is available under [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/legalcode.en), to the extent licensable. For attribution, identify the paper title and link to this repository; indicate changes.
+- The original Lean package and verification tooling under `321/lean/` and `381/lean/` are available under [Apache License 2.0](381/lean/LICENSE), to the extent licensable. Imported dependencies remain under their respective upstream licenses.
 - This notice makes no claim to ownership of mathematical facts, quoted third-party material, the original conjecture catalogue, or its authors' work. Attribution and AI contribution disclosures are in the papers.
