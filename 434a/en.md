@@ -27,3 +27,7 @@ The requested inequality follows immediately from $i(G)\le r+1$ if $r$ is even o
 [Argon Lab's public overview](https://extremal-combinatorics-lab-650ebf.gitlab.io/) lists the conjecture as proved. Its stated intermediate claim that $H$ must be an $r$-tree with independent minimum-degree vertices does not follow. For example, take $H$ to be the union of triangles $012$, $234$, and $456$. Its degeneracy is two and all maximal cliques have size three; vertices 0 and 1 are adjacent degree-two vertices, and $H$ has a cut vertex, unlike a 2-tree. Its complement is connected, so the example is in scope. The deletion lemma above requires only the existence of one nonadjacent pair. This is not a claim of priority.
 
 Mark Claf supplied the deletion proof outline. AI assisted in review, formalization, and exposition. See the [Lean package](lean) and [four-target audit](VERIFICATION.md).
+
+## Joint extension
+
+[The unified 434a–434b theorem](../434b/en.md) strengthens the independent-maximum condition to the existence of one isolated vertex of $G[M]$, and was audited with this unchanged module.
