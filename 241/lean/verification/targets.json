@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "targets": [
+    {
+      "id": "241",
+      "kind": "conjecture",
+      "module": "Wowii.Proofs.C241",
+      "theorem": "Wowii.Proofs.C241.verified",
+      "spec_module": "Wowii.Spec.C241",
+      "statement": "Wowii.Spec.C241.statement",
+      "spec_sha256": "ea127ad1b059cdba7ff1c26ec52d19b39be26a72099768fc38aaf82dae86186f",
+      "source_review": "verification/source/241.md"
+    },
+    {
+      "id": "241-general",
+      "kind": "supplement",
+      "module": "Wowii.Proofs.C241",
+      "theorem": "Wowii.Proofs.C241.verified_strong",
+      "spec_module": "Wowii.Spec.C241",
+      "statement": "Wowii.Spec.C241.strongStatement",
+      "spec_sha256": "ea127ad1b059cdba7ff1c26ec52d19b39be26a72099768fc38aaf82dae86186f",
+      "source_review": "verification/source/241.md"
+    },
+    {
+      "id": "241-rational",
+      "kind": "supplement",
+      "module": "Wowii.Proofs.C241",
+      "theorem": "Wowii.Proofs.C241.verified_rational",
+      "spec_module": "Wowii.Spec.C241",
+      "statement": "Wowii.Spec.C241.rationalStatement",
+      "spec_sha256": "ea127ad1b059cdba7ff1c26ec52d19b39be26a72099768fc38aaf82dae86186f",
+      "source_review": "verification/source/241.md"
+    }
+  ]
+}

@@ -7,6 +7,7 @@ This repository is an archive for independently reviewed solutions to graph-theo
 | Conjecture | Result | Papers | Lean and verification |
 | --- | --- | --- | --- |
 | 157 | Independent Lean verification of [Afrasyab’s earlier proved result](157/PRIOR-WORK.md); sharp constructions for all positive radial edge counts | [English](157/en.md) · [中文](157/zh.md) | [Lean source](157/lean/Wowii/Proofs/C157.lean) · [Verification record](157/VERIFICATION.md) |
+| 241 | Known for trees; verified general closed-neighborhood bound and an unfloored result | [English](241/en.md) · [中文](241/zh.md) | [Lean](241/lean/Wowii/Proofs/C241.lean) · [Audit](241/VERIFICATION.md) |
 | 321 | Proved: average eccentricity, maximum transmission, and well-total-domination | [English](321/en.md) · [中文](321/zh.md) | [Lean source](321/lean/Wowii/Proofs/C321.lean) · [Verification record](321/VERIFICATION.md) |
 | 342 | Known result, independently verified: isolated supports and annihilation number | [English](342/en.md) · [中文](342/zh.md) | [Lean](342-344/lean/Wowii/Proofs/C342344.lean) · [Audit](342/VERIFICATION.md) |
 | 344 | Known result, independently verified: support-and-leaf components | [English](344/en.md) · [中文](344/zh.md) | [Lean](342-344/lean/Wowii/Proofs/C342344.lean) · [Audit](344/VERIFICATION.md) |
