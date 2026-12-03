@@ -8,7 +8,7 @@ Let $G$ be a finite simple connected graph. Let $L_s(G)$ be the greatest number 
 
 $$L_s(G)\ \ge\ f_1(G)+\sqrt{2m}.$$
 
-Maximum-leaf spanning trees are a classical subject; see Kleitman and West [2] for a different type of lower bound. The UHD entry dated 8 August 2005 was marked Open on the source reviewed for this note and listed no solution. A targeted search for the identifier, statement, and related submissions did not locate a matching public solution. We make no claim of priority or official acceptance.
+Maximum-leaf spanning trees are a classical subject; see Kleitman and West [2] for a different type of lower bound. The [live UHD commentary](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/files/comments.json) records that Koyar Afrasyab submitted [a complete proof](https://github.com/KAVentures/Graffiti.pc.c179/blob/main/conjectures/c157/paper/paper.tex) on 25 November 2026; the 27 November note says it was awaiting review. The manuscript already gives the same BFS argument, the binomial bound, and its inverse integer bound, with sharp examples at triangular edge counts. Our later work independently formalizes the original result in Lean and gives a construction attaining the integer bound at every positive edge count, as described below. The first version of this note missed the earlier manuscript. We make no priority or official-acceptance claim. See [the correction](PRIOR-WORK.md).
 
 ## Proof 1: a BFS spanning tree
 

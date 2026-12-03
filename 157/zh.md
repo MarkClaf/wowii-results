@@ -8,7 +8,7 @@
 
 $$L_s(G)\ \ge\ f_1(G)+\sqrt{2m}.$$
 
-最大叶数生成树是经典研究问题；Kleitman 与 West [2] 给出了另一类下界。所查的 UHD 条目于 2005 年 8 月 8 日公布，仍标为 Open，未在条目中列出解答。按题号、原命题和相关提交做定向检索，未找到匹配的公开解答。本文不宣称首证或官方采纳。
+最大叶数生成树是经典研究问题；Kleitman 与 West [2] 给出了另一类下界。[UHD 实时评论](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/files/comments.json)记载，Koyar Afrasyab 于 2026 年 11 月 25 日提交了[完整证明](https://github.com/KAVentures/Graffiti.pc.c179/blob/main/conjectures/c157/paper/paper.tex)，11 月 27 日的评论注明尚待审阅。原稿已给出同一 BFS 论证、二项式界及其整数反解，并构造了径向边数为三角数时的紧例。我们后来独立完成了原命题的 Lean 验证，并在下文给出适用于每个正径向边数的紧例构造。本文初版漏查了该原稿，现予勘误；不宣称首证或官方采纳。见[先行工作勘误](PRIOR-WORK.md)。
 
 ## 证明一：BFS 生成树
 
