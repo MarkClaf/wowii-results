@@ -8,6 +8,7 @@ This repository is an archive for independently reviewed solutions to graph-theo
 | --- | --- | --- | --- |
 | 157 | Independent Lean verification of [Afrasyab’s earlier proved result](157/PRIOR-WORK.md); sharp constructions for all positive radial edge counts | [English](157/en.md) · [中文](157/zh.md) | [Lean source](157/lean/Wowii/Proofs/C157.lean) · [Verification record](157/VERIFICATION.md) |
 | 241 | Known for trees; verified general closed-neighborhood bound and an unfloored result | [English](241/en.md) · [中文](241/zh.md) | [Lean](241/lean/Wowii/Proofs/C241.lean) · [Audit](241/VERIFICATION.md) |
+| 304 | Defined-domain proof and triangle refutation under zero-empty convention | [English](304/en.md) · [中文](304/zh.md) | [Lean](304/lean/Wowii/Proofs/C304.lean) · [Audit](304/VERIFICATION.md) |
 | 305 | True on defined domain; triangle refutes zero-empty convention; stronger at diameter two | [English](305/en.md) · [中文](305/zh.md) | [Lean](305/lean/Wowii/Proofs/C305.lean) · [Audit](305/VERIFICATION.md) |
 | 321 | Proved: average eccentricity, maximum transmission, and well-total-domination | [English](321/en.md) · [中文](321/zh.md) | [Lean source](321/lean/Wowii/Proofs/C321.lean) · [Verification record](321/VERIFICATION.md) |
 | 323 | Proved and formalized: every total dominating set contains a pair | [English](323/en.md) · [中文](323/zh.md) | [Lean](323/lean/Wowii/Proofs/C323.lean) · [Audit](323/VERIFICATION.md) |

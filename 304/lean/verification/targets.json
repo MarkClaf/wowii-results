@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "targets": [
+    {
+      "id": "305",
+      "kind": "conjecture",
+      "module": "Wowii.Proofs.C305",
+      "theorem": "Wowii.Proofs.C305.verified",
+      "spec_module": "Wowii.Spec.C305",
+      "statement": "Wowii.Spec.C305.meaningfulStatement",
+      "spec_sha256": "9dc57eb84ce7c6811cdada954f8d8f458f1f51744795a22c1ddf733da5dd7257",
+      "source_review": "verification/source/305.md"
+    },
+    {
+      "id": "305-strong",
+      "kind": "supplement",
+      "module": "Wowii.Proofs.C305",
+      "theorem": "Wowii.Proofs.C305.verified_strong",
+      "spec_module": "Wowii.Spec.C305",
+      "statement": "Wowii.Spec.C305.strongStatement",
+      "spec_sha256": "9dc57eb84ce7c6811cdada954f8d8f458f1f51744795a22c1ddf733da5dd7257",
+      "source_review": "verification/source/305.md"
+    },
+    {
+      "id": "305-classic",
+      "kind": "supplement",
+      "module": "Wowii.Proofs.C305",
+      "theorem": "Wowii.Proofs.C305.verified_classic",
+      "spec_module": "Wowii.Spec.C305",
+      "statement": "Wowii.Spec.C305.classicStatement",
+      "spec_sha256": "9dc57eb84ce7c6811cdada954f8d8f458f1f51744795a22c1ddf733da5dd7257",
+      "source_review": "verification/source/305.md"
+    },
+    {
+      "id": "305-zero",
+      "kind": "counterexample",
+      "module": "Wowii.Proofs.C305",
+      "theorem": "Wowii.Proofs.C305.verified_zero_refutation",
+      "spec_module": "Wowii.Spec.C305",
+      "statement": "Wowii.Spec.C305.zeroConventionRefutation",
+      "spec_sha256": "9dc57eb84ce7c6811cdada954f8d8f458f1f51744795a22c1ddf733da5dd7257",
+      "source_review": "verification/source/305.md"
+    },
+    {
+      "id": "304",
+      "kind": "conjecture",
+      "module": "Wowii.Proofs.C304",
+      "theorem": "Wowii.Proofs.C304.verified",
+      "spec_module": "Wowii.Spec.C304",
+      "statement": "Wowii.Spec.C304.meaningfulStatement",
+      "spec_sha256": "c6a6eac075674898af0defc3bf4aefea74aad4a8768862ddfe06e5f0cf466d5d",
+      "source_review": "verification/source/304.md"
+    },
+    {
+      "id": "304-short",
+      "kind": "supplement",
+      "module": "Wowii.Proofs.C304",
+      "theorem": "Wowii.Proofs.C304.verified_short",
+      "spec_module": "Wowii.Spec.C304",
+      "statement": "Wowii.Spec.C304.shortDistanceStatement",
+      "spec_sha256": "c6a6eac075674898af0defc3bf4aefea74aad4a8768862ddfe06e5f0cf466d5d",
+      "source_review": "verification/source/304.md"
+    },
+    {
+      "id": "304-zero",
+      "kind": "counterexample",
+      "module": "Wowii.Proofs.C304",
+      "theorem": "Wowii.Proofs.C304.verified_zero_refutation",
+      "spec_module": "Wowii.Spec.C304",
+      "statement": "Wowii.Spec.C304.zeroConventionRefutation",
+      "spec_sha256": "c6a6eac075674898af0defc3bf4aefea74aad4a8768862ddfe06e5f0cf466d5d",
+      "source_review": "verification/source/304.md"
+    }
+  ]
+}
