@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "targets": [
+    {
+      "id": "323",
+      "kind": "conjecture",
+      "module": "Wowii.Proofs.C323",
+      "theorem": "Wowii.Proofs.C323.verified",
+      "spec_module": "Wowii.Spec.C323",
+      "statement": "Wowii.Spec.C323.statement",
+      "spec_sha256": "1f46aa826e648d57265d203b07f8f976610d5134efd241617b2375cdc9851b20",
+      "source_review": "verification/source/323.md"
+    },
+    {
+      "id": "323-strong",
+      "kind": "supplement",
+      "module": "Wowii.Proofs.C323",
+      "theorem": "Wowii.Proofs.C323.verified_strong",
+      "spec_module": "Wowii.Spec.C323",
+      "statement": "Wowii.Spec.C323.strongStatement",
+      "spec_sha256": "1f46aa826e648d57265d203b07f8f976610d5134efd241617b2375cdc9851b20",
+      "source_review": "verification/source/323.md"
+    }
+  ]
+}
