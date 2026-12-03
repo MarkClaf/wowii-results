@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "targets": [
+    {
+      "id": "401b",
+      "kind": "conjecture",
+      "module": "Wowii.Proofs.C401b",
+      "theorem": "Wowii.Proofs.C401b.counterexample",
+      "spec_module": "Wowii.Spec.C401b",
+      "statement": "Wowii.Spec.C401b.refutation",
+      "spec_sha256": "24aaef11931242337d00f9bb2f7a3f5ccc43778bc12ddc4f21d807e222c483eb",
+      "source_review": "verification/source/401b.md"
+    }
+  ]
+}
