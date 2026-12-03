@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "targets": [
+    {
+      "id": "369",
+      "kind": "counterexample",
+      "module": "Wowii.Proofs.C369",
+      "theorem": "Wowii.Proofs.C369.verified_refutation",
+      "spec_module": "Wowii.Spec.C369",
+      "statement": "Wowii.Spec.C369.refutation",
+      "spec_sha256": "64142e5bcbd7140079b8fb2856844fa34eb204c507715dfff8932eb0acbba9d0",
+      "source_review": "verification/source/369.md"
+    },
+    {
+      "id": "369-witness31",
+      "kind": "supplement",
+      "module": "Wowii.Proofs.C369",
+      "theorem": "Wowii.Proofs.C369.verified_certificate31",
+      "spec_module": "Wowii.Spec.C369",
+      "statement": "Wowii.Spec.C369.certificate31",
+      "spec_sha256": "64142e5bcbd7140079b8fb2856844fa34eb204c507715dfff8932eb0acbba9d0",
+      "source_review": "verification/source/369.md"
+    },
+    {
+      "id": "369-witness29",
+      "kind": "supplement",
+      "module": "Wowii.Proofs.C369",
+      "theorem": "Wowii.Proofs.C369.verified_certificate29",
+      "spec_module": "Wowii.Spec.C369",
+      "statement": "Wowii.Spec.C369.certificate29",
+      "spec_sha256": "64142e5bcbd7140079b8fb2856844fa34eb204c507715dfff8932eb0acbba9d0",
+      "source_review": "verification/source/369.md"
+    }
+  ]
+}
