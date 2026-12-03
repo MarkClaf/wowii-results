@@ -6,6 +6,7 @@ This repository is an archive for independently reviewed solutions to graph-theo
 
 | Conjecture | Result | Papers | Lean and verification |
 | --- | --- | --- | --- |
+| 157 | Proved: radial edges give a sharp binomial lower bound on spanning-tree leaves | [English](157/en.md) · [中文](157/zh.md) | [Lean source](157/lean/Wowii/Proofs/C157.lean) · [Verification record](157/VERIFICATION.md) |
 | 321 | Proved: average eccentricity, maximum transmission, and well-total-domination | [English](321/en.md) · [中文](321/zh.md) | [Lean source](321/lean/Wowii/Proofs/C321.lean) · [Verification record](321/VERIFICATION.md) |
 | 381 | Independent Lean verification of an [earlier proved result](381/PRIOR-WORK.md); complete original tree domain | [English](381/en.md) · [中文](381/zh.md) | [Lean source](381/lean/Wowii/Proofs/C381.lean) · [Verification record](381/VERIFICATION.md) |
 

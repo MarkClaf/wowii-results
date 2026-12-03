@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "targets": [
+    {
+      "id": "157",
+      "kind": "conjecture",
+      "module": "Wowii.Proofs.C157",
+      "theorem": "Wowii.Proofs.C157.verified",
+      "spec_module": "Wowii.Spec.C157",
+      "statement": "Wowii.Spec.C157.statement",
+      "spec_sha256": "b9ae685f263bfa9542157f3c02b94e65cc35beed355f32fb5121bd3a17197b44",
+      "source_review": "verification/source/157.md"
+    }
+  ]
+}
