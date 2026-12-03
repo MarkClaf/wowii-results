@@ -12,6 +12,7 @@ This repository is an archive for independently reviewed solutions to graph-theo
 | 344 | Known result, independently verified: support-and-leaf components | [English](344/en.md) · [中文](344/zh.md) | [Lean](342-344/lean/Wowii/Proofs/C342344.lean) · [Audit](344/VERIFICATION.md) |
 | 356 | Proved: sharp coefficient 2 between total domination and average leaf distance | [English](356/en.md) · [中文](356/zh.md) | [Lean source](356/lean/Wowii/Proofs/C356.lean) · [Verification record](356/VERIFICATION.md) |
 | 381 | Independent Lean verification of an [earlier proved result](381/PRIOR-WORK.md); complete original tree domain | [English](381/en.md) · [中文](381/zh.md) | [Lean source](381/lean/Wowii/Proofs/C381.lean) · [Verification record](381/VERIFICATION.md) |
+| 432b | Proved: independent domination, distance parity, and a companion matching bound | [English](432b/en.md) · [中文](432b/zh.md) | [Lean source](432b/lean/Wowii/Proofs/C432b.lean) · [Verification record](432b/VERIFICATION.md) |
 
 Each future entry will identify the exact official conjecture and scope, cite prior work, include self-contained English and Chinese proof notes (or an explicit counterexample), and provide a Lean formalization with reproducible verification information. Only results that pass full statement and axiom checks will be listed. Corrections, if needed, will be documented explicitly.
 

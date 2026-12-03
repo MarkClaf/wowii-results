@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "targets": [
+    {
+      "id": "432b",
+      "kind": "conjecture",
+      "module": "Wowii.Proofs.C432b",
+      "theorem": "Wowii.Proofs.C432b.verified",
+      "spec_module": "Wowii.Spec.C432b",
+      "statement": "Wowii.Spec.C432b.statement",
+      "spec_sha256": "6929bf7cb7a41d1486c53d89843054861e64a9c3714351594a00126bbfb59ffd",
+      "source_review": "verification/source/432b.md"
+    },
+    {
+      "id": "432b-matching",
+      "kind": "conjecture",
+      "module": "Wowii.Proofs.C432b",
+      "theorem": "Wowii.Proofs.C432b.verified_matching",
+      "spec_module": "Wowii.Spec.C432b",
+      "statement": "Wowii.Spec.C432b.matchingStatement",
+      "spec_sha256": "6929bf7cb7a41d1486c53d89843054861e64a9c3714351594a00126bbfb59ffd",
+      "source_review": "verification/source/432b.md"
+    }
+  ]
+}
