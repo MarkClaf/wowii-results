@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "targets": [
+    {
+      "id": "111",
+      "kind": "conjecture",
+      "module": "Wowii.Proofs.C111",
+      "theorem": "Wowii.Proofs.C111.verified",
+      "spec_module": "Wowii.Spec.C111",
+      "statement": "Wowii.Spec.C111.statement",
+      "spec_sha256": "2ea3c196500cbe43340f8c8c35947d51f4d01264b7441fa5888e23d720f7e098",
+      "source_review": "verification/source/111.md"
+    },
+    {
+      "id": "111-strong",
+      "kind": "conjecture",
+      "module": "Wowii.Proofs.C111",
+      "theorem": "Wowii.Proofs.C111.verified_strong",
+      "spec_module": "Wowii.Spec.C111",
+      "statement": "Wowii.Spec.C111.strongStatement",
+      "spec_sha256": "2ea3c196500cbe43340f8c8c35947d51f4d01264b7441fa5888e23d720f7e098",
+      "source_review": "verification/source/111.md"
+    },
+    {
+      "id": "111-sharp",
+      "kind": "conjecture",
+      "module": "Wowii.Proofs.C111",
+      "theorem": "Wowii.Proofs.C111.sharpness",
+      "spec_module": "Wowii.Spec.C111",
+      "statement": "Wowii.Spec.C111.sharpStatement",
+      "spec_sha256": "2ea3c196500cbe43340f8c8c35947d51f4d01264b7441fa5888e23d720f7e098",
+      "source_review": "verification/source/111.md"
+    }
+  ]
+}

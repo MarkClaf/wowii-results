@@ -1,9 +1,10 @@
 # Prior-work and overlap audit / 先行工作与重复审查
 
-Checked 3 December 2026 UTC. The 16 catalogue entries are not 16 priority claims or 16 independent proof techniques. This audit distinguishes the original statement from the proof, witness, strengthening, and reproducible Lean work.
+Checked 3 December 2026 UTC. The 17 catalogue entries are not 16 priority claims or 16 independent proof techniques. This audit distinguishes the original statement from the proof, witness, strengthening, and reproducible Lean work.
 
 | WOWII | Other public work | What this repository retains |
 | --- | --- | --- |
+| [111](111/en.md) | No earlier complete matching proof located in the public sources checked. | Exact statement, sharp stronger bound, and equality construction for each independence number. |
 | [157](157/PRIOR-WORK.md) | Afrasyab proved the exact result with the same BFS last-layer argument and integer bound. | Later Lean verification and sharp examples for every positive radial edge count. |
 | [241](241/en.md) | Gebendorfer's stronger tree bound implies the original; [Argon Lab](https://extremal-combinatorics-lab-650ebf.gitlab.io/) also gives the same tree component argument. | Separate arbitrary-graph lower bound and Lean verification. |
 | [304](304/en.md) | [Argon Lab](https://extremal-combinatorics-lab-650ebf.gitlab.io/) claims the bound and describes a related clique decomposition; the inspected overview does not supply the full case analysis. | Proof on the defined domain, diameter-two case, and refutation under the zero convention for the empty maximum. |
@@ -22,7 +23,7 @@ Checked 3 December 2026 UTC. The 16 catalogue entries are not 16 priority claims
 | [446](446/en.md) | [Dubey's worklog](https://gist.github.com/siddhantdubey/22f22a7a23db5174ee59e32eaa8724aa/fdb1276794056c8af4a3ba730383f7e9629bb87c#file-gistfile1-txt-L915) has the same injection for the original case. | Independent Lean verification and general-`k` variants, not priority for the original. |
 
 - **Result-level overlap:** seven affirmative originals have a complete other proof or are already consequences of a stronger result (157, 241, 342, 344, 381, 432b, 446). Both original refutations were previously known (369, 401b). For 369 the minimum-order result overlaps but the audited witness does not; for 401b even the cited witness and family overlap.
-- **No complete matching proof located:** 321, 323, 356, 434a, 434b, based on the sources checked. All have at least an external claim or relevant partial argument; none is asserted to be a first proof. The two scope audits, 304 and 305, are counted separately from this list.
+- **No complete matching proof located:** 111, 321, 323, 356, 434a, 434b, based on the sources checked. Several have an external claim or relevant partial argument. None is asserted to be a first proof. The two scope audits, 304 and 305, are counted separately from this list.
 - **Internal source reuse:** 342 and 344 share one package and CI run but use separately audited propositions. The 304 replay package contains byte-identical copies of the 305 specification and proof; 434b likewise includes unchanged 434a files. These are dependencies, not additional results. The same $K_3$ witnesses the zero-empty issue for 304 and 305, but against different inequalities. No duplicate catalogue row was found.
 - **Scope of this review:** public papers, official entries, known repository notes, and targeted searches. A missing source is not proof of originality.
 

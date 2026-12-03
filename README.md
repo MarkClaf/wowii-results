@@ -8,6 +8,7 @@ See the [prior-work and overlap audit](PRIOR-WORK-INDEX.md) for earlier proofs, 
 
 | Conjecture | Result | Papers | Lean and verification |
 | --- | --- | --- | --- |
+| 111 | Proved: sharp local-independence bound, with equality for every independence number ≥ 2 | [English](111/en.md) · [中文](111/zh.md) | [Lean](111/lean/Wowii/Proofs/C111.lean) · [Audit](111/VERIFICATION.md) |
 | 157 | Independent Lean verification of [Afrasyab’s earlier proved result](157/PRIOR-WORK.md); sharp constructions for all positive radial edge counts | [English](157/en.md) · [中文](157/zh.md) | [Lean source](157/lean/Wowii/Proofs/C157.lean) · [Verification record](157/VERIFICATION.md) |
 | 241 | Known for trees; verified general closed-neighborhood bound and an unfloored result | [English](241/en.md) · [中文](241/zh.md) | [Lean](241/lean/Wowii/Proofs/C241.lean) · [Audit](241/VERIFICATION.md) |
 | 304 | Defined-domain proof and triangle refutation under zero-empty convention | [English](304/en.md) · [中文](304/zh.md) | [Lean](304/lean/Wowii/Proofs/C304.lean) · [Audit](304/VERIFICATION.md) |
