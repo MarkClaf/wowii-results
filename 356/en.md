@@ -47,3 +47,7 @@ Mark Claf supplied the diameter-and-chain proof sketch and directed verification
 1. E. DeLaViña, [*Written on the Wall II: Conjectures of Graffiti.pc*, entry 356](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/files/conjectures.json), and [official glossary, definition 109](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/files/definitions.json), University of Houston–Downtown.
 2. E. DeLaViña, Q. Liu, R. Pepper, B. Waller and D. B. West, [*Some conjectures of Graffiti.pc on total domination*](https://www.uhd.edu/documents/academics/sciences/total-dom-2007.pdf).
 3. E. DeLaViña, C. E. Larson, R. Pepper and B. Waller, [*Graffiti.pc on the total domination number of a tree*, Theorem 3](https://www.uhd.edu/documents/academics/sciences/boca2009-dlpw.pdf#page=5), *Congressus Numerantium* 195 (2009), 5–18.
+
+## Literature-check update
+
+[Argon Lab](https://extremal-combinatorics-lab-650ebf.gitlab.io/) lists the same target under definition 109. Its displayed layer monotonicity is false: form a tree from three paths of edge lengths 1, 4 and 4 joined at one endpoint. There are three vertices at distance one from the nearest leaf and four at distance two. This does not refute the conjecture; the proof here does not rely on that step.

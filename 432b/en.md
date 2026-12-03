@@ -7,7 +7,7 @@ $$
 i(G)\le n-|S|+\chi_{\mathrm{bip}}(G)\min_v\{e(v)-o(v)\}.
 $$
 
-See the [official definitions](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/files/definitions.json), in particular entries 7, 10, 101 and 84. The catalogue listed the conjecture as Open with no submitted solution in its current comments. A focused search, including related work by [DeLaViña, Pepper and Waller on independent domination](https://www.uhd.edu/documents/academics/sciences/dpw-cn2011.pdf), did not locate an earlier exact result. This does not establish priority.
+See the [official definitions](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/files/definitions.json), in particular entries 7, 10, 101 and 84. The catalogue listed the conjecture as Open with no submitted solution in its current comments. A focused search, including related work by [DeLaViña, Pepper and Waller on independent domination](https://www.uhd.edu/documents/academics/sciences/dpw-cn2011.pdf), did not locate an earlier exact result at the time of the initial write-up. A later search found another complete proof; see the [literature-check update](#literature-check-update).
 
 ## The pendant argument and a matching refinement
 

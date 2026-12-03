@@ -2,6 +2,8 @@
 
 This repository is an archive for independently reviewed solutions to graph-theory conjectures from [Written on the Wall II](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/index.html). It is not the official catalogue.
 
+See the [prior-work and overlap audit](PRIOR-WORK-INDEX.md) for earlier proofs, repeated witnesses, and shared Lean dependencies. An indexed result is not a priority claim.
+
 ## Results
 
 | Conjecture | Result | Papers | Lean and verification |

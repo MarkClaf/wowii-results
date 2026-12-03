@@ -7,7 +7,7 @@ $$
 i(G)\le n-|S|+\chi_{\mathrm{bip}}(G)\min_v\{e(v)-o(v)\}
 $$
 
-见[官方定义](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/files/definitions.json)第 7、10、101、84 项。核查时，官方仍标为 Open，条目评论未列出解答。定向检索包括 [DeLaViña、Pepper 与 Waller 关于独立支配的相关论文](https://www.uhd.edu/documents/academics/sciences/dpw-cn2011.pdf)，暂未定位到同一完整结论的先行证明。这不确立首证。
+见[官方定义](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/files/definitions.json)第 7、10、101、84 项。核查时，官方仍标为 Open，条目评论未列出解答。定向检索包括 [DeLaViña、Pepper 与 Waller 关于独立支配的相关论文](https://www.uhd.edu/documents/academics/sciences/dpw-cn2011.pdf)，初次整理时未定位到同一完整结论。后续找到了另一份完整证明，见[查重补记](#查重补记)。
 
 ## 从叶子出发，以及匹配界
 

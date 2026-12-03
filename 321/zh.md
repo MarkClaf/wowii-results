@@ -58,3 +58,7 @@ DeLaVina 的题库于 2007 年 3 月 4 日记录了这条猜想 [1]。全支配�
 
 1. E. DeLaVina，[《Written on the Wall II: Conjectures of Graffiti.pc》第 321 号](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/files/wowiiaii.pdf#page=188)，休斯敦大学市中心分校。
 2. E. J. Cockayne、R. M. Dawes、S. T. Hedetniemi，[“Total domination in graphs”](https://doi.org/10.1002/net.3230100304)，*Networks* 10 (1980)，211–219。
+
+## 查重补记
+
+[Argon Lab](https://extremal-combinatorics-lab-650ebf.gitlab.io/)也给出了第 321 号的有限阶归约，得到至多七个顶点。已核对材料里没有找到归约之后验证良全支配性的完整证明。这不确立优先权。

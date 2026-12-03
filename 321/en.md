@@ -58,3 +58,7 @@ The pinned Lean proof uses the diameter bound, kernel evaluation of the cases th
 
 1. E. DeLaVina, [*Written on the Wall II: Conjectures of Graffiti.pc*, conjecture 321](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/files/wowiiaii.pdf#page=188), University of Houston–Downtown.
 2. E. J. Cockayne, R. M. Dawes, and S. T. Hedetniemi, [“Total domination in graphs,”](https://doi.org/10.1002/net.3230100304) *Networks* 10 (1980), 211–219.
+
+## Literature-check update
+
+[Argon Lab](https://extremal-combinatorics-lab-650ebf.gitlab.io/) also reports a finite-order reduction for 321 (to at most seven vertices). The material inspected did not include a completed verification of the well-total-domination conclusion after that reduction. This note does not claim priority.

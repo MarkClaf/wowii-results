@@ -47,3 +47,7 @@ Mark Claf 提供了直径与路径分解的证明提纲，并确定验证和发�
 1. E. DeLaViña，[《Written on the Wall II: Conjectures of Graffiti.pc》第 356 条](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/files/conjectures.json)及[官方定义 109](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/files/definitions.json)，休斯敦大学市中心分校。
 2. E. DeLaViña、Q. Liu、R. Pepper、B. Waller 与 D. B. West，[《Some conjectures of Graffiti.pc on total domination》](https://www.uhd.edu/documents/academics/sciences/total-dom-2007.pdf)。
 3. E. DeLaViña、C. E. Larson、R. Pepper 与 B. Waller，[《Graffiti.pc on the total domination number of a tree》定理 3](https://www.uhd.edu/documents/academics/sciences/boca2009-dlpw.pdf#page=5)，*Congressus Numerantium* 195（2009），5–18。
+
+## 查重补记
+
+[Argon Lab](https://extremal-combinatorics-lab-650ebf.gitlab.io/)按定义 109 也列出了该结论，但所写的距叶分层单调性不成立：把长度为 1、4、4 的三条路径接在同一个端点，到最近叶子距离为 1 的有三个顶点、距离为 2 的反有四个。这不是原猜想的反例，本文证明也不依赖这一步。
