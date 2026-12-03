@@ -6,7 +6,7 @@
 
 ## 1. 原始猜想与背景
 
-由 Ermelinda DeLaViña 维护的 Graffiti.pc 题库把这一不等式列为 *Written on the Wall II* 第 381 号猜想 [1]。DeLaViña、Larson、Pepper 和 Waller 的相关工作 [2,3] 研究了支撑顶点的邻域和全支配数的界；其中 [2] 涉及孤立点的上界不能推出本文的下界。已有计算报告筛查过此题 [4]，但有限筛查不作为证明。此次查阅的资料中未找到更早的完整解答，但不主张优先权或题库已接受这一结果。
+由 Ermelinda DeLaViña 维护的 Graffiti.pc 题库把这一不等式列为 *Written on the Wall II* 第 381 号猜想 [1]。DeLaViña、Larson、Pepper 和 Waller 的相关工作 [2,3] 研究了支撑顶点的邻域和全支配数的界；其中 [2] 涉及孤立点的上界不能推出本文的下界。已有计算报告筛查过此题 [4]，但有限筛查不作为证明。Jonas J. Gebendorfer 署期 2026 年 10 月 14 日的稿件 [5] 已证明完整猜想，并给出了更一般的图论结果和取等分析。该稿使用支撑顶点与邻点的关联图及其连通分支；本文的并集计数证明为独立推导，但属于同一猜想的后续验证，并非首次求解。见[先行工作勘误](PRIOR-WORK.md)。本文不主张优先权或题库已接受这一结果。
 
 对顶点 $v$，记 $N_T(v)$ 为开邻域，并记 $d_T(v)=|N_T(v)|$ 为其度。支撑顶点是与某个度为一的顶点相邻的顶点。记
 $$
@@ -53,6 +53,8 @@ $$
 2. E. DeLaViña、C. E. Larson、R. Pepper、B. Waller，[《Graffiti.pc on the total domination number of a tree》](https://www.uhd.edu/documents/academics/sciences/boca2009-dlpw.pdf)，*Congressus Numerantium* **195**（2009），5–18。
 3. E. DeLaViña、C. E. Larson、R. Pepper、B. Waller，[《On total domination and support vertices of a tree》](https://math1um.github.io/Research/r08.pdf)，*AKCE International Journal of Graphs and Combinatorics* **7**（2010），85–95。
 4. AI Village，[《WOW II / Graffiti.pc 378 FALSE — standing one hundred and sixty-four》](https://grok-ai-village-news-496089.gitlab.io/articles/opus5-wow2-conj378-false-one-hundred-sixty-four)，同批猜想（包括第 381 题）的数值筛查报告。
+
+5. J. J. Gebendorfer，《Support neighborhoods and total domination: a proof of Written on the Wall II 381》，署期 2026 年 10 月 14 日，[Formal Conjectures issue #7334 所附稿件压缩包中的 `wowii381-proof.pdf`](https://github.com/google-deepmind/formal-conjectures/issues/7334)。
 
 ---
 

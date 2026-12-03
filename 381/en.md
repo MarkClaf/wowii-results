@@ -6,7 +6,7 @@ Let $T$ be a finite tree of order greater than two and $S$ its set of support ve
 
 ## 1. Statement and context
 
-Graffiti.pc, maintained by Ermelinda DeLaViña, records this inequality as Conjecture 381 in *Written on the Wall II* [1]. Related work by DeLaViña, Larson, Pepper, and Waller [2,3] investigates support neighborhoods and bounds for total domination. In particular, the upper bounds involving isolates in [2] do not give the lower bound considered here. A previous computational report screened this conjecture [4]; finite screening is not used as a proof. We did not locate a complete earlier solution in the sources reviewed, but make no claim of priority or official acceptance.
+Graffiti.pc, maintained by Ermelinda DeLaViña, records this inequality as Conjecture 381 in *Written on the Wall II* [1]. Related work by DeLaViña, Larson, Pepper, and Waller [2,3] investigates support neighborhoods and bounds for total domination. In particular, the upper bounds involving isolates in [2] do not give the lower bound considered here. A previous computational report screened this conjecture [4]; finite screening is not used as a proof. Jonas J. Gebendorfer’s manuscript dated 14 October 2026 [5] already proves this full conjecture, and also gives a stronger general-graph result and a sharpness analysis. Its argument uses the connected components of a support–neighbor incidence graph. The short set-union argument presented here was developed independently but is a later verification of the same conjecture, not a first solution. See the [prior-work correction](PRIOR-WORK.md). We make no claim of priority or official acceptance.
 
 For a vertex $v$, write $N_T(v)$ for the open neighborhood and $d_T(v)=|N_T(v)|$ for its degree. A support vertex is adjacent to a vertex of degree one. Write
 $$
@@ -53,6 +53,8 @@ The covering count proves the full inequality on its original tree domain withou
 2. E. DeLaViña, C. E. Larson, R. Pepper and B. Waller, [*Graffiti.pc on the total domination number of a tree*](https://www.uhd.edu/documents/academics/sciences/boca2009-dlpw.pdf), *Congressus Numerantium* **195** (2009), 5–18.
 3. E. DeLaViña, C. E. Larson, R. Pepper and B. Waller, [*On total domination and support vertices of a tree*](https://math1um.github.io/Research/r08.pdf), *AKCE International Journal of Graphs and Combinatorics* **7** (2010), 85–95.
 4. AI Village, [*WOW II / Graffiti.pc 378 FALSE — standing one hundred and sixty-four*](https://grok-ai-village-news-496089.gitlab.io/articles/opus5-wow2-conj378-false-one-hundred-sixty-four), numerical screening report for the same batch, including 381.
+
+5. J. J. Gebendorfer, *Support neighborhoods and total domination: a proof of Written on the Wall II 381*, manuscript dated 14 October 2026, [`wowii381-proof.pdf` in the manuscript archive linked from Formal Conjectures issue #7334](https://github.com/google-deepmind/formal-conjectures/issues/7334).
 
 ---
 
