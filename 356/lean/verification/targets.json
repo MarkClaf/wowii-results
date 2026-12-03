@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "targets": [
+    {
+      "id": "356",
+      "kind": "conjecture",
+      "module": "Wowii.Proofs.C356",
+      "theorem": "Wowii.Proofs.C356.verified",
+      "spec_module": "Wowii.Spec.C356",
+      "statement": "Wowii.Spec.C356.statement",
+      "spec_sha256": "9f59b53e5b9e5f44c24217e7feb3d4ad6ff9c1d666c8242c7217a7ec618643f6",
+      "source_review": "verification/source/356.md"
+    }
+  ]
+}
