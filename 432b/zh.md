@@ -35,3 +35,7 @@ $$
 原命题和匹配界分别通过了最终 [GitHub Actions 精确类型与公理审计](VERIFICATION.md)。另有[核对程序](lean/tools/crosscheck432b.py)对四至六阶的全部 27,470 张带标号连通图作精确检查；这不是证明的前提。
 
 Mark Claf 提供证明思路与匹配界。OpenAI 模型协助优化支撑点论证、独立核查、Lean 形式化和整理两份稿件。
+
+## 查重补记
+
+[Argon Lab 的公开说明](https://extremal-combinatorics-lab-650ebf.gitlab.io/)也给出了覆盖官方定义域的完整证明：非二分支用支撑点与叶子作计数，二分支用两部大小和距离奇偶。故不把本条原命题列为无其他完整公开证明。此补记不改变本仓的匹配加强或任何 Lean 审计。

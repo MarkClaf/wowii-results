@@ -35,3 +35,7 @@ In the bipartite case one can retain the better of $a$ and $n-|S|-\mu(H)$. The m
 The original statement and the matching inequality passed separate exact-type and axiom checks in the final [GitHub Actions verification record](VERIFICATION.md). A [supplementary checker](lean/tools/crosscheck432b.py) enumerates the 27,470 connected labeled graphs of orders four to six and checks both inequalities exactly; it is not part of either proof.
 
 Mark Claf supplied the original proof sketch and matching refinement. OpenAI models assisted in optimizing the support argument, independent checking, Lean formalization and preparation of the bilingual notes.
+
+## Literature-check update
+
+[Argon Lab’s public write-up](https://extremal-combinatorics-lab-650ebf.gitlab.io/) also contains a complete proof covering the official domain: it counts supports and leaves in the nonbipartite case and uses the bipartition sizes and distance parity in the bipartite case. We therefore do not count the original statement as lacking another complete public proof. This note changes neither the matching refinement nor the Lean audit.
