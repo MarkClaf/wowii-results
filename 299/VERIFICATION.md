@@ -19,9 +19,9 @@ The exact original result and the degree-two-free strengthening passed the offic
 
 ## Public replay / 公开复跑
 
-The public workflow reruns the full verification on the checked-in package. Its exact commit and package job will be added once the run completes.
+The [public workflow](https://github.com/MarkClaf/wowii-results/actions/runs/47427877949) is replaying the full verification on public proof commit `a2bcc53b9fcbdfd5d7d84a02a3ec6e06971ecfa4`. The [299 package job](https://github.com/MarkClaf/wowii-results/actions/runs/47427877949/job/145373193778) is pending; this is not a completed public replay.
 
-公开 CI 将复跑整个验证过程。运行结束后，在此记录对应的公开提交及任务链接。
+公开 CI 正在上述固定提交上复跑，299 的独立任务链接见上；结果尚未确认。
 
 ## Reproduction / 复现
 
