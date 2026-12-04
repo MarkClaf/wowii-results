@@ -1,6 +1,6 @@
 # Prior-work and overlap audit / 先行工作与重复审查
 
-Checked 4 December 2026 UTC. The 24 catalogue entries do not represent priority claims or necessarily independent proof techniques. This audit distinguishes the original statement from the proof, witness, strengthening, and reproducible Lean work.
+Checked 4 December 2026 UTC. The 25 catalogue entries do not represent priority claims or necessarily independent proof techniques. This audit distinguishes the original statement from the proof, witness, strengthening, and reproducible Lean work.
 
 | WOWII | Other public work | What this repository retains |
 | --- | --- | --- |
@@ -27,11 +27,12 @@ Checked 4 December 2026 UTC. The 24 catalogue entries do not represent priority 
 | [434a](434a/en.md) | [Argon Lab](https://extremal-combinatorics-lab-650ebf.gitlab.io/) claims the result; its displayed inference about all minimum-degree vertices and r-trees fails. | Independent deletion lemma, exact proof and extensions. |
 | [434b](434b/en.md) | [Argon Lab](https://extremal-combinatorics-lab-650ebf.gitlab.io/) proves the first clause, but the second uses the invalid inference also described for 434a. | Both exact clauses and the common 434a–434b strengthening. Count the unified theorem once as a contribution. |
 | [434d](434d/en.md) | [Argon Lab](https://extremal-combinatorics-lab-650ebf.gitlab.io/) lists a resolution claim; no complete matching earlier proof was located in the sources checked. | Independent distance-four packing proof, closed-neighborhood strengthening, and exact Lean verification. |
+| [434e](434e/en.md) | [Argon Lab](https://extremal-combinatorics-lab-650ebf.gitlab.io/) reported a resolution claim; its available outline does not establish the key layer bound. | Full Lean verification, local star-spanning-tree slack bound, and the radius-two extremal theorem. |
 | [446](446/en.md) | [Dubey's worklog](https://gist.github.com/siddhantdubey/22f22a7a23db5174ee59e32eaa8724aa/fdb1276794056c8af4a3ba730383f7e9629bb87c#file-gistfile1-txt-L915) has the same injection for the original case. | Independent Lean verification and general-`k` variants, not priority for the original. |
 
 - **Result-level overlap:** nine affirmative originals have a complete other proof or follow from prior bounds with an elementary adjustment (157, 235, 241, 342, 344, 381, 392b, 432b, 446). Two original refutations were previously known (369, 401b). The sources checked did not yield a complete earlier matching counterexample for 186. For 369 the minimum-order result overlaps but the audited witness does not; for 401b even the cited witness and family overlap.
-- **No complete matching proof located:** 111, 182, 259, 260, 321, 323, 356, 434a, 434b, 434d, based on the sources checked. Several have an external claim or relevant partial argument. None is asserted to be a first proof. The two scope audits, 304 and 305, are counted separately from this list.
+- **No complete matching proof located:** 111, 182, 259, 260, 321, 323, 356, 434a, 434b, 434d, 434e, based on the sources checked. Several have an external claim or relevant partial argument. None is asserted to be a first proof. The two scope audits, 304 and 305, are counted separately from this list.
 - **Internal source reuse:** 342 and 344 share one package and CI run but use separately audited propositions. The 304 replay package contains byte-identical copies of the 305 specification and proof; 434b likewise includes unchanged 434a files. These are dependencies, not additional results. The same $`K_3`$ witnesses the zero-empty issue for 304 and 305, but against different inequalities. No duplicate catalogue row was found.
 - **Scope of this review:** public papers, official entries, known repository notes, and targeted searches. A missing source is not proof of originality.
 
-中文速览：24 个发布题号中，9 个原结论已有完整证明或可由已知界加简单补充推出，2 个已有其他公开反例，1 个未检得其他完整反例，10 个在本次范围内未见另一份完整可核查的原题证明，另 2 个是定义域与空最大值的分情形结果。结果重复不等于全部工作重复；逐条保留形式化、加强界和不同反例的独立贡献，且不把共用源码或统一定理重复计为新成果。
+中文速览：25 个发布题号中，9 个原结论已有完整证明或可由已知界加简单补充推出，2 个已有其他公开反例，1 个未检得其他完整反例，11 个在本次范围内未见另一份完整可核查的原题证明，另 2 个是定义域与空最大值的分情形结果。结果重复不等于全部工作重复；逐条保留形式化、加强界和不同反例的独立贡献，且不把共用源码或统一定理重复计为新成果。

@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "targets": [
+    {
+      "id": "434e",
+      "kind": "conjecture",
+      "module": "Wowii.Proofs.C434e",
+      "theorem": "Wowii.Proofs.C434e.verified",
+      "spec_module": "Wowii.Spec.C434e",
+      "statement": "Wowii.Spec.C434e.statement",
+      "spec_sha256": "938a302e7dd5f76597d0c0aac54eb4b3443c18e834f48e5b997fe6967c96db25",
+      "source_review": "verification/source/434e.md"
+    },
+    {
+      "id": "434e-slack",
+      "kind": "conjecture",
+      "module": "Wowii.Proofs.C434e",
+      "theorem": "Wowii.Proofs.C434e.verified_slack",
+      "spec_module": "Wowii.Spec.C434e",
+      "statement": "Wowii.Spec.C434e.slackStatement",
+      "spec_sha256": "938a302e7dd5f76597d0c0aac54eb4b3443c18e834f48e5b997fe6967c96db25",
+      "source_review": "verification/source/434e.md"
+    },
+    {
+      "id": "434e-extreme",
+      "kind": "conjecture",
+      "module": "Wowii.Proofs.C434e",
+      "theorem": "Wowii.Proofs.C434e.verified_extreme",
+      "spec_module": "Wowii.Spec.C434e",
+      "statement": "Wowii.Spec.C434e.extremeStatement",
+      "spec_sha256": "938a302e7dd5f76597d0c0aac54eb4b3443c18e834f48e5b997fe6967c96db25",
+      "source_review": "verification/source/434e.md"
+    }
+  ]
+}
