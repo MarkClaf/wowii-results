@@ -7,7 +7,7 @@ See the [prior-work and overlap audit](PRIOR-WORK-INDEX.md) for earlier proofs, 
 <!-- research-progress:start -->
 ## Research progress
 
-**19 published conjecture entries.** These counts describe the results in this archive, not the status of the entire WOWII catalogue.
+**20 published conjecture entries.** These counts describe the results in this archive, not the status of the entire WOWII catalogue.
 
 Expand a category to find a conjecture by number. Each number opens its English write-up.
 
@@ -21,11 +21,11 @@ No other complete proof of the exact statement was found in the sources checked.
 </details>
 
 <details>
-<summary><strong>Known proofs or results from prior bounds</strong> (8)</summary>
+<summary><strong>Known proofs or results from prior bounds</strong> (9)</summary>
 
 Includes independent Lean verification, new formalizations, and extensions of previously known results.
 
-[#157](157/en.md) · [#235](235/en.md) · [#241](241/en.md) · [#342](342/en.md) · [#344](344/en.md) · [#381](381/en.md) · [#432b](432b/en.md) · [#446](446/en.md)
+[#157](157/en.md) · [#235](235/en.md) · [#241](241/en.md) · [#342](342/en.md) · [#344](344/en.md) · [#381](381/en.md) · [#392b](392b/en.md) · [#432b](432b/en.md) · [#446](446/en.md)
 
 </details>
 
@@ -69,6 +69,7 @@ Results that depend on how a boundary case or a special convention is handled.
 | 356 | Proved: sharp coefficient 2 between total domination and average leaf distance | [English](356/en.md) · [中文](356/zh.md) | [Lean source](356/lean/Wowii/Proofs/C356.lean) · [Verification record](356/VERIFICATION.md) |
 | 369 | Refuted in Lean with 31- and 29-vertex witnesses; a separate computational certificate establishes minimum order (not a Lean target) | [English](369/en.md) · [中文](369/zh.md) | [Lean](369/lean/Wowii/Proofs/C369.lean) · [Audit](369/VERIFICATION.md) |
 | 381 | Independent Lean verification of an [earlier proved result](381/PRIOR-WORK.md); complete original tree domain | [English](381/en.md) · [中文](381/zh.md) | [Lean source](381/lean/Wowii/Proofs/C381.lean) · [Verification record](381/VERIFICATION.md) |
+| 392b | Alternative Lean-verified proof of [an earlier result](https://github.com/Toolbloxindex/solved-problems/releases/tag/v1.2.0): 2-domination via a constrained cut | [English](392b/en.md) · [中文](392b/zh.md) | [Lean](392b/lean/Wowii/Proofs/C392b.lean) · [Audit](392b/VERIFICATION.md) |
 | 401b | Earlier star-of-triangles counterexample, independently verified in Lean | [English](401b/en.md) · [中文](401b/zh.md) | [Lean](401b/lean/Wowii/Proofs/C401b.lean) · [Audit](401b/VERIFICATION.md) |
 | 432b | Independent Lean verification of a previously proved result, with a companion matching bound | [English](432b/en.md) · [中文](432b/zh.md) | [Lean source](432b/lean/Wowii/Proofs/C432b.lean) · [Verification record](432b/VERIFICATION.md) |
 | 434a | Proved and generalized: independent domination via complement degeneracy | [English](434a/en.md) · [中文](434a/zh.md) | [Lean](434a/lean/Wowii/Proofs/C434a.lean) · [Audit](434a/VERIFICATION.md) |
