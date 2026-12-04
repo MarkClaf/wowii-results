@@ -7,16 +7,16 @@ See the [prior-work and overlap audit](PRIOR-WORK-INDEX.md) for earlier proofs, 
 <!-- research-progress:start -->
 ## Research progress
 
-**26 published conjecture entries.** These counts describe the results in this archive, not the status of the entire WOWII catalogue.
+**27 published conjecture entries.** These counts describe the results in this archive, not the status of the entire WOWII catalogue.
 
 Expand a category to find a conjecture by number. Each number opens its English write-up.
 
 <details>
-<summary><strong>No other complete proof located</strong> (12)</summary>
+<summary><strong>No other complete proof located</strong> (13)</summary>
 
 No other complete proof of the exact statement was found in the sources checked. This is not a claim of priority.
 
-[#111](111/en.md) · [#182](182/en.md) · [#259](259/en.md) · [#260](260/en.md) · [#299](299/en.md) · [#321](321/en.md) · [#323](323/en.md) · [#356](356/en.md) · [#434a](434a/en.md) · [#434b](434b/en.md) · [#434d](434d/en.md) · [#434e](434e/en.md)
+[#111](111/en.md) · [#182](182/en.md) · [#259](259/en.md) · [#260](260/en.md) · [#299](299/en.md) · [#321](321/en.md) · [#323](323/en.md) · [#324](324/en.md) · [#356](356/en.md) · [#434a](434a/en.md) · [#434b](434b/en.md) · [#434d](434d/en.md) · [#434e](434e/en.md)
 
 </details>
 
@@ -77,6 +77,7 @@ Results that depend on how a boundary case or a special convention is handled.
 | 305 | True on defined domain; triangle refutes zero-empty convention; stronger at diameter two | [English](305/en.md) · [中文](305/zh.md) | [Lean](305/lean/Wowii/Proofs/C305.lean) · [Audit](305/VERIFICATION.md) |
 | 321 | Proved: average eccentricity, maximum transmission, and well-total-domination | [English](321/en.md) · [中文](321/zh.md) | [Lean source](321/lean/Wowii/Proofs/C321.lean) · [Verification record](321/VERIFICATION.md) |
 | 323 | Proved and formalized: every total dominating set contains a pair | [English](323/en.md) · [中文](323/zh.md) | [Lean](323/lean/Wowii/Proofs/C323.lean) · [Audit](323/VERIFICATION.md) |
+| 324 | Proved and formalized: universal vertices in complement components | [English](324/en.md) · [中文](324/zh.md) | [Lean](324/lean/Wowii/Proofs/C324.lean) · [Audit](324/VERIFICATION.md) |
 | 342 | Known result, independently verified: isolated supports and annihilation number | [English](342/en.md) · [中文](342/zh.md) | [Lean](342-344/lean/Wowii/Proofs/C342344.lean) · [Audit](342/VERIFICATION.md) |
 | 344 | Known result, independently verified: support-and-leaf components | [English](344/en.md) · [中文](344/zh.md) | [Lean](342-344/lean/Wowii/Proofs/C342344.lean) · [Audit](344/VERIFICATION.md) |
 | 356 | Proved: sharp coefficient 2 between total domination and average leaf distance | [English](356/en.md) · [中文](356/zh.md) | [Lean source](356/lean/Wowii/Proofs/C356.lean) · [Verification record](356/VERIFICATION.md) |

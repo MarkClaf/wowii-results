@@ -14,6 +14,7 @@
     "305": "defined_scope",
     "321": "no_other_complete_proof_located",
     "323": "no_other_complete_proof_located",
+    "324": "no_other_complete_proof_located",
     "342": "known_proof_or_prior_bound",
     "344": "known_proof_or_prior_bound",
     "356": "no_other_complete_proof_located",
