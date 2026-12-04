@@ -6,7 +6,7 @@
 $$\gamma_t(T)\le A(\overline T)+\lceil s_0/2\rceil.$$
 这里 $\gamma_t$ 是全支配数：每个顶点，包括全支配集自身的成员，都必须有邻居在集合内。原式取的是**补图**的湮灭数。见[官方第 342 条](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/files/conjectures.json)及[官方定义](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/files/definitions.json)。
 
-DeLaViña、Larson、Pepper 与 Waller 已在 [《On total domination and support vertices of a tree》](https://doi.org/10.1080/09728600.2010.12088914) 定理 4 中证明更强的上界 $\gamma_t(T)\le(n+s_0)/2$，载于 *AKCE International Journal of Graphs and Combinatorics* 7(1)，85–95（2010）。本文用另一条按深度染色的路线证明该已知上界，再推出第 342 号，不宣称首证。此前也已有[该猜想的 Lean 命题翻译](https://github.com/google-deepmind/formal-conjectures/issues/8787)。
+DeLaViña、Larson、Pepper 与 Waller 已在 [《On total domination and support vertices of a tree》](https://math1um.github.io/Research/r08.pdf) 定理 4 中证明更强的上界 $\gamma_t(T)\le(n+s_0)/2$，载于 *AKCE International Journal of Graphs and Combinatorics* 7(1)，85–95（2010）。本文用另一条按深度染色的路线证明该已知上界，再推出第 342 号，不宣称首证。此前也已有[该猜想的 Lean 命题翻译](https://github.com/google-deepmind/formal-conjectures/issues/8787)。
 
 ## 按深度染色构造全支配集
 

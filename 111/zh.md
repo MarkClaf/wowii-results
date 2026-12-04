@@ -5,7 +5,7 @@
 
 ### 原命题与约定
 
-设 \(n=|V(G)|\ge1\)。对顶点 \(v\)，记 \(\lambda(v)=\alpha(G[N_G(v)])\)。令 \(S\) 为补图 \(\overline G\) 的最大度顶点集合，\(m=|N_{\overline G}(S)|\)，这里取各开邻域之并，不将 \(S\) 从并集中扣除。[官方题面与定义](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/files/wowiiaii.pdf#page=65)问的是
+设 \(n=|V(G)|\ge1\)。对顶点 \(v\)，记 \(\lambda(v)=\alpha(G[N_G(v)])\)。令 \(S\) 为补图 \(\overline G\) 的最大度顶点集合，\(m=|N_{\overline G}(S)|\)，这里取各开邻域之并，不将 \(S\) 从并集中扣除。[官方题面与定义](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/index.html)问的是
 \[
 \alpha(G)\le\left\lceil 1+m(\bar\lambda-1)\right\rceil .
 \]

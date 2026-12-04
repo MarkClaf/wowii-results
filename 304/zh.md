@@ -4,7 +4,7 @@
 
 ## 原命题与定义域
 
-[UHD 第 304 号](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/files/wowiiaii.pdf#page=178)设 $G$ 是 $n>2$ 阶简单连通图。令 $H=\overline G$，$M$ 为 $H$ 的边开邻域并集大小的最大值，$q=\lambda_{\max}(H)$ 为 $H$ 的最大局部独立数，$f$ 为达到 $q$ 的顶点数。等价地，$q$ 是在某个顶点的非邻域（不含顶点自己）中能找到的最大 $G$-团大小。目标为 $\gamma_t(G)\le(f+M)/2$。题面没有排除完全图，此时 $M$ 通常未定义；若规定为空时取零，$K_3$ 有 $q=0,f=3,M=0$，却有 $\gamma_t=2>3/2$。
+[UHD 第 304 号](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/index.html)设 $G$ 是 $n>2$ 阶简单连通图。令 $H=\overline G$，$M$ 为 $H$ 的边开邻域并集大小的最大值，$q=\lambda_{\max}(H)$ 为 $H$ 的最大局部独立数，$f$ 为达到 $q$ 的顶点数。等价地，$q$ 是在某个顶点的非邻域（不含顶点自己）中能找到的最大 $G$-团大小。目标为 $\gamma_t(G)\le(f+M)/2$。题面没有排除完全图，此时 $M$ 通常未定义；若规定为空时取零，$K_3$ 有 $q=0,f=3,M=0$，却有 $\gamma_t=2>3/2$。
 
 ## 情形一：$M=n$
 

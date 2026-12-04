@@ -6,7 +6,7 @@ Let $T$ be a finite simple tree on $n>2$ vertices. Write $S$ for the support ver
 $$\gamma_t(T)\le A(\overline T)+\lceil s_0/2\rceil.$$
 Here $\gamma_t$ is the minimum size of a set that contains a neighbor of every vertex, including its members. The bar on $T$ matters: the annihilation number is that of the **complement**. See the [official record, entry 342](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/files/conjectures.json) and the [official definitions](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/files/definitions.json).
 
-DeLaViña, Larson, Pepper and Waller already proved the stronger bound $\gamma_t(T)\le(n+s_0)/2$ in Theorem 4 of [*On total domination and support vertices of a tree*](https://doi.org/10.1080/09728600.2010.12088914), *AKCE International Journal of Graphs and Combinatorics* 7(1), 85–95 (2010). This note verifies an alternative depth-color proof of that bound and derives #342 from it. It does not claim a first proof. [Earlier Lean statement work](https://github.com/google-deepmind/formal-conjectures/issues/8787) is also recorded.
+DeLaViña, Larson, Pepper and Waller already proved the stronger bound $\gamma_t(T)\le(n+s_0)/2$ in Theorem 4 of [*On total domination and support vertices of a tree*](https://math1um.github.io/Research/r08.pdf), *AKCE International Journal of Graphs and Combinatorics* 7(1), 85–95 (2010). This note verifies an alternative depth-color proof of that bound and derives #342 from it. It does not claim a first proof. [Earlier Lean statement work](https://github.com/google-deepmind/formal-conjectures/issues/8787) is also recorded.
 
 ## A depth-color construction
 
@@ -30,4 +30,4 @@ This gives the original bound.
 
 ## Verification and contributions
 
-The [shared verification record](../342-344/VERIFICATION.md) gives the official GitHub Actions audit and reproduction commands. It checks the two original statements separately in one Lean package. Mark Claf supplied the auxiliary-graph proof sketch and identified the prior stronger bound. OpenAI models assisted with the explicit depth coloring, independent review, formalization and the bilingual notes.
+The [shared verification record](../342-344/VERIFICATION.md) gives the research GitHub Actions audit and reproduction commands. It checks the two original statements separately in one Lean package. Mark Claf supplied the auxiliary-graph proof sketch and identified the prior stronger bound. OpenAI models assisted with the explicit depth coloring, independent review, formalization and the bilingual notes.

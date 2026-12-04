@@ -4,7 +4,7 @@
 
 ## 原题与定义域
 
-[UHD 第 305 号](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/files/wowiiaii.pdf#page=179)询问 $\gamma_t(G)\le\lceil2M/3\rceil$ 是否成立，其中 $M$ 是补图边 $xy$ 的开邻域并集 $|N_{\overline G}(x)\cup N_{\overline G}(y)|$ 的最大值。刊载的前提为连通且 $n>2$，没有明写排除完全图。但完全图的补图没有边，通常意义下的最大值并未定义。若把它补成零，$K_3$ 的全支配数为 2，反驳了这个版本的原式。
+[UHD 第 305 号](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/index.html)询问 $\gamma_t(G)\le\lceil2M/3\rceil$ 是否成立，其中 $M$ 是补图边 $xy$ 的开邻域并集 $|N_{\overline G}(x)\cup N_{\overline G}(y)|$ 的最大值。刊载的前提为连通且 $n>2$，没有明写排除完全图。但完全图的补图没有边，通常意义下的最大值并未定义。若把它补成零，$K_3$ 的全支配数为 2，反驳了这个版本的原式。
 
 ## 有意义的定义域上的证明
 

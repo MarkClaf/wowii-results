@@ -4,7 +4,7 @@
 
 ## Statement and conventions
 
-For a connected simple graph $G$ of order $n>1$, put $M=\max_{xy\in E(\overline G)}|N_{\overline G}(x)\cup N_{\overline G}(y)|$. For $v\in V(G)$, let $o(v)$ count vertices at odd graph distance from $v$, and $h(v)$ count edges whose endpoints have the same odd graph distance from $v$. The [original statement](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/files/wowiiaii.pdf#page=189) assumes $M\le 1+\max_v(o(v)-h(v))$ and concludes that all inclusion-minimal total dominating sets are minimum. The left side belongs to the complement; the right-side distances are in $G$. For an empty complement edge set we use $M=0$; complete graphs satisfy the conclusion irrespective of this convention.
+For a connected simple graph $G$ of order $n>1$, put $M=\max_{xy\in E(\overline G)}|N_{\overline G}(x)\cup N_{\overline G}(y)|$. For $v\in V(G)$, let $o(v)$ count vertices at odd graph distance from $v$, and $h(v)$ count edges whose endpoints have the same odd graph distance from $v$. The [original statement](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/index.html) assumes $M\le 1+\max_v(o(v)-h(v))$ and concludes that all inclusion-minimal total dominating sets are minimum. The left side belongs to the complement; the right-side distances are in $G$. For an empty complement edge set we use $M=0$; complete graphs satisfy the conclusion irrespective of this convention.
 
 ## Proof
 

@@ -1,11 +1,17 @@
 # Verification record / 验证记录 — WOWII 111
 
-The final official GitHub Actions run completed successfully on 3 December 2026 UTC, after the exact mathematical proof bytes and frozen declarations passed strict preliminary AXLE verification. GitHub Actions is the final authority.
+## Public replay / 公开复跑
+
+[Public job 145028332253](https://github.com/MarkClaf/wowii-results/actions/runs/47329233961/job/145028332253) passed the full Lean build, statement coverage, exact theorem-type comparison, and transitive axiom audit for this package on public commit `52176f86f504803c9c0674a4eb4a6a96d2ca3fda`. This is the public replay of the exported Lean sources, separate from the original research audit.
+
+[公开任务 145028332253](https://github.com/MarkClaf/wowii-results/actions/runs/47329233961/job/145028332253) 已通过完整编译、目标覆盖、命题类型和公理审计。
+
+The final research GitHub Actions run completed successfully on 3 December 2026 UTC, after the exact mathematical proof bytes and frozen declarations passed strict preliminary AXLE verification. GitHub Actions is the final authority.
 
 | Item | Value |
 | --- | --- |
 | Audited commit | `214dc5a333d4589b479d69888ba9ec957be8a370` |
-| Official Actions run / job | `47219075702` / `144656197122` |
+| Research Actions run / job | `47219075702` / `144656197122` |
 | Official prover toolchain | Lean v4.24.0; Lake 5.0.0-src+797c613 |
 | Mathlib | `f897ebcf72cd16f89ab4577d0c826cd14afaafc7` |
 | Full Lake build | Passed, 7356 jobs |

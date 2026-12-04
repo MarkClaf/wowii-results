@@ -7,7 +7,7 @@ $$
 \gamma_t(T)\le A(\overline T)+c-1.
 $$
 
-This is a consequence of the stronger bound already proved by DeLaViña, Larson, Pepper and Waller, [*On total domination and support vertices of a tree*](https://doi.org/10.1080/09728600.2010.12088914), Theorem 4, *AKCE International Journal of Graphs and Combinatorics* 7(1), 85–95 (2010). We give an alternate construction and verify this particular consequence. Neither the result nor its Lean statement is presented as new; see [earlier statement work](https://github.com/google-deepmind/formal-conjectures/issues/8787).
+This is a consequence of the stronger bound already proved by DeLaViña, Larson, Pepper and Waller, [*On total domination and support vertices of a tree*](https://math1um.github.io/Research/r08.pdf), Theorem 4, *AKCE International Journal of Graphs and Combinatorics* 7(1), 85–95 (2010). We give an alternate construction and verify this particular consequence. Neither the result nor its Lean statement is presented as new; see [earlier statement work](https://github.com/google-deepmind/formal-conjectures/issues/8787).
 
 ## An auxiliary bound
 
@@ -31,4 +31,4 @@ If $c\ge2$, then $\lceil s_0/2\rceil\le\lceil c/2\rceil\le c-1$, as required. If
 
 ## Verification and contributions
 
-The [shared verification record](../342-344/VERIFICATION.md) gives the official GitHub Actions audit for the two distinct original statements and the reproducible Lean package. The formal proof uses a closed region around each isolated support to show the needed component inequality and singleton case. Mark Claf supplied the original sketch and identified the earlier theorem; OpenAI models assisted with the independent review, alternate construction, formalization and bilingual explanation.
+The [shared verification record](../342-344/VERIFICATION.md) gives the research GitHub Actions audit for the two distinct original statements and the reproducible Lean package. The formal proof uses a closed region around each isolated support to show the needed component inequality and singleton case. Mark Claf supplied the original sketch and identified the earlier theorem; OpenAI models assisted with the independent review, alternate construction, formalization and bilingual explanation.

@@ -1,5 +1,11 @@
 # Verification record / 验证记录 — WOWII 432b
 
+## Public replay / 公开复跑
+
+[Public job 145028334709](https://github.com/MarkClaf/wowii-results/actions/runs/47329233961/job/145028334709) passed the full Lean build, statement coverage, exact theorem-type comparison, and transitive axiom audit for this package on public commit `52176f86f504803c9c0674a4eb4a6a96d2ca3fda`. This is the public replay of the exported Lean sources, separate from the original research audit.
+
+[公开任务 145028334709](https://github.com/MarkClaf/wowii-results/actions/runs/47329233961/job/145028334709) 已通过完整编译、目标覆盖、命题类型和公理审计。
+
 **Both statements passed final verification** on 3 December 2026 UTC. The post-AXLE run used the official lean-action v1.7.1 at **57b3671653c9356ed9261512ed45d5d291317132**; the full Lake build completed with 3,120 jobs. The unrelated infrastructure smoke theorem is omitted from the public replay package.
 
 | Item | Value |

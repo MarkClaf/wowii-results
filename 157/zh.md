@@ -42,5 +42,5 @@ Lean 中的生成树引理用一个开关选择两种保边构造。关闭时只
 
 ## 参考文献
 
-1. E. DeLaVina，[《Written on the Wall II: Conjectures of Graffiti.pc》第 157 号](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/files/wowiiaii.pdf#page=90)，休斯敦大学市中心分校。
+1. E. DeLaVina，[《Written on the Wall II: Conjectures of Graffiti.pc》第 157 号](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/index.html)，休斯敦大学市中心分校。
 2. D. J. Kleitman 与 D. B. West，[“Spanning Trees with Many Leaves”](https://doi.org/10.1137/0404010)，*SIAM Journal on Discrete Mathematics* 4 (1991)，99–106。

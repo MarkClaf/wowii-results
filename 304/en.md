@@ -4,7 +4,7 @@
 
 ## Statement and scope
 
-For the simple connected graph $G$ of order $n>2$ in [UHD entry 304](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/files/wowiiaii.pdf#page=178), write $H=\overline G$. Let $M$ be the maximum size of an edge's open-neighborhood union in $H$, $q=\lambda_{\max}(H)$ its largest local independence number, and $f$ the number of vertices attaining $q$. Equivalently, $q$ is the largest size of a clique of $G$ lying among the nonneighbors of some vertex (excluding the vertex itself). We prove $\gamma_t(G)\le(f+M)/2$ whenever $H$ has an edge. The printed domain also includes complete graphs, for which the maximum over complement edges is undefined. If it is assigned zero, then on $K_3$ we have $q=0$, $f=3$, $M=0$, and $\gamma_t=2>3/2$.
+For the simple connected graph $G$ of order $n>2$ in [UHD entry 304](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/index.html), write $H=\overline G$. Let $M$ be the maximum size of an edge's open-neighborhood union in $H$, $q=\lambda_{\max}(H)$ its largest local independence number, and $f$ the number of vertices attaining $q$. Equivalently, $q$ is the largest size of a clique of $G$ lying among the nonneighbors of some vertex (excluding the vertex itself). We prove $\gamma_t(G)\le(f+M)/2$ whenever $H$ has an edge. The printed domain also includes complete graphs, for which the maximum over complement edges is undefined. If it is assigned zero, then on $K_3$ we have $q=0$, $f=3$, $M=0$, and $\gamma_t=2>3/2$.
 
 ## The case $M=n$
 

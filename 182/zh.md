@@ -4,7 +4,7 @@
 
 ## 1. 命题与相关工作
 
-所有图均为有限简单图。设 $G$ 为 $n\ge2$ 阶连通图，直径为 $D$。平方图 $G^2$ 将 $G$ 中距离至多为二的不同顶点相连。记 $B(H)$ 为连通图 $H$ 中离心率等于直径的顶点集合。记 $L_s$ 为生成树的最大叶子数，$b$ 为诱导二部子图的最大阶数，该子图不必连通。[WOWII 第 182 号（第 106 页）](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/files/wowiiaii.pdf#page=106) 要求证明
+所有图均为有限简单图。设 $G$ 为 $n\ge2$ 阶连通图，直径为 $D$。平方图 $G^2$ 将 $G$ 中距离至多为二的不同顶点相连。记 $B(H)$ 为连通图 $H$ 中离心率等于直径的顶点集合。记 $L_s$ 为生成树的最大叶子数，$b$ 为诱导二部子图的最大阶数，该子图不必连通。[WOWII 第 182 号](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/index.html) 要求证明
 $
  L_s(G)+b(G)\ge \Delta(G^2[B(G^2)])+D.
 $

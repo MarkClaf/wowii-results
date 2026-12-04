@@ -4,7 +4,7 @@
 
 ## Statement and domain
 
-[UHD conjecture 305](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/files/wowiiaii.pdf#page=179) asks whether $\gamma_t(G)\le\lceil2M/3\rceil$, where $M$ is the maximum of $|N_{\overline G}(x)\cup N_{\overline G}(y)|$ over edges $xy$ of the complement. The printed hypothesis is connected and $n>2$; it does not explicitly exclude complete graphs. On a complete graph the indexing set is empty. The usual maximum is undefined; under the value-zero convention the claim would require a total dominating set of size zero, but $\gamma_t(K_3)=2$.
+[UHD conjecture 305](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/index.html) asks whether $\gamma_t(G)\le\lceil2M/3\rceil$, where $M$ is the maximum of $|N_{\overline G}(x)\cup N_{\overline G}(y)|$ over edges $xy$ of the complement. The printed hypothesis is connected and $n>2$; it does not explicitly exclude complete graphs. On a complete graph the indexing set is empty. The usual maximum is undefined; under the value-zero convention the claim would require a total dominating set of size zero, but $\gamma_t(K_3)=2$.
 
 ## Proof on the defined domain
 

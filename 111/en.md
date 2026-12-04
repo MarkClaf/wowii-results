@@ -5,7 +5,7 @@
 
 ### Statement and conventions
 
-Write \(n=|V(G)|\ge1\). For \(v\in V(G)\), set \(\lambda(v)=\alpha(G[N_G(v)])\). Let \(S\) be the set of maximum-degree vertices of \(\overline G\), and put \(m=|N_{\overline G}(S)|\), using the union of the individual open neighborhoods without removing \(S\). The [official statement and definitions](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/files/wowiiaii.pdf#page=65) ask whether
+Write \(n=|V(G)|\ge1\). For \(v\in V(G)\), set \(\lambda(v)=\alpha(G[N_G(v)])\). Let \(S\) be the set of maximum-degree vertices of \(\overline G\), and put \(m=|N_{\overline G}(S)|\), using the union of the individual open neighborhoods without removing \(S\). The [official statement and definitions](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/index.html) ask whether
 \[
 \alpha(G)\le\left\lceil 1+m(\bar\lambda-1)\right\rceil .
 \]

@@ -42,5 +42,5 @@ The [verification record](VERIFICATION.md) gives the final GitHub Actions audit,
 
 ## References
 
-1. E. DeLaVina, [*Written on the Wall II: Conjectures of Graffiti.pc*, conjecture 157](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/files/wowiiaii.pdf#page=90), University of Houston–Downtown.
+1. E. DeLaVina, [*Written on the Wall II: Conjectures of Graffiti.pc*, conjecture 157](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/index.html), University of Houston–Downtown.
 2. D. J. Kleitman and D. B. West, [“Spanning Trees with Many Leaves,”](https://doi.org/10.1137/0404010) *SIAM Journal on Discrete Mathematics* 4 (1991), 99–106.

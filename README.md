@@ -91,6 +91,8 @@ This public replay is separate from the original research-repository audits cite
 
 The default branch is the current archive. The [v1.0.0 release](https://github.com/MarkClaf/wowii-results/releases/tag/v1.0.0) is a fixed citation snapshot of the first 18 entries and does not include Conjecture 235. Its [citation metadata](https://github.com/MarkClaf/wowii-results/blob/v1.0.0/CITATION.cff) is for the collection at that version. For an individual result, cite the write-up at the commit or release consulted.
 
+Published corrections are recorded in [Corrections](CORRECTIONS.md). Fixed citation snapshots are not rewritten.
+
 ## Licenses
 
 Original manuscript text is licensed under CC BY 4.0; original Lean code and verification tools are licensed under Apache 2.0. See [license scope and third-party exclusions](LICENSES.md).

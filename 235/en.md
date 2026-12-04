@@ -6,11 +6,11 @@
 
 Let $G$ be a finite simple connected graph on at least two vertices. Write $d$ for graph distance, $D$ for the diameter, and $B$ for the set of vertices of eccentricity $D$. Set
 $$
-r=\max_{x\in V$G$}d$x,B$,\qquad d$x,B$=\min_{b\in B}d$x,b$.
+r=\max_{x\in V(G)} d(x,B),\qquad d(x,B)=\min_{b\in B}d(x,b).
 $$
 The maximum agrees with the catalogue's maximum over vertices outside $B$, with value zero when there are no such vertices. A total dominating set $S$ gives every vertex a neighbor in $S$, including vertices of $S$ itself. Let $\gamma_t(G)$ be the minimum size of such a set, and let $\chi_{\mathrm{bip}}(G)$ be 1 for bipartite graphs and 0 otherwise. We prove
 $$
-\gamma_t$G$\ge \tfrac23 r+\chi_{\mathrm{bip}}$G$.
+\gamma_t(G)\ge \frac{2}{3}r+\chi_{\mathrm{bip}}(G).
 $$
 The order restriction makes $\gamma_t$ defined; the one-vertex graph has no total dominating set.
 
@@ -22,13 +22,13 @@ Fix a total dominating set $S$ of size $m$. Let $k$ be the number of connected c
 
 Take a spanning tree of this graph. For each of its $k-1$ edges, keep the two endpoints of one original edge witnessing it. Together with $S$ these vertices induce a connected subgraph: each chosen endpoint is in $S$ or is joined to its assigned vertex, and paths within components of $G[S]$ connect successive witnesses. Add three prescribed vertices $a,b,c$; any one not already kept is adjacent to its assigned vertex in $S$. The resulting connected induced subgraph has at most
 $$
-m+2$k-1$+3\le 2m+1
+m+2(k-1)+3\le 2m+1
 $$
 vertices.
 
 In any connected graph on $N$ vertices, take an $a$–$b$ shortest path $P$, and choose a vertex $z$ of $P$ closest to $c$. A shortest path from $c$ to $z$ meets $P$ only at $z$, since an earlier intersection would be closer to $c$. If their lengths are $p,q$, then $p+q+1\le  N$. The triangle inequalities through $z$ give $d(a,b)+d(a,c)+d(b,c)\le 2(p+q)$. Applying this in the subgraph just constructed, and noting that distances cannot increase when returning to $G$, yields
 $$
-d$a,b$+d$a,c$+d$b,c$\le 4m. \tag{1}
+d(a,b)+d(a,c)+d(b,c)\le 4m. \tag{1}
 $$
 ## 3. The inequality and its two exceptional cases
 

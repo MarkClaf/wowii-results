@@ -7,7 +7,7 @@ $$
 \gamma_t(T)\le A(\overline T)+c-1
 $$
 
-这是 DeLaViña、Larson、Pepper 与 Waller 在 [《On total domination and support vertices of a tree》](https://doi.org/10.1080/09728600.2010.12088914) 定理 4 中已证明的更强上界的推论。该文载于 *AKCE International Journal of Graphs and Combinatorics* 7(1)，85–95（2010）。这里给出另一种构造，并验证第 344 号这一推论。不宣称结论或 Lean 命题翻译首次出现；已有[先行命题翻译](https://github.com/google-deepmind/formal-conjectures/issues/8787)。
+这是 DeLaViña、Larson、Pepper 与 Waller 在 [《On total domination and support vertices of a tree》](https://math1um.github.io/Research/r08.pdf) 定理 4 中已证明的更强上界的推论。该文载于 *AKCE International Journal of Graphs and Combinatorics* 7(1)，85–95（2010）。这里给出另一种构造，并验证第 344 号这一推论。不宣称结论或 Lean 命题翻译首次出现；已有[先行命题翻译](https://github.com/google-deepmind/formal-conjectures/issues/8787)。
 
 ## 先得到一个辅助上界
 

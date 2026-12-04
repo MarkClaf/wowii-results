@@ -4,7 +4,7 @@
 
 ## 1. Statements and prior work
 
-All graphs below are finite and simple. Let $G$ be connected of order $n\ge2$, let $D$ be its diameter, and let $G^2$ join distinct vertices at distance at most two in $G$. Write $B(H)$ for the vertices of a connected graph $H$ whose eccentricity equals its diameter. Let $L_s$ be the maximum number of leaves in a spanning tree, and $b$ the maximum order of an induced bipartite subgraph, which need not be connected. [WOWII 182 (p. 106)](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/files/wowiiaii.pdf#page=106) asks for
+All graphs below are finite and simple. Let $G$ be connected of order $n\ge2$, let $D$ be its diameter, and let $G^2$ join distinct vertices at distance at most two in $G$. Write $B(H)$ for the vertices of a connected graph $H$ whose eccentricity equals its diameter. Let $L_s$ be the maximum number of leaves in a spanning tree, and $b$ the maximum order of an induced bipartite subgraph, which need not be connected. [WOWII 182](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/index.html) asks for
 $
  L_s(G)+b(G)\ge \Delta(G^2[B(G^2)])+D.
 $

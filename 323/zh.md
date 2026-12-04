@@ -4,7 +4,7 @@
 
 ## 原命题与记号
 
-设 $G$ 是 $n>1$ 阶有限简单连通图，令 $M=\max_{xy\in E(\overline G)}|N_{\overline G}(x)\cup N_{\overline G}(y)|$。对顶点 $v$，令 $o(v)$ 为到 $v$ 的距离为奇数的顶点数，$h(v)$ 为两个端点到 $v$ 的距离相同且为奇数的边数。[官方原题](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/files/wowiiaii.pdf#page=189)假设 $M\le1+\max_v(o(v)-h(v))$，结论是每个包含极小的全支配集都达到最小基数。注意左边在补图上计算，右边在原图上计算。没有补图边时，本文约定最大值为零；完全图不依赖这一约定也满足结论。
+设 $G$ 是 $n>1$ 阶有限简单连通图，令 $M=\max_{xy\in E(\overline G)}|N_{\overline G}(x)\cup N_{\overline G}(y)|$。对顶点 $v$，令 $o(v)$ 为到 $v$ 的距离为奇数的顶点数，$h(v)$ 为两个端点到 $v$ 的距离相同且为奇数的边数。[官方原题](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/index.html)假设 $M\le1+\max_v(o(v)-h(v))$，结论是每个包含极小的全支配集都达到最小基数。注意左边在补图上计算，右边在原图上计算。没有补图边时，本文约定最大值为零；完全图不依赖这一约定也满足结论。
 
 ## 证明
 

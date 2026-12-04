@@ -8,7 +8,7 @@ The [UHD catalogue](https://www.uhd.edu/academics/sciences/mathematics-statistic
 
 ## Construction and proof
 
-Take a central triangle and $m\ge1$ outer triangles, all disjoint. In each triangle designate one connector. Join each outer connector to the central connector, adding no other edges. The graph is connected and all new edges are bridges. Thus every vertex lies in exactly one triangle, so the denominator is (3$m+1$).
+Take a central triangle and $m\ge1$ outer triangles, all disjoint. In each triangle designate one connector. Join each outer connector to the central connector, adding no other edges. The graph is connected and all new edges are bridges. Thus every vertex lies in exactly one triangle, so the denominator is $3(m+1)$.
 
 Every triangle requires at least two vertices in any 2-dominating set. If both nonconnectors of a triangle are selected, this is immediate. Otherwise an omitted nonconnector has only its two neighbors within the triangle, so both must be selected. Conversely, choosing any two vertices in each triangle 2-dominates the whole graph. Hence $\gamma_2=2(m+1)$; there are exactly $3^{m+1}$ minimum sets.
 
