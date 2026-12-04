@@ -17,6 +17,6 @@ Both the original implication and the complement-component theorem passed the of
 
 ## Public replay / 公开复跑
 
-Pending for the first public proof commit. This is separate from the completed research audit above.
+The [repository-wide public replay](https://github.com/MarkClaf/wowii-results/actions/runs/47437178698) passed for 27 entries across 25 Lean packages. The [324 package job](https://github.com/MarkClaf/wowii-results/actions/runs/47437178698/job/145405372365) ran on exact public proof commit `a084636ac169c17f558c7b436a73f65f22dbb5fc`, completed the full Lake build (7,354 jobs) and verified coverage, locked fingerprints, exact theorem types and transitive axioms for both published declarations. Only the three allowed axioms listed above were found.
 
-首个公开证明提交的公开复跑待完成；上方的正式研究审计已经通过。
+公开复跑通过。该题的专属任务在上述固定公开证明提交上完成完整编译，并对原题和结构定理通过覆盖、命题及公理检查。随后仅调整了中英文稿的公式排版，Lean 文件未改。
