@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "targets": [
+    {
+      "id": "299",
+      "kind": "conjecture",
+      "module": "Wowii.Proofs.C299",
+      "theorem": "Wowii.Proofs.C299.verified",
+      "spec_module": "Wowii.Spec.C299",
+      "statement": "Wowii.Spec.C299.statement",
+      "spec_sha256": "78ee2a165fc3b4322216f12a44dea66168a8fe2b5be143d01234eb4624a1daaa",
+      "source_review": "verification/source/299.md"
+    },
+    {
+      "id": "299-no-degree-two",
+      "kind": "conjecture",
+      "module": "Wowii.Proofs.C299",
+      "theorem": "Wowii.Proofs.C299.verified_no_degree_two",
+      "spec_module": "Wowii.Spec.C299",
+      "statement": "Wowii.Spec.C299.noDegreeTwoStatement",
+      "spec_sha256": "78ee2a165fc3b4322216f12a44dea66168a8fe2b5be143d01234eb4624a1daaa",
+      "source_review": "verification/source/299.md"
+    }
+  ]
+}
