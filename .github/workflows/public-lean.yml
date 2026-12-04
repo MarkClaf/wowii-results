@@ -1,0 +1,104 @@
+name: Public Lean verification
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '**/lean/**'
+      - '.github/workflows/public-lean.yml'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: public-lean-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  inventory:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    outputs:
+      packages: ${{ steps.inventory.outputs.packages }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - name: Inventory public Lean packages and ensure coverage
+        id: inventory
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import json
+          import os
+          import re
+          from pathlib import Path
+
+          packages = sorted(p.parent for p in Path(".").glob("*/lean/lean-toolchain"))
+          if not packages:
+              raise SystemExit("No Lean packages found")
+          discovered = set()
+          for package in packages:
+              if not re.fullmatch(r"[0-9][0-9a-z-]*/lean", package.as_posix()):
+                  raise SystemExit(f"Unexpected package path: {package}")
+              for required in ("lakefile.toml", "lake-manifest.json", "tools/lean_audit.py"):
+                  if not (package / required).is_file():
+                      raise SystemExit(f"Missing {required} in {package}")
+              config = json.loads((package / "verification/targets.json").read_text())
+              if config.get("schema") != 1 or not config.get("targets"):
+                  raise SystemExit(f"Empty or unknown manifest: {package}")
+              discovered.update(str(t["id"]) for t in config["targets"])
+          papers = {p.parent.name for p in Path(".").glob("*/en.md")
+                    if re.fullmatch(r"[0-9]+[a-z]?", p.parent.name)}
+          if not papers or papers - discovered:
+              raise SystemExit(f"Write-ups with no Lean target: {sorted(papers - discovered)}")
+          print(f"Checking {len(papers)} published entries across {len(packages)} Lean packages.")
+          with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as output:
+              print("packages=" + json.dumps([p.as_posix() for p in packages]), file=output)
+          PY
+
+  verify:
+    name: Verify ${{ matrix.package }}
+    needs: inventory
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        package: ${{ fromJSON(needs.inventory.outputs.packages) }}
+    defaults:
+      run:
+        working-directory: ${{ matrix.package }}
+        shell: bash
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - name: Check module coverage and fixed statements
+        run: |
+          printf 'Public commit: %s\n' "$GITHUB_SHA"
+          sha256sum lean-toolchain lake-manifest.json verification/targets.json
+          python3 tools/lean_audit.py --preflight
+      - name: Build with the official Lean action
+        uses: leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee # v1.7.1
+        with:
+          lake-package-directory: ${{ matrix.package }}
+          auto-config: false
+          build: true
+          test: false
+          lint: false
+          use-github-cache: false
+          use-mathlib-cache: true
+      - name: Audit exact statement types and transitive axioms
+        run: |
+          lean --version
+          lake --version
+          set -o pipefail
+          python3 tools/lean_audit.py | tee "$RUNNER_TEMP/wowii-audit.log"
+          {
+            printf '### Lean audit\n\nPublic commit: `%s`\n\n' "$GITHUB_SHA"
+            printf '\x60\x60\x60text\n'
+            cat "$RUNNER_TEMP/wowii-audit.log"
+            printf '\x60\x60\x60\n'
+          } >> "$GITHUB_STEP_SUMMARY"
