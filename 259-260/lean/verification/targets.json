@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "targets": [
+    {
+      "id": "259",
+      "kind": "conjecture",
+      "module": "Wowii.Proofs.C259C260",
+      "theorem": "Wowii.Proofs.C259C260.verified_259",
+      "spec_module": "Wowii.Spec.C259C260",
+      "statement": "Wowii.Spec.C259C260.statement259",
+      "spec_sha256": "cd7ada25e8b9f5c23fb007da82511d71507930abc96ecd84ef9de8d2b1200373",
+      "source_review": "verification/source/259-260.md"
+    },
+    {
+      "id": "260",
+      "kind": "conjecture",
+      "module": "Wowii.Proofs.C259C260",
+      "theorem": "Wowii.Proofs.C259C260.verified_260",
+      "spec_module": "Wowii.Spec.C259C260",
+      "statement": "Wowii.Spec.C259C260.statement260",
+      "spec_sha256": "cd7ada25e8b9f5c23fb007da82511d71507930abc96ecd84ef9de8d2b1200373",
+      "source_review": "verification/source/259-260.md"
+    },
+    {
+      "id": "259-260-arbitrary",
+      "kind": "conjecture",
+      "module": "Wowii.Proofs.C259C260",
+      "theorem": "Wowii.Proofs.C259C260.verified_arbitrary_set",
+      "spec_module": "Wowii.Spec.C259C260",
+      "statement": "Wowii.Spec.C259C260.arbitrarySetStatement",
+      "spec_sha256": "cd7ada25e8b9f5c23fb007da82511d71507930abc96ecd84ef9de8d2b1200373",
+      "source_review": "verification/source/259-260.md"
+    }
+  ]
+}

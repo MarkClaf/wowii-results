@@ -7,16 +7,16 @@ See the [prior-work and overlap audit](PRIOR-WORK-INDEX.md) for earlier proofs, 
 <!-- research-progress:start -->
 ## Research progress
 
-**21 published conjecture entries.** These counts describe the results in this archive, not the status of the entire WOWII catalogue.
+**23 published conjecture entries.** These counts describe the results in this archive, not the status of the entire WOWII catalogue.
 
 Expand a category to find a conjecture by number. Each number opens its English write-up.
 
 <details>
-<summary><strong>No other complete proof located</strong> (8)</summary>
+<summary><strong>No other complete proof located</strong> (10)</summary>
 
 No other complete proof of the exact statement was found in the sources checked. This is not a claim of priority.
 
-[#111](111/en.md) · [#182](182/en.md) · [#321](321/en.md) · [#323](323/en.md) · [#356](356/en.md) · [#434a](434a/en.md) · [#434b](434b/en.md) · [#434d](434d/en.md)
+[#111](111/en.md) · [#182](182/en.md) · [#259](259/en.md) · [#260](260/en.md) · [#321](321/en.md) · [#323](323/en.md) · [#356](356/en.md) · [#434a](434a/en.md) · [#434b](434b/en.md) · [#434d](434d/en.md)
 
 </details>
 
@@ -60,6 +60,8 @@ Results that depend on how a boundary case or a special convention is handled.
 | 182 | Proved: spanning-tree leaves and square-graph periphery, with an ambient-degree strengthening and odd-cycle equality classification | [English](182/en.md) · [中文](182/zh.md) | [Lean](182/lean/Wowii/Proofs/C182.lean) · [Audit](182/VERIFICATION.md) |
 | 235 | Proved and formalized: prior triameter bound with bipartite refinement; direct proof via a small connected core and distance packing | [English](235/en.md) · [中文](235/zh.md) | [Lean](235/lean/Wowii/Proofs/C235.lean) · [Audit](235/VERIFICATION.md) |
 | 241 | Known for trees; verified general closed-neighborhood bound and an unfloored result | [English](241/en.md) · [中文](241/zh.md) | [Lean](241/lean/Wowii/Proofs/C241.lean) · [Audit](241/VERIFICATION.md) |
+| 259 | Proved and formalized: external neighborhood of the maximum-degree vertices | [English](259/en.md) · [中文](259/zh.md) | [Lean](259-260/lean/Wowii/Proofs/C259C260.lean) · [Audit](259/VERIFICATION.md) |
+| 260 | Proved and formalized: external neighborhood of the peripheral vertices | [English](260/en.md) · [中文](260/zh.md) | [Lean](259-260/lean/Wowii/Proofs/C259C260.lean) · [Audit](260/VERIFICATION.md) |
 | 304 | Defined-domain proof and triangle refutation under zero-empty convention | [English](304/en.md) · [中文](304/zh.md) | [Lean](304/lean/Wowii/Proofs/C304.lean) · [Audit](304/VERIFICATION.md) |
 | 305 | True on defined domain; triangle refutes zero-empty convention; stronger at diameter two | [English](305/en.md) · [中文](305/zh.md) | [Lean](305/lean/Wowii/Proofs/C305.lean) · [Audit](305/VERIFICATION.md) |
 | 321 | Proved: average eccentricity, maximum transmission, and well-total-domination | [English](321/en.md) · [中文](321/zh.md) | [Lean source](321/lean/Wowii/Proofs/C321.lean) · [Verification record](321/VERIFICATION.md) |
