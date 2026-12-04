@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite this repository when referring to the collection. When referring to an individual result, also cite its write-up at the version you used and credit any prior work cited there."
+title: "Written on the Wall II — Verified Results"
+type: software
+authors:
+  - family-names: "Claf"
+    given-names: "Mark"
+repository-code: "https://github.com/MarkClaf/wowii-results"
+abstract: "A collection of bilingual mathematical write-ups, Lean 4 formalizations, and verification records for selected graph-theory conjectures from Written on the Wall II. See the individual write-ups for attribution and prior work."
