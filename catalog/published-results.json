@@ -20,6 +20,7 @@
     "432b": "known_proof_or_prior_bound",
     "434a": "no_other_complete_proof_located",
     "434b": "no_other_complete_proof_located",
-    "392b": "known_proof_or_prior_bound"
+    "392b": "known_proof_or_prior_bound",
+    "434d": "no_other_complete_proof_located"
   }
 }

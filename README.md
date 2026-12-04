@@ -7,16 +7,16 @@ See the [prior-work and overlap audit](PRIOR-WORK-INDEX.md) for earlier proofs, 
 <!-- research-progress:start -->
 ## Research progress
 
-**20 published conjecture entries.** These counts describe the results in this archive, not the status of the entire WOWII catalogue.
+**21 published conjecture entries.** These counts describe the results in this archive, not the status of the entire WOWII catalogue.
 
 Expand a category to find a conjecture by number. Each number opens its English write-up.
 
 <details>
-<summary><strong>No other complete proof located</strong> (7)</summary>
+<summary><strong>No other complete proof located</strong> (8)</summary>
 
 No other complete proof of the exact statement was found in the sources checked. This is not a claim of priority.
 
-[#111](111/en.md) · [#182](182/en.md) · [#321](321/en.md) · [#323](323/en.md) · [#356](356/en.md) · [#434a](434a/en.md) · [#434b](434b/en.md)
+[#111](111/en.md) · [#182](182/en.md) · [#321](321/en.md) · [#323](323/en.md) · [#356](356/en.md) · [#434a](434a/en.md) · [#434b](434b/en.md) · [#434d](434d/en.md)
 
 </details>
 
@@ -74,6 +74,7 @@ Results that depend on how a boundary case or a special convention is handled.
 | 432b | Independent Lean verification of a previously proved result, with a companion matching bound | [English](432b/en.md) · [中文](432b/zh.md) | [Lean source](432b/lean/Wowii/Proofs/C432b.lean) · [Verification record](432b/VERIFICATION.md) |
 | 434a | Proved and generalized: independent domination via complement degeneracy | [English](434a/en.md) · [中文](434a/zh.md) | [Lean](434a/lean/Wowii/Proofs/C434a.lean) · [Audit](434a/VERIFICATION.md) |
 | 434b | Both clauses proved; unified 434a–434b independent-domination bound | [English](434b/en.md) · [中文](434b/zh.md) | [Lean](434b/lean/Wowii/Proofs/C434b.lean) · [Joint audit](434b/VERIFICATION.md) |
+| 434d | Proved: distance-four packing and independent domination | [English](434d/en.md) · [中文](434d/zh.md) | [Lean](434d/lean/Wowii/Proofs/C434d.lean) · [Audit](434d/VERIFICATION.md) |
 | 446 | Independent Lean verification of Dubey’s earlier proof, with a general k-independence bound | [English](446/en.md) · [中文](446/zh.md) | [Lean](446/lean/Wowii/Proofs/C446.lean) · [Audit](446/VERIFICATION.md) |
 
 Each entry links to the English and Chinese write-ups, the Lean sources, and a verification record identifying the exact statements checked. The write-ups credit prior work and disclose AI assistance.

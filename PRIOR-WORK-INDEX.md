@@ -1,6 +1,6 @@
 # Prior-work and overlap audit / 先行工作与重复审查
 
-Checked 4 December 2026 UTC. The 19 catalogue entries do not represent priority claims or necessarily independent proof techniques. This audit distinguishes the original statement from the proof, witness, strengthening, and reproducible Lean work.
+Checked 4 December 2026 UTC. The 21 catalogue entries do not represent priority claims or necessarily independent proof techniques. This audit distinguishes the original statement from the proof, witness, strengthening, and reproducible Lean work.
 
 | WOWII | Other public work | What this repository retains |
 | --- | --- | --- |
@@ -23,10 +23,11 @@ Checked 4 December 2026 UTC. The 19 catalogue entries do not represent priority 
 | [432b](432b/en.md#literature-check-update) | [Argon Lab](https://extremal-combinatorics-lab-650ebf.gitlab.io/) gives a complete proof covering both graph cases. | Lean verification and the distinct matching-bound statement. |
 | [434a](434a/en.md) | [Argon Lab](https://extremal-combinatorics-lab-650ebf.gitlab.io/) claims the result; its displayed inference about all minimum-degree vertices and r-trees fails. | Independent deletion lemma, exact proof and extensions. |
 | [434b](434b/en.md) | [Argon Lab](https://extremal-combinatorics-lab-650ebf.gitlab.io/) proves the first clause, but the second uses the invalid inference also described for 434a. | Both exact clauses and the common 434a–434b strengthening. Count the unified theorem once as a contribution. |
+| [434d](434d/en.md) | [Argon Lab](https://extremal-combinatorics-lab-650ebf.gitlab.io/) lists a resolution claim; no complete matching earlier proof was located in the sources checked. | Independent distance-four packing proof, closed-neighborhood strengthening, and exact Lean verification. |
 | [446](446/en.md) | [Dubey's worklog](https://gist.github.com/siddhantdubey/22f22a7a23db5174ee59e32eaa8724aa/fdb1276794056c8af4a3ba730383f7e9629bb87c#file-gistfile1-txt-L915) has the same injection for the original case. | Independent Lean verification and general-`k` variants, not priority for the original. |
 
 - **Result-level overlap:** nine affirmative originals have a complete other proof or follow from prior bounds with an elementary adjustment (157, 235, 241, 342, 344, 381, 392b, 432b, 446). Both original refutations were previously known (369, 401b). For 369 the minimum-order result overlaps but the audited witness does not; for 401b even the cited witness and family overlap.
-- **No complete matching proof located:** 111, 182, 321, 323, 356, 434a, 434b, based on the sources checked. Several have an external claim or relevant partial argument. None is asserted to be a first proof. The two scope audits, 304 and 305, are counted separately from this list.
+- **No complete matching proof located:** 111, 182, 321, 323, 356, 434a, 434b, 434d, based on the sources checked. Several have an external claim or relevant partial argument. None is asserted to be a first proof. The two scope audits, 304 and 305, are counted separately from this list.
 - **Internal source reuse:** 342 and 344 share one package and CI run but use separately audited propositions. The 304 replay package contains byte-identical copies of the 305 specification and proof; 434b likewise includes unchanged 434a files. These are dependencies, not additional results. The same $`K_3`$ witnesses the zero-empty issue for 304 and 305, but against different inequalities. No duplicate catalogue row was found.
 - **Scope of this review:** public papers, official entries, known repository notes, and targeted searches. A missing source is not proof of originality.
 

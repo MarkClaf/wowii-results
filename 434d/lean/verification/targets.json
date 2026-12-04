@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "targets": [
+    {
+      "id": "434d",
+      "kind": "conjecture",
+      "module": "Wowii.Proofs.C434d",
+      "theorem": "Wowii.Proofs.C434d.verified",
+      "spec_module": "Wowii.Spec.C434d",
+      "statement": "Wowii.Spec.C434d.statement",
+      "spec_sha256": "417fbfd67601d12fa84f0ae663b185fb8177d7f322f711214e6b57b6b9f669a1",
+      "source_review": "verification/source/434d.md"
+    },
+    {
+      "id": "434d-packing",
+      "kind": "conjecture",
+      "module": "Wowii.Proofs.C434d",
+      "theorem": "Wowii.Proofs.C434d.verified_packing",
+      "spec_module": "Wowii.Spec.C434d",
+      "statement": "Wowii.Spec.C434d.packingStatement",
+      "spec_sha256": "417fbfd67601d12fa84f0ae663b185fb8177d7f322f711214e6b57b6b9f669a1",
+      "source_review": "verification/source/434d.md"
+    },
+    {
+      "id": "434d-closed-neighborhood",
+      "kind": "conjecture",
+      "module": "Wowii.Proofs.C434d",
+      "theorem": "Wowii.Proofs.C434d.verified_closedNbr",
+      "spec_module": "Wowii.Spec.C434d",
+      "statement": "Wowii.Spec.C434d.closedNbrStatement",
+      "spec_sha256": "417fbfd67601d12fa84f0ae663b185fb8177d7f322f711214e6b57b6b9f669a1",
+      "source_review": "verification/source/434d.md"
+    }
+  ]
+}
