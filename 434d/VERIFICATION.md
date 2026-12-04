@@ -20,9 +20,9 @@ The original conjecture and two stronger statements passed the official Lean Act
 
 ## Public replay / 公开复跑
 
-The public replay has not yet completed. The [public workflow](https://github.com/MarkClaf/wowii-results/actions/workflows/public-lean.yml) verifies this exported package independently.
+The [public workflow](https://github.com/MarkClaf/wowii-results/actions/runs/47397978603) passed on public commit `95d1ded280e981a36f0640089068564fbea4cc6b`. The [434d job](https://github.com/MarkClaf/wowii-results/actions/runs/47397978603/job/145268665654) completed the full Lake build (7,354 jobs) and checked the exact types and transitive axioms of all three declarations; only the three allow-listed axioms above were found.
 
-公开复跑尚未完成。核对公开 CI 的精确提交与审计日志后，结果将记录在这里。
+公开仓库在上述固定提交上独立复跑通过。434d 的原题及两条加强命题均完成完整构建、精确命题一致性检查和公理依赖审计。
 
 ## Reproduction / 复现
 
