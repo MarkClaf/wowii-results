@@ -11,8 +11,8 @@ permissions:
   contents: read
 
 concurrency:
-  group: public-lean-${{ github.ref }}
-  cancel-in-progress: true
+  group: public-lean-${{ github.sha }}
+  cancel-in-progress: false
 
 jobs:
   inventory:

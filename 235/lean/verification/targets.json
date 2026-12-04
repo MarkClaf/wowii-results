@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "targets": [
+    {
+      "id": "235",
+      "kind": "conjecture",
+      "module": "Wowii.Proofs.C235",
+      "theorem": "Wowii.Proofs.C235.verified",
+      "spec_module": "Wowii.Spec.C235",
+      "statement": "Wowii.Spec.C235.statement",
+      "spec_sha256": "f1682f6a3e18667b9803007254e839e7cd81ee1292efc5ca7780c409cf167a29",
+      "source_review": "verification/source/235.md"
+    }
+  ]
+}
