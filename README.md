@@ -7,7 +7,7 @@ See the [prior-work and overlap audit](PRIOR-WORK-INDEX.md) for earlier proofs, 
 <!-- research-progress:start -->
 ## Research progress
 
-**23 published conjecture entries.** These counts describe the results in this archive, not the status of the entire WOWII catalogue.
+**24 published conjecture entries.** These counts describe the results in this archive, not the status of the entire WOWII catalogue.
 
 Expand a category to find a conjecture by number. Each number opens its English write-up.
 
@@ -26,6 +26,15 @@ No other complete proof of the exact statement was found in the sources checked.
 Includes independent Lean verification, new formalizations, and extensions of previously known results.
 
 [#157](157/en.md) · [#235](235/en.md) · [#241](241/en.md) · [#342](342/en.md) · [#344](344/en.md) · [#381](381/en.md) · [#392b](392b/en.md) · [#432b](432b/en.md) · [#446](446/en.md)
+
+</details>
+
+<details>
+<summary><strong>No other complete counterexample located</strong> (1)</summary>
+
+A reproducible refutation is included here; no earlier complete matching counterexample was found in the sources checked. This is not a claim of priority.
+
+[#186](186/en.md)
 
 </details>
 
@@ -58,6 +67,7 @@ Results that depend on how a boundary case or a special convention is handled.
 | 111 | Proved: sharp local-independence bound, with equality for every independence number ≥ 2 | [English](111/en.md) · [中文](111/zh.md) | [Lean](111/lean/Wowii/Proofs/C111.lean) · [Audit](111/VERIFICATION.md) |
 | 157 | Lean verification of [Afrasyab’s earlier result](157/PRIOR-WORK.md); sharpness constructions for every positive radial edge count are in the write-up, outside the Lean audit | [English](157/en.md) · [中文](157/zh.md) | [Lean source](157/lean/Wowii/Proofs/C157.lean) · [Verification record](157/VERIFICATION.md) |
 | 182 | Proved: spanning-tree leaves and square-graph periphery, with an ambient-degree strengthening and odd-cycle equality classification | [English](182/en.md) · [中文](182/zh.md) | [Lean](182/lean/Wowii/Proofs/C182.lean) · [Audit](182/VERIFICATION.md) |
+| 186 | Refuted and formalized: an eight-vertex graph gives 10 < 11 under the original-graph neighborhood and set-distance convention | [English](186/en.md) · [中文](186/zh.md) | [Lean](186/lean/Wowii/Proofs/C186.lean) · [Audit](186/VERIFICATION.md) |
 | 235 | Proved and formalized: prior triameter bound with bipartite refinement; direct proof via a small connected core and distance packing | [English](235/en.md) · [中文](235/zh.md) | [Lean](235/lean/Wowii/Proofs/C235.lean) · [Audit](235/VERIFICATION.md) |
 | 241 | Known for trees; verified general closed-neighborhood bound and an unfloored result | [English](241/en.md) · [中文](241/zh.md) | [Lean](241/lean/Wowii/Proofs/C241.lean) · [Audit](241/VERIFICATION.md) |
 | 259 | Proved and formalized: external neighborhood of the maximum-degree vertices | [English](259/en.md) · [中文](259/zh.md) | [Lean](259-260/lean/Wowii/Proofs/C259C260.lean) · [Audit](259/VERIFICATION.md) |

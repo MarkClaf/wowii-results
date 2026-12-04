@@ -25,6 +25,11 @@ GROUPS = {
         "Known proofs or results from prior bounds",
         "Includes independent Lean verification, new formalizations, and extensions of previously known results.",
     ),
+    "no_other_complete_counterexample_located": (
+        "No other complete counterexample located",
+        "A reproducible refutation is included here; no earlier complete matching counterexample "
+        "was found in the sources checked. This is not a claim of priority.",
+    ),
     "known_counterexample": (
         "Previously published counterexamples",
         "Includes independent checks, alternate witnesses, or further information about known refutations.",

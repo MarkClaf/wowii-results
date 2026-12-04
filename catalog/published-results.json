@@ -4,6 +4,7 @@
     "111": "no_other_complete_proof_located",
     "157": "known_proof_or_prior_bound",
     "182": "no_other_complete_proof_located",
+    "186": "no_other_complete_counterexample_located",
     "235": "known_proof_or_prior_bound",
     "241": "known_proof_or_prior_bound",
     "259": "no_other_complete_proof_located",
