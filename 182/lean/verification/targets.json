@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "targets": [
+    {
+      "id": "182",
+      "kind": "conjecture",
+      "module": "Wowii.Proofs.C182",
+      "theorem": "Wowii.Proofs.C182.verified",
+      "spec_module": "Wowii.Spec.C182",
+      "statement": "Wowii.Spec.C182.statement",
+      "spec_sha256": "2d18775362de74f64661764ad041e6896557ea53371ca9030d1c1f0e976eceb3",
+      "source_review": "verification/source/182.md"
+    },
+    {
+      "id": "182-ambient",
+      "kind": "conjecture",
+      "module": "Wowii.Proofs.C182",
+      "theorem": "Wowii.Proofs.C182.verified_ambient",
+      "spec_module": "Wowii.Spec.C182",
+      "statement": "Wowii.Spec.C182.ambientStatement",
+      "spec_sha256": "2d18775362de74f64661764ad041e6896557ea53371ca9030d1c1f0e976eceb3",
+      "source_review": "verification/source/182.md"
+    },
+    {
+      "id": "182-equality",
+      "kind": "conjecture",
+      "module": "Wowii.Proofs.C182",
+      "theorem": "Wowii.Proofs.C182.verified_equality",
+      "spec_module": "Wowii.Spec.C182",
+      "statement": "Wowii.Spec.C182.equalityStatement",
+      "spec_sha256": "2d18775362de74f64661764ad041e6896557ea53371ca9030d1c1f0e976eceb3",
+      "source_review": "verification/source/182.md"
+    }
+  ]
+}
