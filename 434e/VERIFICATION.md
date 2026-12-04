@@ -20,9 +20,9 @@ The original conjecture and both auxiliary results passed the independent offici
 
 ## Public replay / 公开复跑
 
-The [public workflow](https://github.com/MarkClaf/wowii-results/actions/workflows/public-lean.yml) independently checks the exported package. Its result is pending.
+The [public workflow](https://github.com/MarkClaf/wowii-results/actions/runs/47412450586) passed on public proof commit `bbad28c36f7b821d7e821bf7377f6b531bafdf8d`. The [434e package job](https://github.com/MarkClaf/wowii-results/actions/runs/47412450586/job/145319424994) completed the full Lake build (7,354 jobs), locked coverage, exact theorem types, and the transitive axiom audit for the original conjecture and both auxiliary results. Only the three allow-listed axioms above were found.
 
-公开包的独立复跑结果尚未记录。
+公开仓库在上述固定证明提交上独立复跑通过：原猜想及两条辅助结论均通过完整构建、覆盖、精确命题类型比对和公理依赖审计。
 
 ## Reproduction / 复现
 
