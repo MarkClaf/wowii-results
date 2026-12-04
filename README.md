@@ -40,6 +40,10 @@ Every newly published Lean proof triggers this replay. The corresponding entryâ€
 
 This public replay is separate from the original research-repository audits cited in each `VERIFICATION.md`. It checks the formalized targets in the public packages, not paper-only claims or optional computational certificates that are not in their Lean manifests. The [v1.0.0 release](https://github.com/MarkClaf/wowii-results/releases/tag/v1.0.0) remains unchanged.
 
+### CI action dependencies
+
+Use stable upstream releases and pin each action to its full commit SHA. For JavaScript actions, including those called by composite actions, check the pinned action metadata for Node.js 24 support and review the release notes before upgrading. Keep action-runtime changes separate from Lean and Mathlib pins and proof/audit logic. Confirm the public replay after changes; do not use a runtime override to hide deprecated dependencies.
+
 ## Licenses
 
 Original manuscript text is licensed under CC BY 4.0; original Lean code and verification tools are licensed under Apache 2.0. See [license scope and third-party exclusions](LICENSES.md).

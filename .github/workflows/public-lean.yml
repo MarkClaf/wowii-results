@@ -21,7 +21,7 @@ jobs:
     outputs:
       packages: ${{ steps.inventory.outputs.packages }}
     steps:
-      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1 (Node.js 24)
         with:
           persist-credentials: false
       - name: Inventory public Lean packages and ensure coverage
@@ -72,7 +72,7 @@ jobs:
         working-directory: ${{ matrix.package }}
         shell: bash
     steps:
-      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1 (Node.js 24)
         with:
           persist-credentials: false
       - name: Check module coverage and fixed statements
