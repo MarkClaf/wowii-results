@@ -83,7 +83,7 @@ The [public GitHub Actions workflow](https://github.com/MarkClaf/wowii-results/a
 
 The [19-entry public replay](https://github.com/MarkClaf/wowii-results/actions/runs/47329233961) passed all 18 Lean packages, including Conjecture 235. See the workflow page above for later runs.
 
-Every newly published Lean proof triggers this replay. The corresponding entry’s `VERIFICATION.md` links to the public run for its proof commit, with the outcome recorded when the audit finishes. Documentation-only updates do not trigger another build.
+Every newly published Lean proof triggers this replay. The corresponding entry’s `VERIFICATION.md` links to the public run for its proof commit, with the outcome recorded when the audit finishes. Edits limited to the top-level README or per-entry verification notes do not trigger another Lean build. Changes within a replay package, including its source correspondence notes, do.
 
 This public replay is separate from the original research-repository audits cited in each `VERIFICATION.md`. It checks the formalized targets in the public packages, not paper-only claims or optional computational certificates that are not in their Lean manifests.
 
