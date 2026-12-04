@@ -89,7 +89,9 @@ This public replay is separate from the original research-repository audits cite
 
 ## Versions and citation
 
-The default branch is the current archive. The [v1.0.0 release](https://github.com/MarkClaf/wowii-results/releases/tag/v1.0.0) is a fixed citation snapshot of the first 18 entries and does not include Conjecture 235. Its [citation metadata](https://github.com/MarkClaf/wowii-results/blob/v1.0.0/CITATION.cff) is for the collection at that version. For an individual result, cite the write-up at the commit or release consulted.
+The latest tagged release is [v1.0.1](https://github.com/MarkClaf/wowii-results/releases/tag/v1.0.1), a fixed citation snapshot covering 19 entries. It adds Conjecture 235, standardizes the math layout across all 38 English and Chinese write-ups, and includes the published corrections and public Lean verification records. Use the [v1.0.1 citation metadata](https://github.com/MarkClaf/wowii-results/blob/v1.0.1/CITATION.cff) when citing this version of the collection.
+
+The default branch is the current archive and may include changes made after the latest tag. For an individual result, cite the write-up at the release or commit you consulted. The [v1.0.0 release](https://github.com/MarkClaf/wowii-results/releases/tag/v1.0.0) remains available as the historical snapshot of the first 18 entries, before Conjecture 235 was added.
 
 Published corrections are recorded in [Corrections](CORRECTIONS.md). Fixed citation snapshots are not rewritten.
 
