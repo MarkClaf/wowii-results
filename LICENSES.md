@@ -1,5 +1,12 @@
 # Licenses
 
-- The original English and Chinese manuscript text in `157/en.md`, `157/zh.md`, `321/en.md`, `321/zh.md`, `342/en.md`, `342/zh.md`, `344/en.md`, `344/zh.md`, `356/en.md`, `356/zh.md`, `381/en.md`, `381/zh.md`, `432b/en.md`, `432b/zh.md`, `446/en.md`, and `446/zh.md` is available under [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/legalcode.en), to the extent licensable. For attribution, identify the paper title and link to this repository; indicate changes.
-- The original Lean package and verification tooling under `157/lean/`, `321/lean/`, `342-344/lean/`, `356/lean/` and `381/lean/`, `432b/lean/`, and `446/lean/` are available under [Apache License 2.0](381/lean/LICENSE), to the extent licensable. Imported dependencies remain under their respective upstream licenses.
-- This notice makes no claim to ownership of mathematical facts, quoted third-party material, the original conjecture catalogue, or its authors' work. Attribution and AI contribution disclosures are in the papers.
+This repository uses separate licenses for manuscript text and code.
+
+| Material | Scope | License |
+| --- | --- | --- |
+| Manuscripts | Original text in the English and Chinese manuscripts (`<conjecture-id>/en.md` and `<conjecture-id>/zh.md`) | [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/legalcode.en) |
+| Lean code and verification tools | Original code in the per-result Lean packages (`<conjecture-id>/lean/`), including shared packages such as `342-344/lean/`, and the original verification scripts shipped with them | [Apache License 2.0](182/lean/LICENSE) |
+
+These licenses apply to the extent the material can be licensed by its rights holders, unless a file explicitly states otherwise. For manuscript reuse, cite the manuscript title and credited author(s), link to the source and license, and indicate changes.
+
+Third-party quotations, the official conjecture catalogue and its wording, and upstream code and dependencies are not relicensed here. They remain subject to their own terms. This notice does not claim exclusive rights over mathematical facts. See the individual manuscripts for attribution, prior-work references, and AI contribution disclosures.

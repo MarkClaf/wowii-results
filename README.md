@@ -31,4 +31,4 @@ Each future entry will identify the exact official conjecture and scope, cite pr
 
 ## Licenses
 
-[CC BY 4.0 for the papers; Apache 2.0 for the Lean package](LICENSES.md), to the extent licensable.
+Original manuscript text is licensed under CC BY 4.0; original Lean code and verification tools are licensed under Apache 2.0. See [license scope and third-party exclusions](LICENSES.md).
