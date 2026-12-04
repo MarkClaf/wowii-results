@@ -16,9 +16,9 @@ The official private Lean Action on the frozen research commit `630693b876dcb571
 
 ## Public replay / 公开复跑
 
-Public replay for the exported package is pending in the [public workflow](https://github.com/MarkClaf/wowii-results/actions/workflows/public-lean.yml).
+The [public 186 package job](https://github.com/MarkClaf/wowii-results/actions/runs/47402162602/job/145283260703) passed on public proof commit `85bbb15672df7f4803da162b316633f59750cfeb`. The full Lake build completed 7,354 jobs. Locked coverage, exact theorem type and transitive axiom checks all passed; only the three allow-listed axioms above were found. Later documentation-only rendering fixes did not change the verified Lean files.
 
-公开仓库的独立复跑尚未完成。
+公开包已在上述固定证明提交上完成独立复跑。完整构建、命题一致性与公理依赖审计均通过。后续排版修正没有改动 Lean 源码。
 
 ## Reproduction / 复现
 
