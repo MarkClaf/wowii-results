@@ -1,6 +1,6 @@
 # Written on the Wall II — Verified Results
 
-This repository is an archive for independently reviewed solutions to graph-theory conjectures from [Written on the Wall II](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/index.html). It is not the official catalogue.
+This public archive collects Lean-checked proofs, counterexamples, and scope analyses for graph-theory conjectures from [Written on the Wall II](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/index.html). It is not the official catalogue. Lean verification is not a claim of external peer review.
 
 See the [prior-work and overlap audit](PRIOR-WORK-INDEX.md) for earlier proofs, repeated witnesses, and shared Lean dependencies. An indexed result is not a priority claim.
 
@@ -56,7 +56,7 @@ Results that depend on how a boundary case or a special convention is handled.
 | Conjecture | Result | Papers | Lean and verification |
 | --- | --- | --- | --- |
 | 111 | Proved: sharp local-independence bound, with equality for every independence number ≥ 2 | [English](111/en.md) · [中文](111/zh.md) | [Lean](111/lean/Wowii/Proofs/C111.lean) · [Audit](111/VERIFICATION.md) |
-| 157 | Independent Lean verification of [Afrasyab’s earlier proved result](157/PRIOR-WORK.md); sharp constructions for all positive radial edge counts | [English](157/en.md) · [中文](157/zh.md) | [Lean source](157/lean/Wowii/Proofs/C157.lean) · [Verification record](157/VERIFICATION.md) |
+| 157 | Lean verification of [Afrasyab’s earlier result](157/PRIOR-WORK.md); sharpness constructions for every positive radial edge count are in the write-up, outside the Lean audit | [English](157/en.md) · [中文](157/zh.md) | [Lean source](157/lean/Wowii/Proofs/C157.lean) · [Verification record](157/VERIFICATION.md) |
 | 182 | Proved: spanning-tree leaves and square-graph periphery, with an ambient-degree strengthening and odd-cycle equality classification | [English](182/en.md) · [中文](182/zh.md) | [Lean](182/lean/Wowii/Proofs/C182.lean) · [Audit](182/VERIFICATION.md) |
 | 235 | Proved and formalized: prior triameter bound with bipartite refinement; direct proof via a small connected core and distance packing | [English](235/en.md) · [中文](235/zh.md) | [Lean](235/lean/Wowii/Proofs/C235.lean) · [Audit](235/VERIFICATION.md) |
 | 241 | Known for trees; verified general closed-neighborhood bound and an unfloored result | [English](241/en.md) · [中文](241/zh.md) | [Lean](241/lean/Wowii/Proofs/C241.lean) · [Audit](241/VERIFICATION.md) |
@@ -67,29 +67,29 @@ Results that depend on how a boundary case or a special convention is handled.
 | 342 | Known result, independently verified: isolated supports and annihilation number | [English](342/en.md) · [中文](342/zh.md) | [Lean](342-344/lean/Wowii/Proofs/C342344.lean) · [Audit](342/VERIFICATION.md) |
 | 344 | Known result, independently verified: support-and-leaf components | [English](344/en.md) · [中文](344/zh.md) | [Lean](342-344/lean/Wowii/Proofs/C342344.lean) · [Audit](344/VERIFICATION.md) |
 | 356 | Proved: sharp coefficient 2 between total domination and average leaf distance | [English](356/en.md) · [中文](356/zh.md) | [Lean source](356/lean/Wowii/Proofs/C356.lean) · [Verification record](356/VERIFICATION.md) |
-| 369 | Refuted: audited 31- and 29-vertex examples, independent minimum-order certificate | [English](369/en.md) · [中文](369/zh.md) | [Lean](369/lean/Wowii/Proofs/C369.lean) · [Audit](369/VERIFICATION.md) |
+| 369 | Refuted in Lean with 31- and 29-vertex witnesses; a separate computational certificate establishes minimum order (not a Lean target) | [English](369/en.md) · [中文](369/zh.md) | [Lean](369/lean/Wowii/Proofs/C369.lean) · [Audit](369/VERIFICATION.md) |
 | 381 | Independent Lean verification of an [earlier proved result](381/PRIOR-WORK.md); complete original tree domain | [English](381/en.md) · [中文](381/zh.md) | [Lean source](381/lean/Wowii/Proofs/C381.lean) · [Verification record](381/VERIFICATION.md) |
 | 401b | Earlier star-of-triangles counterexample, independently verified in Lean | [English](401b/en.md) · [中文](401b/zh.md) | [Lean](401b/lean/Wowii/Proofs/C401b.lean) · [Audit](401b/VERIFICATION.md) |
-| 432b | Proved: independent domination, distance parity, and a companion matching bound | [English](432b/en.md) · [中文](432b/zh.md) | [Lean source](432b/lean/Wowii/Proofs/C432b.lean) · [Verification record](432b/VERIFICATION.md) |
+| 432b | Independent Lean verification of a previously proved result, with a companion matching bound | [English](432b/en.md) · [中文](432b/zh.md) | [Lean source](432b/lean/Wowii/Proofs/C432b.lean) · [Verification record](432b/VERIFICATION.md) |
 | 434a | Proved and generalized: independent domination via complement degeneracy | [English](434a/en.md) · [中文](434a/zh.md) | [Lean](434a/lean/Wowii/Proofs/C434a.lean) · [Audit](434a/VERIFICATION.md) |
 | 434b | Both clauses proved; unified 434a–434b independent-domination bound | [English](434b/en.md) · [中文](434b/zh.md) | [Lean](434b/lean/Wowii/Proofs/C434b.lean) · [Joint audit](434b/VERIFICATION.md) |
 | 446 | Independent Lean verification of Dubey’s earlier proof, with a general k-independence bound | [English](446/en.md) · [中文](446/zh.md) | [Lean](446/lean/Wowii/Proofs/C446.lean) · [Audit](446/VERIFICATION.md) |
 
-Each future entry will identify the exact official conjecture and scope, cite prior work, include self-contained English and Chinese proof notes (or an explicit counterexample), and provide a Lean formalization with reproducible verification information. Only results that pass full statement and axiom checks will be listed. Corrections, if needed, will be documented explicitly.
+Each entry links to the English and Chinese write-ups, the Lean sources, and a verification record identifying the exact statements checked. The write-ups credit prior work and disclose AI assistance.
 
 ## Public Lean verification
 
 The [public GitHub Actions workflow](https://github.com/MarkClaf/wowii-results/actions/workflows/public-lean.yml) replays the Lean packages in this repository. It checks package and statement coverage, runs a full `lake build` with the pinned toolchain and dependencies, and checks exact theorem types and transitive axiom dependencies. Open a run and its package jobs to see the checked commit and the build and audit logs.
 
-The [initial public replay](https://github.com/MarkClaf/wowii-results/actions/runs/47325806326) passed all 17 packages covering the first 18 entries.
+The [19-entry public replay](https://github.com/MarkClaf/wowii-results/actions/runs/47329233961) passed all 18 Lean packages, including Conjecture 235. See the workflow page above for later runs.
 
 Every newly published Lean proof triggers this replay. The corresponding entry’s `VERIFICATION.md` links to the public run for its proof commit, with the outcome recorded when the audit finishes. Documentation-only updates do not trigger another build.
 
-This public replay is separate from the original research-repository audits cited in each `VERIFICATION.md`. It checks the formalized targets in the public packages, not paper-only claims or optional computational certificates that are not in their Lean manifests. The [v1.0.0 release](https://github.com/MarkClaf/wowii-results/releases/tag/v1.0.0) remains unchanged.
+This public replay is separate from the original research-repository audits cited in each `VERIFICATION.md`. It checks the formalized targets in the public packages, not paper-only claims or optional computational certificates that are not in their Lean manifests.
 
-### CI action dependencies
+## Versions and citation
 
-Use stable upstream releases and pin each action to its full commit SHA. For JavaScript actions, including those called by composite actions, check the pinned action metadata for Node.js 24 support and review the release notes before upgrading. Keep action-runtime changes separate from Lean and Mathlib pins and proof/audit logic. Confirm the public replay after changes; do not use a runtime override to hide deprecated dependencies.
+The default branch is the current archive. The [v1.0.0 release](https://github.com/MarkClaf/wowii-results/releases/tag/v1.0.0) is a fixed citation snapshot of the first 18 entries and does not include Conjecture 235. Its [citation metadata](https://github.com/MarkClaf/wowii-results/blob/v1.0.0/CITATION.cff) is for the collection at that version. For an individual result, cite the write-up at the commit or release consulted.
 
 ## Licenses
 
