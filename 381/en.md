@@ -2,33 +2,37 @@
 
 ## Abstract
 
-Let $T$ be a finite tree of order greater than two and $S$ its set of support vertices. We prove that the number of isolated vertices in the graph induced by the open neighborhood $N_T(S)$ is at most $(\Delta_T(S)-1)\gamma_t(T)$, where $\Delta_T(S)$ is the largest degree in $T$ attained by a support vertex. This proves Conjecture 381. The proof counts the neighbors of isolated supports after reserving one chosen neighbor for each such support. A Lean 4 formalization verifies the original rational inequality and positivity of its denominator.
+Let $`T`$ be a finite tree of order greater than two and $`S`$ its set of support vertices. We prove that the number of isolated vertices in the graph induced by the open neighborhood $`N_T(S)`$ is at most $`(\Delta_T(S)-1)\gamma_t(T)`$, where $`\Delta_T(S)`$ is the largest degree in $`T`$ attained by a support vertex. This proves Conjecture 381. The proof counts the neighbors of isolated supports after reserving one chosen neighbor for each such support. A Lean 4 formalization verifies the original rational inequality and positivity of its denominator.
 
 ## 1. Statement and context
 
 Graffiti.pc, maintained by Ermelinda DeLaViña, records this inequality as Conjecture 381 in *Written on the Wall II* [1]. Related work by DeLaViña, Larson, Pepper, and Waller [2,3] investigates support neighborhoods and bounds for total domination. In particular, the upper bounds involving isolates in [2] do not give the lower bound considered here. A previous computational report screened this conjecture [4]; finite screening is not used as a proof. Jonas J. Gebendorfer’s manuscript dated 14 October 2026 [5] already proves this full conjecture, and also gives a stronger general-graph result and a sharpness analysis. Its argument uses the connected components of a support–neighbor incidence graph. The short set-union argument presented here was developed independently but is a later verification of the same conjecture, not a first solution. See the [prior-work correction](PRIOR-WORK.md). We make no claim of priority or official acceptance.
 
-For a vertex $v$, write $N_T(v)$ for the open neighborhood and $d_T(v)=|N_T(v)|$ for its degree. A support vertex is adjacent to a vertex of degree one. Write
-$$
- S=\{s\in V(T):s\text{ is a support vertex}\},\quad
+For a vertex $`v`$, write $`N_T(v)`$ for the open neighborhood and $`d_T(v)=|N_T(v)|`$ for its degree. A support vertex is adjacent to a vertex of degree one. Write
+
+```math
+S=\{s\in V(T):s\text{ is a support vertex}\},\quad
  N_T(S)=\bigcup_{s\in S}N_T(s),\quad
  \Delta_T(S)=\max_{s\in S}d_T(s).
-$$
-The degree is taken in $T$, not in $T[S]$, in agreement with glossary entries 46 and 70 of [1]. Here $T[X]$ means the subgraph induced by $X$. Let $i(H)$ denote the number of isolated vertices of a graph $H$. A total dominating set $D$ requires every vertex, including those of $D$, to have a neighbor in $D$, and $\gamma_t(T)$ is the minimum cardinality of such a set. The entire vertex set is total dominating since $T$ is connected and has more than one vertex. Such a tree has a leaf, so $S\ne\varnothing$. Every support has degree at least two: two adjacent vertices of degree one would constitute an entire connected component of order two. In particular $\Delta_T(S)-1>0$.
+```
 
-**Theorem.** If $T$ is a finite tree of order greater than two, then
-$$
- \gamma_t(T)\ \ge\ \frac{i(T[N_T(S)])}{\Delta_T(S)-1}.
-$$
+The degree is taken in $`T`$, not in $`T[S]`$, in agreement with glossary entries 46 and 70 of [1]. Here $`T[X]`$ means the subgraph induced by $`X`$. Let $`i(H)`$ denote the number of isolated vertices of a graph $`H`$. A total dominating set $`D`$ requires every vertex, including those of $`D`$, to have a neighbor in $`D`$, and $`\gamma_t(T)`$ is the minimum cardinality of such a set. The entire vertex set is total dominating since $`T`$ is connected and has more than one vertex. Such a tree has a leaf, so $`S\ne\varnothing`$. Every support has degree at least two: two adjacent vertices of degree one would constitute an entire connected component of order two. In particular $`\Delta_T(S)-1>0`$.
+
+**Theorem.** If $`T`$ is a finite tree of order greater than two, then
+
+```math
+\gamma_t(T)\ \ge\ \frac{i(T[N_T(S)])}{\Delta_T(S)-1}.
+```
 
 ## 2. Proof
 
-Let $D$ be a minimum total dominating set. Every support $s$ lies in $D$: a leaf adjacent to $s$ has no other possible neighbor in $D$. Put $S_0=S\setminus N_T(S)$, and let $I$ be the set of isolates of $T[N_T(S)]$.
+Let $`D`$ be a minimum total dominating set. Every support $`s`$ lies in $`D`$: a leaf adjacent to $`s`$ has no other possible neighbor in $`D`$. Put $`S_0=S\setminus N_T(S)`$, and let $`I`$ be the set of isolates of $`T[N_T(S)]`$.
 
-Every $v\in I$ lies in $N_T(S)$, so there is at least one $s\in S$ adjacent to $v$. If such an $s$ belonged to $N_T(S)$, then $v$ and $s$ would be adjacent in $T[N_T(S)]$, a contradiction. Hence each such $s$ belongs to $S_0$.
+Every $`v\in I`$ lies in $`N_T(S)`$, so there is at least one $`s\in S`$ adjacent to $`v`$. If such an $`s`$ belonged to $`N_T(S)`$, then $`v`$ and $`s`$ would be adjacent in $`T[N_T(S)]`$, a contradiction. Hence each such $`s`$ belongs to $`S_0`$.
 
-For each $s\in S_0$, choose an adjacent $a_s\in D$; total domination makes this possible. Since $s$ has no support neighbor, $a_s\in D\setminus S$. With $A=\{a_s:s\in S_0\}$, every $v\in I\setminus A$ lies in some $N_T(s)\setminus\{a_s\}$ with $s\in S_0$. Consequently
-$$
+For each $`s\in S_0`$, choose an adjacent $`a_s\in D`$; total domination makes this possible. Since $`s`$ has no support neighbor, $`a_s\in D\setminus S`$. With $`A=\{a_s:s\in S_0\}`$, every $`v\in I\setminus A`$ lies in some $`N_T(s)\setminus\{a_s\}`$ with $`s\in S_0`$. Consequently
+
+```math
 \begin{aligned}
 |I|
  &\le |A|+\sum_{s\in S_0}(d_T(s)-1)\\
@@ -36,12 +40,13 @@ $$
  &\le (\Delta_T(S)-1)\bigl(|D\setminus S|+|S|\bigr)\\
  &= (\Delta_T(S)-1)\gamma_t(T).
 \end{aligned}
-$$
-The third line uses $S_0\subseteq S$ and $\Delta_T(S)-1\ge1$. Division by the positive denominator proves the theorem. The empty $S_0$ case is included: the same covering shows $I=\varnothing$. $\square$
+```
+
+The third line uses $`S_0\subseteq S`$ and $`\Delta_T(S)-1\ge1`$. Division by the positive denominator proves the theorem. The empty $`S_0`$ case is included: the same covering shows $`I=\varnothing`$. $`\square`$
 
 ## 3. Lean verification and reproducibility
 
-The [Lean package](lean/) represents an arbitrary $n$-vertex simple graph as a graph on $\mathrm{Fin}(n)$, and assumes exactly $n>2$ and the tree property. It defines the domination minimum over all total dominating sets and derives its existence from connectedness. The frozen target states denominator positivity and the original inequality over $\mathbb Q$. The proof is in [C381.lean](lean/Wowii/Proofs/C381.lean); the [verification record](VERIFICATION.md) gives the precise audited target, dependency pins, and commands. The final check used GitHub Actions to execute the full Lake build, compare the locked theorem type and audit its transitive axioms. AXLE was used as a preliminary verifier.
+The [Lean package](lean/) represents an arbitrary $`n`$-vertex simple graph as a graph on $`\mathrm{Fin}(n)`$, and assumes exactly $`n>2`$ and the tree property. It defines the domination minimum over all total dominating sets and derives its existence from connectedness. The frozen target states denominator positivity and the original inequality over $`\mathbb Q`$. The proof is in [C381.lean](lean/Wowii/Proofs/C381.lean); the [verification record](VERIFICATION.md) gives the precise audited target, dependency pins, and commands. The final check used GitHub Actions to execute the full Lake build, compare the locked theorem type and audit its transitive axioms. AXLE was used as a preliminary verifier.
 
 ## 4. Conclusion and contribution disclosure
 
