@@ -4,6 +4,53 @@ This repository is an archive for independently reviewed solutions to graph-theo
 
 See the [prior-work and overlap audit](PRIOR-WORK-INDEX.md) for earlier proofs, repeated witnesses, and shared Lean dependencies. An indexed result is not a priority claim.
 
+<!-- research-progress:start -->
+## Research progress
+
+**19 published conjecture entries.** These counts describe the results in this archive, not the status of the entire WOWII catalogue.
+
+Expand a category to find a conjecture by number. Each number opens its English write-up.
+
+<details>
+<summary><strong>No other complete proof located</strong> (7)</summary>
+
+No other complete proof of the exact statement was found in the sources checked. This is not a claim of priority.
+
+[#111](111/en.md) · [#182](182/en.md) · [#321](321/en.md) · [#323](323/en.md) · [#356](356/en.md) · [#434a](434a/en.md) · [#434b](434b/en.md)
+
+</details>
+
+<details>
+<summary><strong>Known proofs or results from prior bounds</strong> (8)</summary>
+
+Includes independent Lean verification, new formalizations, and extensions of previously known results.
+
+[#157](157/en.md) · [#235](235/en.md) · [#241](241/en.md) · [#342](342/en.md) · [#344](344/en.md) · [#381](381/en.md) · [#432b](432b/en.md) · [#446](446/en.md)
+
+</details>
+
+<details>
+<summary><strong>Previously published counterexamples</strong> (2)</summary>
+
+Includes independent checks, alternate witnesses, or further information about known refutations.
+
+[#369](369/en.md) · [#401b](401b/en.md)
+
+</details>
+
+<details>
+<summary><strong>Scope and convention analyses</strong> (2)</summary>
+
+Results that depend on how a boundary case or a special convention is handled.
+
+[#304](304/en.md) · [#305](305/en.md)
+
+</details>
+
+[Full results table](#results) · [Prior-work audit](PRIOR-WORK-INDEX.md) · [Public Lean verification](#public-lean-verification)
+
+<!-- research-progress:end -->
+
 ## Results
 
 | Conjecture | Result | Papers | Lean and verification |

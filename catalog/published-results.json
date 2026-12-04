@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "results": {
+    "111": "no_other_complete_proof_located",
+    "157": "known_proof_or_prior_bound",
+    "182": "no_other_complete_proof_located",
+    "235": "known_proof_or_prior_bound",
+    "241": "known_proof_or_prior_bound",
+    "304": "defined_scope",
+    "305": "defined_scope",
+    "321": "no_other_complete_proof_located",
+    "323": "no_other_complete_proof_located",
+    "342": "known_proof_or_prior_bound",
+    "344": "known_proof_or_prior_bound",
+    "356": "no_other_complete_proof_located",
+    "369": "known_counterexample",
+    "381": "known_proof_or_prior_bound",
+    "446": "known_proof_or_prior_bound",
+    "401b": "known_counterexample",
+    "432b": "known_proof_or_prior_bound",
+    "434a": "no_other_complete_proof_located",
+    "434b": "no_other_complete_proof_located"
+  }
+}
