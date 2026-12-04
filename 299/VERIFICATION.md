@@ -19,9 +19,9 @@ The exact original result and the degree-two-free strengthening passed the offic
 
 ## Public replay / 公开复跑
 
-The [public workflow](https://github.com/MarkClaf/wowii-results/actions/runs/47427877949) is replaying the full verification on public proof commit `a2bcc53b9fcbdfd5d7d84a02a3ec6e06971ecfa4`. The [299 package job](https://github.com/MarkClaf/wowii-results/actions/runs/47427877949/job/145373193778) is pending; this is not a completed public replay.
+The [public workflow](https://github.com/MarkClaf/wowii-results/actions/runs/47427877949) passed on proof commit `a2bcc53b9fcbdfd5d7d84a02a3ec6e06971ecfa4`. The [299 package job](https://github.com/MarkClaf/wowii-results/actions/runs/47427877949/job/145373193778) completed the full Lake build (7,354 jobs), source coverage, locked reference checks, exact theorem types, and transitive axiom audit for both declarations. Only the three allow-listed axioms above were found.
 
-公开 CI 正在上述固定提交上复跑，299 的独立任务链接见上；结果尚未确认。
+公开 CI 已在上述固定提交独立复跑通过。原猜想与加强定理均通过完整构建、目标覆盖、精确命题比对和传递公理依赖审计。
 
 ## Reproduction / 复现
 

@@ -97,7 +97,7 @@ Each entry links to the English and Chinese write-ups, the Lean sources, and a v
 
 The [public GitHub Actions workflow](https://github.com/MarkClaf/wowii-results/actions/workflows/public-lean.yml) replays the Lean packages in this repository. It checks package and statement coverage, runs a full `lake build` with the pinned toolchain and dependencies, and checks exact theorem types and transitive axiom dependencies. Open a run and its package jobs to see the checked commit and the build and audit logs.
 
-The [25-entry public replay](https://github.com/MarkClaf/wowii-results/actions/runs/47412450586) passed all 23 Lean packages.
+The [26-entry public replay](https://github.com/MarkClaf/wowii-results/actions/runs/47427877949) passed all 24 Lean packages.
 
 Every newly published Lean proof triggers this replay. The corresponding entry’s `VERIFICATION.md` links to the public run for its proof commit, with the outcome recorded when the audit finishes. Edits limited to the top-level README or per-entry verification notes do not trigger another Lean build. Changes within a replay package, including its source correspondence notes, do.
 
