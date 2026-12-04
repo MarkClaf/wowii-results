@@ -20,9 +20,9 @@ The official private Lean Action on commit `1976aa303f41a211e836fe955d583c2ad371
 
 ## Public replay / 公开复跑
 
-Public replay for the exported package is pending in the [public workflow](https://github.com/MarkClaf/wowii-results/actions/workflows/public-lean.yml).
+The [public package job](https://github.com/MarkClaf/wowii-results/actions/runs/47401365680/job/145280425711) passed on public commit `ccf6029c5591c0ea4173434271bef8c7ffbb6da8`: full Lake build (7,354 jobs), all three exact theorem types, module and statement coverage, and only the three transitive axioms listed above.
 
-公开仓库的独立复跑尚未完成。
+公开仓库在上述固定提交上独立复跑通过：两个原命题及加强命题均完成完整构建、类型一致性检查和公理依赖审计。
 
 ## Reproduction / 复现
 
