@@ -29,6 +29,12 @@ See the [prior-work and overlap audit](PRIOR-WORK-INDEX.md) for earlier proofs, 
 
 Each future entry will identify the exact official conjecture and scope, cite prior work, include self-contained English and Chinese proof notes (or an explicit counterexample), and provide a Lean formalization with reproducible verification information. Only results that pass full statement and axiom checks will be listed. Corrections, if needed, will be documented explicitly.
 
+## Public Lean verification
+
+The [public GitHub Actions workflow](https://github.com/MarkClaf/wowii-results/actions/workflows/public-lean.yml) replays the Lean packages in this repository. It checks package and statement coverage, runs a full `lake build` with the pinned toolchain and dependencies, and checks exact theorem types and transitive axiom dependencies. Open a run and its package jobs to see the checked commit and the build and audit logs.
+
+This public replay is separate from the original research-repository audits cited in each `VERIFICATION.md`. It checks the formalized targets in the public packages, not paper-only claims or optional computational certificates that are not in their Lean manifests. The [v1.0.0 release](https://github.com/MarkClaf/wowii-results/releases/tag/v1.0.0) remains unchanged.
+
 ## Licenses
 
 Original manuscript text is licensed under CC BY 4.0; original Lean code and verification tools are licensed under Apache 2.0. See [license scope and third-party exclusions](LICENSES.md).
