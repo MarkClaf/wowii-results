@@ -6,7 +6,7 @@ Mark Claf
 
 ## Statement and notation
 
-Let $G$ be a finite simple connected graph of order $n>1$, let $H=\overline G$, and let $r$ be the Havel–Hakimi residue of $G$. The residue is the length of the list when the descending Havel–Hakimi iteration first reaches an all-zero list. For an edge $uv$ of $H$, its edge neighborhood is $N_H(u)\cup N_H(v)$, including both endpoints. Assume that this union has size at most $r+1$ for every edge of $H$. The [official conjecture](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/files/wowiiaii.pdf#page=190) concludes that $G$ is well totally dominated: every inclusion-minimal total dominating set has minimum cardinality. A set totally dominates if every vertex, including its own members, has a neighbor in it.
+Let $G$ be a finite simple connected graph of order $n>1$, let $H=\overline G$, and let $r$ be the Havel–Hakimi residue of $G$. The residue is the length of the list when the descending Havel–Hakimi iteration first reaches an all-zero list. For an edge $uv$ of $H$, its edge neighborhood is $N_H(u)\cup N_H(v)$, including both endpoints. Assume that this union has size at most $r+1$ for every edge of $H$. The [official conjecture](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/index.html) concludes that $G$ is well totally dominated: every inclusion-minimal total dominating set has minimum cardinality. A set totally dominates if every vertex, including its own members, has a neighbor in it.
 
 **Structural theorem.** Under this hypothesis each connected component of $H$ has a vertex adjacent to every other vertex in that component.
 
@@ -36,7 +36,7 @@ The published Lean package verifies both the original implication and the compon
 
 ### References
 
-1. University of Houston–Downtown, *Written on the Wall II*, [Conjecture 324](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/files/wowiiaii.pdf#page=190) and [definitions](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/files/definitions.json).
+1. University of Houston–Downtown, *Written on the Wall II*, [Conjecture 324](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/index.html) and [definitions](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/files/definitions.json).
 2. V. Havel, *A remark on the existence of finite graphs*, 1955, [DML-CZ](https://dml.cz/handle/10338.dmlcz/108220).
 3. S. L. Hakimi, *On realizability of a set of integers as degrees of the vertices of a linear graph. I*, 1962, [DOI](https://doi.org/10.1137/0110037).
 4. O. Favaron, M. Mahéo and J.-F. Saclé, *On the residue of a graph*, 1991, [DOI](https://doi.org/10.1002/jgt.3190150107).

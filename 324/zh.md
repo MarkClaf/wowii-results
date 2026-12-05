@@ -6,7 +6,7 @@ Mark Claf
 
 ## 题面与记号
 
-设 $G$ 为阶数 $n>1$ 的有限简单连通图， $H=\overline G$ ， $r$ 为 $G$ 的 Havel–Hakimi 剩余数，即降序迭代第一次得到全零列表时的列表长度。补图中边 $uv$ 的边邻域为 $N_H(u)\cup N_H(v)$，其中两个端点都计入。假设 $H$ 每条边的边邻域至多包含 $r+1$ 个顶点。[官方猜想](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/files/wowiiaii.pdf#page=190) 的结论是 $G$ 为良全支配图，即每个包含意义下的极小全支配集均达到最小基数。全支配要求每个顶点（包括集合中的顶点）在该集合内有邻居。
+设 $G$ 为阶数 $n>1$ 的有限简单连通图， $H=\overline G$ ， $r$ 为 $G$ 的 Havel–Hakimi 剩余数，即降序迭代第一次得到全零列表时的列表长度。补图中边 $uv$ 的边邻域为 $N_H(u)\cup N_H(v)$，其中两个端点都计入。假设 $H$ 每条边的边邻域至多包含 $r+1$ 个顶点。[官方猜想](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/index.html) 的结论是 $G$ 为良全支配图，即每个包含意义下的极小全支配集均达到最小基数。全支配要求每个顶点（包括集合中的顶点）在该集合内有邻居。
 
 **结构定理。** 在上述条件下， $H$ 的每个连通分量都含有一个与该分量其余所有顶点相邻的顶点。
 
@@ -36,7 +36,7 @@ Mark Claf
 
 ### 参考文献
 
-1. 休斯敦大学市中心分校，*Written on the Wall II*，[第 324 号](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/files/wowiiaii.pdf#page=190)及[定义](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/files/definitions.json)。
+1. 休斯敦大学市中心分校，*Written on the Wall II*，[第 324 号](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/index.html)及[定义](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/files/definitions.json)。
 2. V. Havel, *A remark on the existence of finite graphs*, 1955，[DML-CZ](https://dml.cz/handle/10338.dmlcz/108220)。
 3. S. L. Hakimi, *On realizability of a set of integers as degrees of the vertices of a linear graph. I*, 1962，[DOI](https://doi.org/10.1137/0110037)。
 4. O. Favaron, M. Mahéo and J.-F. Saclé, *On the residue of a graph*, 1991，[DOI](https://doi.org/10.1002/jgt.3190150107)。

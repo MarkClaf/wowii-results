@@ -8,7 +8,7 @@ We prove Written on the Wall II Conjecture 260: the product of the total dominat
 
 ## Statement and notation
 
-Let $`G`$ be a finite simple connected graph on $`n\ge2`$ vertices. Let $`k=\gamma_t(G)`$ be the least size of a set such that every vertex, including the selected vertices, has a neighbor in the set. Write $`L=L_s(G)`$ for the maximum leaf count over spanning trees. Let $`B`$ contain all vertices of maximum eccentricity (the peripheral vertices). The [official statement](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/files/wowiiaii.pdf#page=151) is equivalent to
+Let $`G`$ be a finite simple connected graph on $`n\ge2`$ vertices. Let $`k=\gamma_t(G)`$ be the least size of a set such that every vertex, including the selected vertices, has a neighbor in the set. Write $`L=L_s(G)`$ for the maximum leaf count over spanning trees. Let $`B`$ contain all vertices of maximum eccentricity (the peripheral vertices). The [official statement of Conjecture 260](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/index.html) is equivalent to
      
 ```math
 2\lvert N(B)\setminus B\rvert\le kL.

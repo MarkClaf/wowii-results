@@ -8,7 +8,7 @@ We prove Written on the Wall II Conjecture 259: the product of the total dominat
 
 ## Statement and notation
 
-Let $`G`$ be a finite simple connected graph on $`n\ge2`$ vertices. Let $`k=\gamma_t(G)`$ be the least size of a set such that every vertex, including the selected vertices, has a neighbor in the set. Write $`L=L_s(G)`$ for the maximum leaf count over spanning trees. Let $`M`$ contain all vertices of maximum degree. The [official statement](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/files/wowiiaii.pdf#page=150) is equivalent to
+Let $`G`$ be a finite simple connected graph on $`n\ge2`$ vertices. Let $`k=\gamma_t(G)`$ be the least size of a set such that every vertex, including the selected vertices, has a neighbor in the set. Write $`L=L_s(G)`$ for the maximum leaf count over spanning trees. Let $`M`$ contain all vertices of maximum degree. The [official statement of Conjecture 259](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/index.html) is equivalent to
      
 ```math
 2\lvert N(M)\setminus M\rvert\le kL.

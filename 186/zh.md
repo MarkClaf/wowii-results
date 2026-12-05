@@ -8,7 +8,7 @@
 
 ## 原题与约定
 
-设 $`G`$ 是阶数至少为二的有限简单连通图，$`S=C(G^2)`$ 为平方图中离心率最小的所有顶点。$`N_G(S)`$ 为 $`S`$ 中各顶点的开邻域之并，可以包含 $`S`$ 中的顶点。顶点到 $`S`$ 的距离取它到集合成员的最小距离，$`\mathrm{ecc}_G(S)`$ 为这些距离的最大值。[官方题目](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/files/wowiiaii.pdf#page=108)可按以下公式辨认：
+设 $`G`$ 是阶数至少为二的有限简单连通图，$`S=C(G^2)`$ 为平方图中离心率最小的所有顶点。$`N_G(S)`$ 为 $`S`$ 中各顶点的开邻域之并，可以包含 $`S`$ 中的顶点。顶点到 $`S`$ 的距离取它到集合成员的最小距离，$`\mathrm{ecc}_G(S)`$ 为这些距离的最大值。[官方题目](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/index.html)于 2005 年 8 月 8 日公布，可按以下公式辨认：
 
 ```math
 L_s(G)+b(G)\ge |N_G(S)|+2\mathrm{ecc}_G(S).

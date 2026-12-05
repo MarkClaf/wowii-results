@@ -8,7 +8,7 @@
 
 ## 原题与记号
 
-设 $`G`$ 为 $`n\ge2`$ 阶有限简单连通图，$`k=\gamma_t(G)`$ 为最小全支配集大小，即每个顶点（包括被选顶点）都与某个被选顶点相邻。记 $`L=L_s(G)`$ 为生成树的最大叶数，记 $`M`$ 为所有最大度顶点组成的集合。[官方命题](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/files/wowiiaii.pdf#page=150) 等价于
+设 $`G`$ 为 $`n\ge2`$ 阶有限简单连通图，$`k=\gamma_t(G)`$ 为最小全支配集大小，即每个顶点（包括被选顶点）都与某个被选顶点相邻。记 $`L=L_s(G)`$ 为生成树的最大叶数，记 $`M`$ 为所有最大度顶点组成的集合。[第 259 号官方命题](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/index.html) 等价于
 
 ```math
 2\lvert N(M)\setminus M\rvert\le kL.

@@ -8,7 +8,7 @@ We refute the 8 August 2005 conjecture numbered 186 in the batch of lower bounds
 
 ## Statement and interpretation
 
-For a finite simple connected graph $`G`$ of order at least two, write $`S=C(G^2)`$ for the set of vertices of minimum eccentricity in its square. Let $`N_G(S)`$ be the union of the open neighborhoods of members of $`S`$, which may include members of $`S`$. The distance to $`S`$ is the minimum distance to any of its members, and $`\mathrm{ecc}_G(S)`$ is the maximum of these distances. The [official entry](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/files/wowiiaii.pdf#page=108), identified by its formula, asks whether
+For a finite simple connected graph $`G`$ of order at least two, write $`S=C(G^2)`$ for the set of vertices of minimum eccentricity in its square. Let $`N_G(S)`$ be the union of the open neighborhoods of members of $`S`$, which may include members of $`S`$. The distance to $`S`$ is the minimum distance to any of its members, and $`\mathrm{ecc}_G(S)`$ is the maximum of these distances. The [official entry](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/index.html), announced on 8 August 2005 and identified by its formula, asks whether
 
 ```math
 L_s(G)+b(G)\ge |N_G(S)|+2\mathrm{ecc}_G(S).
