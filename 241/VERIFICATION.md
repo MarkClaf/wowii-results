@@ -6,7 +6,7 @@
 
 [公开任务 145028332209](https://github.com/MarkClaf/wowii-results/actions/runs/47329233961/job/145028332209) 已通过完整编译、目标覆盖、命题类型和公理审计。
 
-- Official final GitHub Actions: **passed**, 3 December 2026 UTC, exact source `dc2fe80cb0d1cf550a022c4bf81691743b1e05a0`, run **47189872477**, job **144552075496**. The complete Lake build passed all **3,113 jobs**.
+- Official final GitHub Actions: **passed**, 3 December 2026 UTC. The complete Lake build passed all **3,113 jobs**.
 - Exact targets: `Wowii.Proofs.C241.verified : Wowii.Spec.C241.statement`, `Wowii.Proofs.C241.verified_strong : Wowii.Spec.C241.strongStatement`, and `Wowii.Proofs.C241.verified_rational : Wowii.Spec.C241.rationalStatement`. All three passed file coverage, locked reference fingerprint, exact declaration type, and transitive dependency checks. Each depends only on `propext`, `Classical.choice`, and `Quot.sound`.
 - Lean **4.24.0**, Mathlib `f897ebcf72cd16f89ab4577d0c826cd14afaafc7`; official lean-action commit `ba3fdfe5c4476c925da13bf11a005ddb47e47aee`.
 - Strict preliminary AXLE passed the same three targets, proof and spec bytes. AXLE used Lean 4.24.0; the exact bundled Mathlib pin was not exposed. The later GitHub Actions result is authoritative.

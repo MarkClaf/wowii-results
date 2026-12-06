@@ -2,7 +2,7 @@
 
 ## Research audit / 原始审计
 
-The original conjecture and both auxiliary results passed the independent official Lean Action on research commit `a7e130a8de6b42922c7b5502eb19edad6c1a89ee`, run **47411397767**, job **145315563210**. The full Lake build on 4 December 2026 UTC completed **7,356 jobs**. Source coverage, locked reference fingerprints, exact theorem types, and transitive axiom audit all passed.
+The original conjecture and both auxiliary results passed the independent official Lean Action. The full Lake build on 4 December 2026 UTC completed **7,356 jobs**. Source coverage, locked reference fingerprints, exact theorem types, and transitive axiom audit all passed.
 
 原题及两条辅助定理通过了上述固定提交上的独立 GitHub Actions 验证，包括完整 Lake 构建、目标覆盖、冻结命题、精确类型与传递公理依赖审计。
 

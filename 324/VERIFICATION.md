@@ -1,6 +1,6 @@
 # Verification / 验证：WOWII 324
 
-Both the original implication and the complement-component theorem passed the official Lean Action on research commit `8dc0eb7593a04072cf5645b08d79d7620eb9f1f5`, run **47432369490**, job **145388686289**. The independent final run completed **7,356 jobs** and passed module coverage, locked reference fingerprints, exact theorem types and the transitive axiom audit.
+Both the original implication and the complement-component theorem passed the official Lean Action. The independent final run completed **7,356 jobs** and passed module coverage, locked reference fingerprints, exact theorem types and the transitive axiom audit.
 
 原猜想及补图分量结构定理通过正式验证：完整 Lake 构建、覆盖审计、冻结命题指纹、精确类型检查及传递公理依赖。
 

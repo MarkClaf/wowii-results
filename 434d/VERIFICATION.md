@@ -2,7 +2,7 @@
 
 ## Research audit / 原始审计
 
-The original conjecture and two stronger statements passed the official Lean Action on research commit `4e9050c0b08ac364a5186e2dd2958c25cd308392`, run **47396902909**, job **145264736143**, on 4 December 2026 UTC. The full Lake build completed **7,356 jobs**. Coverage, source fingerprints and exact theorem types all passed.
+The original conjecture and two stronger statements passed the official Lean Action on 4 December 2026 UTC. The full Lake build completed **7,356 jobs**. Coverage, source fingerprints and exact theorem types all passed.
 
 原命题及两条加强命题均通过原始研究审计。完整 Lake 构建、目标覆盖、冻结文件指纹和精确命题类型检查均已通过。正式验证依据是上述 GitHub Actions 运行，而非初验。
 

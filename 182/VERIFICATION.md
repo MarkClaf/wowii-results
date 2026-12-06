@@ -10,8 +10,6 @@ The authoritative GitHub Actions audit passed on 4 December 2026 UTC, following 
 
 | Item | Verified result |
 | --- | --- |
-| Audited source commit | `ada863d126b212cc95a6e449702d5754abedc3e0` |
-| GitHub Actions run / job (private audit) | `47268182594` / `144823949764` |
 | Full Lake build | Passed, 7356 jobs |
 | Exact theorem types and locked module coverage | Passed for all three statements; no omitted modules |
 | Transitive axiom dependencies on each target | `Classical.choice`, `Quot.sound`, `propext` only |
