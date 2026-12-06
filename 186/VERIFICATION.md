@@ -2,7 +2,7 @@
 
 ## Research audit / 原始审计
 
-The official private Lean Action on the frozen research commit `630693b876dcb571a1f99adf8d698d8b22aaa80b` passed the full Lake build (7,356 jobs), locked module and statement coverage, exact theorem type, and transitive dependency audit. GitHub run **47401160278**, job **145279644397**, on 4 December 2026 UTC.
+The official private Lean Action passed the full Lake build (7,356 jobs), locked module and statement coverage, exact theorem type, and transitive dependency audit on 4 December 2026 UTC.
 
 原始 GitHub Actions 在上述固定提交上通过了完整构建、模块与命题覆盖、精确命题类型以及公理依赖审计。反例核验了生成树最大叶数 4、最大诱导二分图阶数 6，以及猜想右端 11；没有把有限穷举得到的小阶结论列为 Lean 定理。
 

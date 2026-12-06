@@ -2,7 +2,7 @@
 
 ## Research audit / 原始审计
 
-The exact original result and the degree-two-free strengthening passed the official Lean Action on research commit `48899d2a716f204fe7fcc611c49c2d2f2a222dc3`, run **47423037125**, job **145356271791**. The independent final run completed **7,356 jobs** and passed module coverage, locked reference fingerprints, exact theorem types, and the transitive axiom audit.
+The exact original result and the degree-two-free strengthening passed the official Lean Action. The independent final run completed **7,356 jobs** and passed module coverage, locked reference fingerprints, exact theorem types, and the transitive axiom audit.
 
 上述固定提交上的独立 GitHub Actions 验证包括完整 Lake 构建、目标覆盖、冻结命题、精确类型比对和传递公理依赖审计。原题与加强定理均通过。
 

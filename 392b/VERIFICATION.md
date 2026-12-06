@@ -4,7 +4,6 @@ The final research GitHub Actions audit passed on 4 December 2026 UTC, after the
 
 | Item | Result |
 | --- | --- |
-| Research source commit | `4bcbeb3f2e8899506097f3e2498640399c1f441d` |
 | Full Lake build | Passed, 7356 jobs |
 | Locked module coverage and exact statement type | Passed for `Wowii.Proofs.C392b.verified : Wowii.Spec.C392b.statement` |
 | Transitive axioms | `Classical.choice`, `Quot.sound`, `propext` only |

@@ -6,7 +6,7 @@
 
 [公开任务 145028332369](https://github.com/MarkClaf/wowii-results/actions/runs/47329233961/job/145028332369) 已通过完整编译、目标覆盖、命题类型和公理审计。
 
-- Research GitHub Actions **passed** at exact source commit `4197b198bbad3618bb0e9737e3ed5d388ed61910`, 3 December 2026 UTC, run **47194742186**, job **144569600396**. The full Lake build completed all **3,113 jobs**. Coverage and exact declaration types matched the locked statements.
+- Research GitHub Actions **passed**, 3 December 2026 UTC. The full Lake build completed all **3,113 jobs**. Coverage and exact declaration types matched the locked statements.
 - Four audited theorems: `Wowii.Proofs.C305.verified : Wowii.Spec.C305.meaningfulStatement`, `verified_strong : strongStatement`, `verified_classic : classicStatement`, and `verified_zero_refutation : zeroConventionRefutation`. Each depends only on `propext`, `Classical.choice`, and `Quot.sound`.
 - Lean **4.24.0**, Mathlib `f897ebcf72cd16f89ab4577d0c826cd14afaafc7`; official lean-action `ba3fdfe5c4476c925da13bf11a005ddb47e47aee`.
 - The same source and declarations passed strict preliminary AXLE with Lean 4.24.0; its exact bundled Mathlib pin was not exposed. The later GitHub audit is authoritative.

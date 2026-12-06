@@ -2,7 +2,7 @@
 
 ## Research audit / 原始审计
 
-The official private Lean Action on commit `1976aa303f41a211e836fe955d583c2ad3719a37` passed the full Lake build (7,356 jobs), schema and source coverage, exact theorem types, and the transitive dependency audit. GitHub run **47400397017**, job **145276954813**, on 4 December 2026 UTC. An earlier audit invocation omitted the universe parameters of the reference constants; the successful run compared at matching rigid universes without changing proof, statements, or permitted dependencies.
+The official private Lean Action passed the full Lake build (7,356 jobs), schema and source coverage, exact theorem types, and the transitive dependency audit on 4 December 2026 UTC. An earlier audit invocation omitted the universe parameters of the reference constants; the successful run compared at matching rigid universes without changing proof, statements, or permitted dependencies.
 
 原始 GitHub Actions 在上述固定提交上通过了完整构建、目标覆盖、精确命题以及公理依赖审计。先前的审计调用遗漏了参考声明的宇宙参数，修复只调整比较时使用的参数，没有改动定理、证明或公理白名单。
 

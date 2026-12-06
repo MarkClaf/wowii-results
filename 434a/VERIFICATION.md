@@ -6,7 +6,7 @@
 
 [公开任务 145028334827](https://github.com/MarkClaf/wowii-results/actions/runs/47329233961/job/145028334827) 已通过完整编译、目标覆盖、命题类型和公理审计。
 
-- Research GitHub Actions **passed** at exact source commit `acb4a83554de8586238a58dd7f8b1342d9c2b6bb`, 3 December 2026 UTC, run **47196527884**, job **144576090734**. The full Lake build completed all **3,110 jobs**; coverage, frozen statement fingerprints and exact declaration types all passed.
+- Research GitHub Actions **passed**, 3 December 2026 UTC. The full Lake build completed all **3,110 jobs**; coverage, frozen statement fingerprints and exact declaration types all passed.
 - Four audited targets in `Wowii.Proofs.C434a`: `verified`, `verified_independent_max`, `verified_pure_two_low`, `verified_all_graphs`. Each depends only on `propext`, `Classical.choice`, and `Quot.sound`.
 - Lean **4.24.0**, Mathlib `f897ebcf72cd16f89ab4577d0c826cd14afaafc7`; official lean-action `ba3fdfe5c4476c925da13bf11a005ddb47e47aee`.
 - The same source passed strict preliminary AXLE with Lean 4.24.0; its exact bundled Mathlib pin was not exposed. The later GitHub audit is authoritative.

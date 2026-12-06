@@ -6,7 +6,7 @@
 
 [公开任务 145028332505](https://github.com/MarkClaf/wowii-results/actions/runs/47329233961/job/145028332505) 已通过完整编译、目标覆盖、命题类型和公理审计。
 
-**Final result:** passed research GitHub Actions verification on 2026-12-03 UTC, using the pinned `leanprover/lean-action` v1.7.1, including full `lake build` (3,112 jobs in the research run), locked theorem-type comparison, module coverage and transitive axiom audit. The original checked commit was `d29dd5767f115fd9535d3fa3c52858be5e14b87d`. This is a clean export of the checked proof and statement, without research repository history or logs. The GitHub Actions run also checked an infrastructure-only smoke theorem; that unrelated test is not included in this package.
+**Final result:** passed research GitHub Actions verification on 2026-12-03 UTC, using the pinned `leanprover/lean-action` v1.7.1, including full `lake build` (3,112 jobs in the research run), locked theorem-type comparison, module coverage and transitive axiom audit. This is a clean export of the checked proof and statement, without research repository history or logs. The GitHub Actions run also checked an infrastructure-only smoke theorem; that unrelated test is not included in this package.
 
 | Item | Value |
 | --- | --- |

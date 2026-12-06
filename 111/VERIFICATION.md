@@ -10,8 +10,6 @@ The final research GitHub Actions run completed successfully on 3 December 2026 
 
 | Item | Value |
 | --- | --- |
-| Audited commit | `214dc5a333d4589b479d69888ba9ec957be8a370` |
-| Research Actions run / job | `47219075702` / `144656197122` |
 | Official prover toolchain | Lean v4.24.0; Lake 5.0.0-src+797c613 |
 | Mathlib | `f897ebcf72cd16f89ab4577d0c826cd14afaafc7` |
 | Full Lake build | Passed, 7356 jobs |

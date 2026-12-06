@@ -6,7 +6,7 @@
 
 [公开任务 145028335033](https://github.com/MarkClaf/wowii-results/actions/runs/47329233961/job/145028335033) 已通过完整编译、目标覆盖、命题类型和公理审计。
 
-**Final verification passed** on 3 December 2026 UTC. The official post-AXLE GitHub Actions run at checked commit **f3acd84bf5a694f87b22e7f82c6cabb2fdaf4269** used lean-action v1.7.1 and completed all 3,111 Lake jobs. The smoke infrastructure theorem was also checked and is omitted from this clean export.
+**Final verification passed** on 3 December 2026 UTC. The official post-AXLE GitHub Actions run used lean-action v1.7.1 and completed all 3,111 Lake jobs. The smoke infrastructure theorem was also checked and is omitted from this clean export.
 
 | Item | Result |
 | --- | --- |
