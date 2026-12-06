@@ -6,7 +6,7 @@ For a tree of diameter $`D`$ on at least three vertices, the average distance fr
 
 ## Statement and prior work
 
-Let $`T`$ be a finite simple tree on at least three vertices. Let $`C`$ be its set of centers and $`L`$ its set of degree-one vertices. Write $`d(v,L)=\min_{\ell\in L}d(v,\ell)`$ and let $`\mu`$ be the mean of these distances over $`v\notin L`$. In the notation of the original catalogue entry [1], $`\mu=\operatorname{dist}_{\mathrm{avg}}(L)`$: glossary definition 109 averages only the strictly positive distances to the set. It does not average over pairs with a leaf. The total domination number $`\gamma_t(T)`$ is the minimum size of a vertex set that contains a neighbor of every vertex, including each of its own members.
+Let $`T`$ be a finite simple tree on at least three vertices. Let $`C`$ be its set of centers and $`L`$ its set of degree-one vertices. Write $`d(v,L)=\min_{\ell\in L}d(v,\ell)`$ and let $`\mu`$ be the mean of these distances over $`v\notin L`$. In the notation of the original catalogue entry [1], $`\mu=\mathop{\mathrm{dist}}_{\mathrm{avg}}(L)`$: glossary definition 109 averages only the strictly positive distances to the set. It does not average over pairs with a leaf. The total domination number $`\gamma_t(T)`$ is the minimum size of a vertex set that contains a neighbor of every vertex, including each of its own members.
 
 **Theorem.** If $`D`$ is the diameter and $`h=\lfloor D/2\rfloor`$, then
 

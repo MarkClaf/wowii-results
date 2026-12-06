@@ -9,7 +9,7 @@
 [UHD 题库第 241 号](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/files/conjectures.json)断言，树 $`T`$ 满足
 
 ```math
-\gamma_t(T)\ge\left\lfloor c(T[N[S]])+\operatorname{dist}_{\mathrm{avg}}(C)\right\rfloor,
+\gamma_t(T)\ge\left\lfloor c(T[N[S]])+\mathop{\mathrm{dist}}_{\mathrm{avg}}(C)\right\rfloor,
 ```
 
 其中 $`S`$ 是度恰好为二的顶点集， $`N[S]`$ 是闭邻域， $`C`$ 是离心率最小的顶点集。[官方定义](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/files/definitions.json)第 61 条是中心顶点之间的非零距离的平均值，不是各顶点到中心的距离的平均值。若没有非零距离可取平均，本文明确约定该值为零。单顶点树没有全支配集，数值形式讨论非平凡树。

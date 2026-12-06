@@ -9,7 +9,7 @@ The stated floor is unnecessary. Every total dominating set of a nonempty finite
 [UHD entry 241](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/files/conjectures.json) says that a tree $`T`$ satisfies
 
 ```math
-\gamma_t(T)\ge \left\lfloor c(T[N[S]])+\operatorname{dist}_{\mathrm{avg}}(C)\right\rfloor,
+\gamma_t(T)\ge \left\lfloor c(T[N[S]])+\mathop{\mathrm{dist}}_{\mathrm{avg}}(C)\right\rfloor,
 ```
 
 where $`S`$ is the set of degree-two vertices, $`N[S]`$ is its closed neighborhood, and $`C`$ is the set of vertices of minimum eccentricity. [Glossary](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/files/definitions.json) §61 averages the nonzero ambient distances between pairs of centers, not distances from all vertices to the center. We explicitly set the average to zero when there are no such pairs. The numerical total domination number is defined for nontrivial trees, since a singleton has no total dominating set.
