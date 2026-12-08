@@ -94,15 +94,11 @@ Results that depend on how a boundary case or a special convention is handled.
 
 Each entry links to the English and Chinese write-ups, the Lean sources, and a verification record identifying the exact statements checked. The write-ups credit prior work and disclose AI assistance.
 
-## Public Lean verification
+## Lean verification
 
-The [public GitHub Actions workflow](https://github.com/MarkClaf/wowii-results/actions/workflows/public-lean.yml) replays the Lean packages in this repository. It checks package and statement coverage, runs a full `lake build` with the pinned toolchain and dependencies, and checks exact theorem types and transitive axiom dependencies. Open a run and its package jobs to see the checked commit and the build and audit logs.
+Each formalized result has a verification record describing the exact statement, source revision, verification scope, and available evidence. Paper-only claims and optional computational checks are listed separately from kernel-checked Lean statements.
 
-The [27-entry public replay](https://github.com/MarkClaf/wowii-results/actions/runs/47437178698) passed all 25 Lean packages.
-
-Every newly published Lean proof triggers this replay. The corresponding entry’s `VERIFICATION.md` links to the public run for its proof commit, with the outcome recorded when the audit finishes. Edits limited to the top-level README or per-entry verification notes do not trigger another Lean build. Changes within a replay package, including its source correspondence notes, do.
-
-This public replay is separate from the original research-repository audits cited in each `VERIFICATION.md`. It checks the formalized targets in the public packages, not paper-only claims or optional computational certificates that are not in their Lean manifests.
+Historical record: the [27-entry public replay](https://github.com/MarkClaf/wowii-results/actions/runs/47437178698) passed all 25 Lean packages in that snapshot. This result applies only to the checked revision.
 
 ## Versions and citation
 
