@@ -94,11 +94,11 @@ Results that depend on how a boundary case or a special convention is handled.
 
 Each entry links to the English and Chinese write-ups, the Lean sources, and a verification record identifying the exact statements checked. The write-ups credit prior work and disclose AI assistance.
 
-## Lean verification
+## Public Lean verification
 
-Each formalized result has a verification record describing the exact statement, source revision, verification scope, and available evidence. Paper-only claims and optional computational checks are listed separately from kernel-checked Lean statements.
+The [public Lean workflow](https://github.com/MarkClaf/wowii-results/actions/workflows/public-lean.yml) independently replays published Lean packages on standard GitHub-hosted runners. It checks package and statement coverage, builds with the package’s pinned toolchain and dependencies, and audits exact theorem types and transitive axioms. When new or changed Lean proof packages are published, their verification records identify the corresponding public commit and replay outcome. A pending, skipped, or failed result is not a pass.
 
-Historical record: the [27-entry public replay](https://github.com/MarkClaf/wowii-results/actions/runs/47437178698) passed all 25 Lean packages in that snapshot. This result applies only to the checked revision.
+Historical baseline: the [27-entry public replay](https://github.com/MarkClaf/wowii-results/actions/runs/47437178698) passed all 25 Lean packages in that snapshot. This result applies only to the checked revision. The homepage reports repository-wide status; per-result details stay in each entry’s `VERIFICATION.md`.
 
 ## Versions and citation
 
