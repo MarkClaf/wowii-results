@@ -26,21 +26,19 @@ Henning and Yeo [2] proved both the three-distance bound used below and a sharpe
 
 Fix a total dominating set $`S`$ of size $`m`$. Let $`k`$ be the number of connected components of $`G[S]`$. Every vertex of $`S`$ has a neighbor in $`S`$, so $`2k\le m`$. Assign each vertex of $`S`$ to itself and every other vertex to a chosen neighbor in $`S`$. Label each vertex by the component of its assigned vertex. The graph on these labels, with an edge for each pair of distinct labels joined by an original edge, is connected: a walk in $`G`$ projects to a walk after consecutive repeated labels are removed.
 
-Take a spanning tree of this graph. For each of its $`k-1`$ edges, keep the two endpoints of one original edge witnessing it. Together with $`S`$ these vertices induce a connected subgraph: each chosen endpoint is in $`S`$ or is joined to its assigned vertex, and paths within components of $`G[S]`$ connect successive witnesses. Add three prescribed vertices $`a,b,c`$; any one not already kept is adjacent to its assigned vertex in $`S`$. The resulting connected induced subgraph has at most
+Take a spanning tree of this graph. For each of its $`k-1`$ edges, keep the two endpoints of one original edge witnessing it. Together with $`S`$ these vertices induce a connected subgraph: each chosen endpoint is in $`S`$ or is joined to its assigned vertex, and paths within components of $`G[S]`$ connect successive witnesses. Add three prescribed vertices $`a,b,c`$; any one not already kept is adjacent to its assigned vertex in $`S`$. Denote the resulting connected induced subgraph by $`H`$, its distance by $`d_H`$ and its order by $`N`$. We have
 
 ```math
-m+2(k-1)+3\le 2m+1
+N\le m+2(k-1)+3\le 2m+1.
 ```
 
-vertices.
-
-In any connected graph on $`N`$ vertices, take an $`a`$–$`b`$ shortest path $`P`$, and choose a vertex $`z`$ of $`P`$ closest to $`c`$. A shortest path from $`c`$ to $`z`$ meets $`P`$ only at $`z`$, since an earlier intersection would be closer to $`c`$. Write $`p,q`$ for the lengths of these two paths. Their union contains $`p+q+1\le N`$ vertices. If the two sections of $`P`$ cut off by $`z`$ have lengths $`i`$ and $`p-i`$, the routes from $`c`$ through $`z`$ to $`a`$ and $`b`$ have lengths $`q+i`$ and $`q+p-i`$. Adding $`d(a,b)=p`$ gives
+In $`H`$ take an $`a`$–$`b`$ shortest path $`P`$, and choose a vertex $`z`$ of $`P`$ closest to $`c`$. A shortest path from $`c`$ to $`z`$ meets $`P`$ only at $`z`$, since an earlier intersection would be closer to $`c`$. Write $`p,q`$ for the lengths of these two paths. Their union contains $`p+q+1\le N`$ vertices. If the two sections of $`P`$ cut off by $`z`$ have lengths $`i`$ and $`p-i`$, the routes from $`c`$ through $`z`$ to $`a`$ and $`b`$ have lengths $`q+i`$ and $`q+p-i`$. Adding $`d_H(a,b)=p`$ gives
 
 ```math
-d(a,b)+d(a,c)+d(b,c)\le p+(q+i)+(q+p-i)=2(p+q).
+d_H(a,b)+d_H(a,c)+d_H(b,c)\le p+(q+i)+(q+p-i)=2(p+q).
 ```
 
-In the subgraph constructed above, $`p+q\le N-1\le 2m`$. Each path in that subgraph is also a path in $`G`$, so the same upper bound holds for distances in $`G`$:
+By the order bound, $`p+q\le N-1\le 2m`$. Every path in $`H`$ is a path in $`G`$, so $`d(u,v)\le d_H(u,v)`$ for vertices of $`H`$. We conclude that
 
 ```math
 d(a,b)+d(a,c)+d(b,c)\le 4m. \tag{1}
@@ -64,7 +62,7 @@ Now suppose $`G`$ is bipartite and the desired inequality $`2r+3\le3m`$ fails. B
 
 If $`m=2`$, then $`6\le2r+2`$ and $`3r+1\le8`$ force $`r=2`$. If $`m\ge3`$, then $`9\le2r+2`$ forces $`r\ge4`$. At $`r=4`$ the bounds become $`13\le4m`$ and $`3m\le10`$, requiring both $`m\ge4`$ and $`m\le3`$. At $`r=5`$ they become $`16\le4m`$ and $`3m\le12`$, forcing $`m=4`$. It remains to exclude two pairs.
 
-- **$`r=2,m=2`$.** The two members of $`S`$ are adjacent. Any two vertices can be joined by going to their respective neighbors in $`S`$ and, if these differ, traversing the edge within $`S`$. Hence $`D\le3`$. As $`D\ge  r+1`$, it equals 3. The two distances from $`x`$ to $`a,b`$ are exactly 2, since $`x`$ is not peripheral. Bipartiteness puts $`a,b`$ in the same part, contradicting $`d(a,b)=3`$.
+- **$`r=2,m=2`$.** The two members of $`S`$ are adjacent. Any two vertices can be joined by going to their respective neighbors in $`S`$ and, if these differ, traversing the edge within $`S`$. Hence $`D\le3`$. As $`D\ge r+1`$, it equals 3. The two distances from $`x`$ to $`a,b`$ are exactly 2, since $`x`$ is not peripheral. Bipartiteness puts $`a,b`$ in the same part, contradicting $`d(a,b)=3`$.
 - **$`r=5,m=4`$.** The vertices $`x,a,b`$ are pairwise at distance at least 5. For each of these vertices $`v`$, take a neighbor $`u\in S`$, then a neighbor $`w\in S`$ of $`u`$. These are distinct and both within distance 2 of $`v`$. If two radius-two balls met, their centers would be at distance at most $`2+2=4`$. The balls are therefore disjoint, so $`S`$ has at least six vertices, contradicting $`m=4`$.
 
 This proves the bound for every total dominating set, hence also for a minimum one.
