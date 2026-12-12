@@ -98,13 +98,13 @@ Each entry links to the English and Chinese write-ups, the Lean sources, and a v
 
 The [public Lean workflow](https://github.com/MarkClaf/wowii-results/actions/workflows/public-lean.yml) independently replays published Lean packages on standard GitHub-hosted runners. It checks package and statement coverage, builds with the package’s pinned toolchain and dependencies, and audits exact theorem types and transitive axioms. When new or changed Lean proof packages are published, their verification records identify the corresponding public commit and replay outcome. A pending, skipped, or failed result is not a pass.
 
-Release baseline: the [27-entry public replay](https://github.com/MarkClaf/wowii-results/actions/runs/47684369678) passed all 25 Lean packages at commit `bdb3a8c`. The v1.1.0 snapshot uses identical proof, dependency, and workflow files. The homepage reports repository-wide status; per-result details stay in the verification records.
+Release baseline: the [27-entry public replay](https://github.com/MarkClaf/wowii-results/actions/runs/47684369678) passed all 25 Lean packages at commit `bdb3a8c`. The v1.1.0 and v1.1.1 snapshots use identical proof, dependency, and workflow files; v1.1.1 does not report a new Lean replay. The homepage reports repository-wide status; per-result details stay in the verification records.
 
 ## Versions and citation
 
-[v1.1.0](https://github.com/MarkClaf/wowii-results/releases/tag/v1.1.0) is the citable snapshot of 27 entries. It adds eight entries to v1.0.1: 186, 259, 260, 299, 324, 392b, 434d, and 434e. For this snapshot use the [v1.1.0 citation metadata](https://github.com/MarkClaf/wowii-results/blob/v1.1.0/CITATION.cff). When citing an individual result, give the write-up’s version or commit and credit the prior work cited there.
+[v1.1.1](https://github.com/MarkClaf/wowii-results/releases/tag/v1.1.1) is the latest citable snapshot of 27 entries. This documentation patch expands the intermediate reasoning in the English and Simplified Chinese write-ups and fixes formula rendering in #324 and #434e. It does not change theorem statements, result classifications, attribution, or Lean sources. Use the [v1.1.1 citation metadata](https://github.com/MarkClaf/wowii-results/blob/v1.1.1/CITATION.cff) for this snapshot. When citing an individual result, give the write-up's version or commit and credit the prior work cited there.
 
-The default branch may include changes after the latest tag. [v1.0.1](https://github.com/MarkClaf/wowii-results/releases/tag/v1.0.1) and [v1.0.0](https://github.com/MarkClaf/wowii-results/releases/tag/v1.0.0) remain available as fixed snapshots of 19 and 18 entries, respectively.
+[v1.1.0](https://github.com/MarkClaf/wowii-results/releases/tag/v1.1.0) added eight entries to v1.0.1: 186, 259, 260, 299, 324, 392b, 434d, and 434e. [v1.0.1](https://github.com/MarkClaf/wowii-results/releases/tag/v1.0.1) and [v1.0.0](https://github.com/MarkClaf/wowii-results/releases/tag/v1.0.0) remain available as fixed snapshots of 19 and 18 entries, respectively. The default branch may include changes after the latest tag.
 
 Published corrections are recorded in [Corrections](CORRECTIONS.md). Fixed citation snapshots are not rewritten.
 
