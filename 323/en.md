@@ -10,13 +10,31 @@ For a connected simple graph $`G`$ of order $`n>1`$, put $`M=\max_{xy\in E(\over
 
 ## Proof
 
-For a nonedge $`xy`$ of $`G`$, the complement of its open-neighborhood union in $`\overline G`$ is exactly $`N_G(x)\cap N_G(y)`$, so the union has size $`n-|N_G(x)\cap N_G(y)|`$. Fix a maximizing vertex $`v`$. If some pair has distance at least three, it has no common neighbor and $`M=n`$. The hypothesis then forces $`o(v)=n-1`$. A connected graph with no vertex at distance two from $`v`$ has $`v`$ universal: a shortest path from $`v`$ to a nonneighbor would have a vertex at distance two. This contradicts the existence of a pair at distance at least three. Thus the graph has diameter at most two.
+For a nonedge $`xy`$ of $`G`$, the endpoints belong to one another's open neighborhoods in $`\overline G`$. Every other vertex lies outside the union precisely when it is adjacent to both $`x`$ and $`y`$ in $`G`$. The union therefore has size $`n-|N_G(x)\cap N_G(y)|`$.
 
-Write $`A=N_G(v)`$, $`B=V(G)\setminus N_G[v]`$, $`X=\{v\}\cup B`$, $`b=|B|`$, and $`t=|E(G[A])|`$. At this diameter, $`o(v)=|A|`$ and $`h(v)=t`$. Therefore every nonedge has at least $`b+t`$ common neighbors. If $`a\in A`$ and $`z\in B`$ are nonadjacent, they have at most $`b-1`$ common neighbors in $`B`$, at most $`t`$ in $`A`$ (each gives a distinct edge incident to $`a`$ in $`G[A]`$), and none at $`v`$. This contradicts the lower bound. Hence every vertex of $`A`$ is adjacent to every vertex of $`X`$.
+Choose $`v`$ maximizing $`o(v)-h(v)`$. If some pair has distance at least three, it has no common neighbor, giving $`M=n`$. Then
 
-Now let $`D`$ be a total dominating set. It meets $`A`$ to dominate $`v`$. If it meets $`X`$, a pair with one member on each side totally dominates $`G`$. Otherwise $`D\subseteq A`$ and contains an edge $`xy`$. The pair $`x,y`$ dominates $`X`$. If it fails to dominate $`w\in A`$, then $`w`$ is distinct from and nonadjacent to both endpoints. Let $`c`$ be the number of common neighbors of $`w`$ and $`x`$ in $`A`$. Since there are at most $`b+1`$ common neighbors outside $`A`$, we have $`c\ge t-1`$. But the sets of edges of $`G[A]`$ incident to $`w`$ and to $`x`$ are disjoint. The former contains at least one edge since $`D\subseteq A`$ dominates $`w`$; the latter contains the $`c`$ common-neighbor edges and $`xy`$. Thus $`t\ge c+2`$, a contradiction.
+```math
+n=M\le1+o(v)-h(v)\le1+o(v)\le n.
+```
 
-So every total dominating set contains a pair, and a singleton cannot totally dominate a nonempty simple graph. This gives both the claimed strengthening and the original conclusion.
+Thus $`o(v)=n-1`$ and no vertex is at distance two from $`v`$. A shortest path from $`v`$ to any nonneighbor would contain a vertex at distance two, so $`v`$ must be universal. Every pair could then be joined in at most two steps, a contradiction. Hence the diameter is at most two.
+
+Put $`A=N_G(v)`$, $`B=V(G)\setminus N_G[v]`$, $`X=\{v\}\cup B`$, $`b=|B|`$ and $`t=|E(G[A])|`$. The only possible odd distance is now one, so $`o(v)=|A|`$ and $`h(v)=t`$. For every nonedge $`xy`$ we obtain
+
+```math
+|N_G(x)\cap N_G(y)|\ge n-M\ge n-1-|A|+t=b+t.
+```
+
+Suppose $`a\in A`$ and $`z\in B`$ were nonadjacent. At most $`b-1`$ common neighbors can lie in $`B`$, since $`z`$ itself is excluded. At most $`t`$ lie in $`A`$, each giving a distinct edge incident to $`a`$ in $`G[A]`$. The remaining vertex $`v`$ is not adjacent to $`z`$. This gives at most $`b+t-1`$ common neighbors, a contradiction. Since every vertex of $`A`$ also sees $`v`$, all edges between $`A`$ and $`X`$ are present.
+
+Let $`D`$ be a total dominating set. It meets $`A`$ in order to dominate $`v`$. If $`D`$ also meets $`X`$, choose one member from each side. Each dominates the entire opposite side, including the other chosen member.
+
+Otherwise $`D\subseteq A`$. Every member of $`D`$ has a neighbor in $`D`$, so choose an edge $`xy`$ there. Its endpoints dominate $`X`$ and each other. Suppose they fail to dominate some $`w\in A`$. Then $`w`$ is distinct from and nonadjacent to both. Let $`c`$ count the common neighbors of $`w,x`$ in $`A`$. The lower bound for the nonedge $`wx`$ gives $`c\ge b+t-|X|=t-1`$.
+
+On the other hand, the edges of $`G[A]`$ incident to $`w`$ and those incident to $`x`$ are disjoint because $`wx`$ is absent. At least one edge is incident to $`w`$ since $`D\subseteq A`$ dominates it. The $`c`$ common neighbors give $`c`$ edges incident to $`x`$, and $`xy`$ is an additional edge, since $`y`$ is not adjacent to $`w`$. Hence $`t\ge 1+c+1\ge t+1`$, a contradiction.
+
+Every total dominating set therefore contains a total dominating pair. A singleton cannot dominate itself, so the minimum size is two. An inclusion-minimal set must equal the pair it contains.
 
 ## Prior work and verification
 
