@@ -19,17 +19,36 @@ Neither $`\lambda(v)`$ nor $`\alpha(G)`$ is taken in the complement. The catalog
 
 If $`a=1`$, $`G`$ is complete; the complement has no edges, $`m=0`$, and the conjecture holds, including the one-vertex graph. Now suppose $`a\ge2`$, set $`t=\sum_v(\lambda(v)-1)`$, and take a maximum independent set $`I`$ of size $`a`$.
 
-**Component count.** Starting with $`G[I]`$, add the other vertices one at a time, taking the induced graph at each step. If a new vertex meets $`k`$ components, the number of components decreases by $`k-1`$. Choosing one neighbor in each such component gives an independent set in the new vertex's neighborhood. Hence its contribution $`\lambda(v)-1`$ is at least $`k-1`$. This also holds for $`k=0`$. The number of components falls from $`a`$ to 1, and the vertices of $`I`$ have nonnegative contributions, since the connected graph has at least two vertices. Thus $`t\ge a-1`$.
+**Component count.** Starting with the $`a`$ isolated vertices of $`G[I]`$, add the remaining vertices one at a time, always taking the induced subgraph. If $`v`$ meets $`k`$ current components, those $`k`$ components and $`v`$ form one new component. The decrease in the component count is $`k-1`$, including a decrease of $`-1`$ when $`k=0`$. Choose one neighbor of $`v`$ in each component it meets. No two chosen neighbors are adjacent in $`G`$: such an edge would already be present in the induced subgraph and would join their components. Thus $`\lambda(v)\ge k`$.
 
-**Degree count.** A maximum independent set is dominating, and $`N_G(v)\cap I`$ is independent for every $`v\notin I`$. Counting edges between $`I`$ and $`V(G)\setminus I`$ gives
+Summing $`\lambda(v)-1\ge k-1`$ over the added vertices gives at least the net decrease $`a-1`$. Each vertex of $`I`$ also has nonnegative contribution, since a connected graph of order at least two has no isolated vertices. Hence $`t\ge a-1`$.
+
+**Degree count.** Every $`v\notin I`$ has a neighbor in $`I`$, since otherwise $`I\cup\{v\}`$ would be a larger independent set. Moreover, $`N_G(v)\cap I`$ is independent, so $`\lambda(v)\ge|N_G(v)\cap I|`$. Discarding the nonnegative contributions from $`I`$ gives
 
 ```math
-t\ge \sum_{u\in I}d_G(u)-(n-a).
+\begin{aligned}
+t&\ge \sum_{v\notin I}\bigl(|N_G(v)\cap I|-1\bigr)\\
+ &=\sum_{u\in I}d_G(u)-(n-a).
+\end{aligned}
 ```
 
-Put $`c=n-m`$, and let $`\delta`$ denote the minimum degree in $`G`$. The set $`S`$ is the minimum-degree set in $`G`$, and the vertices outside the complement-neighborhood union form $`\bigcap_{s\in S}N_G[s]`$, of size $`c\le\delta+1`$. If $`c\le\delta`$, the degree sum over $`I`$ is at least $`ac`$. Otherwise $`c=\delta+1`$, so all vertices of $`S`$ have the same closed neighborhood and $`S`$ is a clique. At most one vertex of $`I`$ is in $`S`$; the degree sum is at least $`a\delta+(a-1)=ac-1`$. Thus in either case $`ac\le n+t-a+1`$.
+The equality counts every edge leaving $`I`$ once at each end; no edge has both ends in $`I`$.
 
-**Final estimate.** The complement has a clique of order $`a`$, so its maximum degree is at least $`a-1`$. Therefore $`m\ge a-1`$. If $`t\ge n`$, then $`mt/n\ge a-1\ge(a-1)^2/a`$. For $`t<n`$, using $`t-a+1\ge0`$,
+Put $`c=n-m`$ and let $`\delta`$ be the minimum degree of $`G`$. Since $`d_{\overline G}(s)=n-1-d_G(s)`$, the members of $`S`$ are precisely the vertices of degree $`\delta`$ in $`G`$. A vertex is not adjacent to $`s`$ in $`\overline G`$ exactly when it equals $`s`$ or is adjacent to $`s`$ in $`G`$. Therefore
+
+```math
+V(G)\setminus N_{\overline G}(S)=\bigcap_{s\in S}N_G[s],\qquad c\le\delta+1.
+```
+
+If $`c\le\delta`$, then $`\sum_{u\in I}d_G(u)\ge ac`$. If $`c=\delta+1`$, the intersection has the same size as each closed neighborhood, so all the closed neighborhoods coincide. Each contains every member of $`S`$, making $`S`$ a clique. At most one vertex of $`I`$ can belong to $`S`$, and all remaining vertices have degree at least $`\delta+1`$. Thus the degree sum is at least $`a\delta+(a-1)=ac-1`$. In both cases the degree count gives $`ac-1\le t+n-a`$.
+
+**Final estimate.** The set $`I`$ forms a clique of order $`a`$ in the complement, so a single maximum-degree vertex there already contributes at least $`a-1`$ neighbors to the union defining $`m`$. If $`t\ge n`$, then $`mt/n\ge a-1\ge(a-1)^2/a`$. Otherwise substitute $`c=n-m`$ in $`ac-1\le t+n-a`$ to obtain
+
+```math
+am\ge (a-1)n-(t-a+1).
+```
+
+Multiply by $`t/(an)`$. Since $`0\le t/n<1`$ and $`t-a+1\ge0`$, replacing $`t/n`$ by one in the subtracted term cannot increase the expression. Finally use $`t\ge a-1`$ and $`a-2\ge0`$:
 
 ```math
 \begin{aligned}
@@ -40,11 +59,11 @@ Put $`c=n-m`$, and let $`\delta`$ denote the minimum degree in $`G`$. The set $`
 \end{aligned}
 ```
 
-Since $`mt/n=m(\bar\lambda-1)`$ and $`(a-1)^2/a=a-2+1/a>a-2`$, taking the original ceiling proves the conjecture.
+By definition, $`t/n=\bar\lambda-1`$. Since $`(a-1)^2/a=a-2+1/a`$, we have $`1+m(\bar\lambda-1)>a-1`$. Its ceiling is therefore at least the integer $`a`$, as required.
 
 ## Sharpness for each independence number
 
-For any integer $`a\ge2`$, take an edge and $`a-1`$ triangles sharing only one vertex $`h`$, with no other edges. The graph has $`2a`$ vertices. Removing $`h`$ leaves $`a`$ disjoint cliques, so its independence number is $`a`$. The hub has local independence $`a`$, and every other vertex has local independence 1. Thus $`t=a-1`$. The unique minimum-degree vertex is the pendant vertex; its closed neighborhood has order 2, so $`m=2a-2`$. Consequently the product is exactly $`(a-1)^2/a`$.
+For any integer $`a\ge2`$, take an edge and $`a-1`$ triangles sharing only one vertex $`h`$, with no other edges. The graph has $`2a`$ vertices. Deleting $`h`$ leaves one isolated vertex and $`a-1`$ disjoint edges. An independent set avoiding $`h`$ can take one vertex from each of these $`a`$ components and no more; one containing $`h`$ has size one. This proves $`\alpha(G)=a`$ and, since $`h`$ is universal, $`\lambda(h)=a`$ as well. The neighborhood of every other vertex is a singleton or an edge, so $`t=a-1`$. The pendant vertex is the unique minimum-degree vertex. Its closed neighborhood has size two, giving $`m=2a-2`$. Thus $`mt/n=(2a-2)(a-1)/(2a)=(a-1)^2/a`$.
 
 ## Formal verification and attribution
 
