@@ -14,7 +14,13 @@ Select a clique $`Q`$ of size $`q`$ among the nonneighbors of a maximizing verte
 
 If $`q=1`$, any edge of $`G`$ totally dominates: a vertex missed by both endpoints would have a nonneighbor clique of size two. Also $`f\ge2`$ since each endpoint of a complement edge attains $`q=1`$. Thus the bound holds.
 
-Suppose $`q\ge2`$ and $`q+|A|\ge4`$. Choose one $`Q`$-neighbor for each member of $`A`$, or all of $`Q`$ if that costs fewer. If only one vertex was chosen, add a second from $`Q`$. The result totally dominates $`Q\cup A`$ and costs at most $`\max\{2,\min(q,|A|)\}\le(q+|A|)/2`$. Include every non-isolated vertex of the induced subgraph $`G[X]`$. For each isolated vertex of $`G[X]`$, add a neighbor in $`A`$: the vertex has no neighbor in $`X`$ or $`Q`$, and connectedness gives it a neighbor in $`G`$. Each non-isolated vertex has a selected neighbor in $`X`$, and each isolated vertex has its selected neighbor in $`A`$. The added cost is at most $`|X|`$, and all vertices are totally dominated. Therefore $`\gamma_t(G)\le(n+|X|)/2\le(n+f)/2`$.
+Suppose $`q\ge2`$ and $`q+|A|\ge4`$. Choose one neighbor in $`Q`$ for each vertex of $`A`$, or take all of $`Q`$ if that is smaller. If this selects only one vertex, add a second from $`Q`$. Each vertex of $`A`$ now has a selected neighbor. Since $`Q`$ is a clique with at least two selected vertices, every vertex of $`Q`$ also has one, including the selected vertices themselves. Both $`2`$ and $`\min(q,|A|)`$ are at most $`(q+|A|)/2`$, so this step costs at most that amount.
+
+Next include every non-isolated vertex of $`G[X]`$. Any neighbor it has in $`X`$ is itself non-isolated and is therefore selected. For each isolated vertex of $`G[X]`$, add one neighbor in $`A`$: it has none in $`X`$ or $`Q`$, and connectedness guarantees a neighbor in $`G`$. These added vertices in $`A`$ were already dominated by the selection in $`Q`$. Thus we obtain total domination at additional cost at most $`|X|`$. Using $`n=q+|A|+|X|`$ gives
+
+```math
+\gamma_t(G)\le\frac{q+|A|}{2}+|X|=\frac{n+|X|}{2}\le\frac{n+f}{2}.
+```
 
 Finally, if $`q=2`$ and $`A=\{a\}`$, choose $`a`$ and one of its $`Q`$-neighbors. Choose $`z\in X`$ farthest from $`a`$ in $`G`$ and add $`X\setminus\{z\}`$. For every vertex of $`X`$, a predecessor on a shortest path toward $`a`$ lies outside $`Q`$ (there are no $`Q`$–$`X`$ edges) and cannot be $`z`$ (it is strictly closer to $`a`$). Thus it belongs to the chosen set. The pair covers $`Q\cup A`$, giving a total cost at most $`1+|X|\le(n+f)/2`$.
 
@@ -26,9 +32,14 @@ Put $`c=n-M>0`$. The [305 common-neighbor construction](../305/en.md#proof-on-th
 \gamma_t(G)\le1+\min(d-c+1,b)\le1+\lfloor M/2\rfloor.
 ```
 
-This suffices except possibly when $`f=1`$ and $`M`$ is even. Let $`v`$ be the unique maximizing vertex, $`B=V(G)\setminus N_G[v]`$, and $`b=|B|`$. If $`b\ne M/2`$, the two integer quantities in the minimum sum to $`M`$ but are unequal, giving $`\gamma_t\le M/2`$.
+Indeed, for a nonedge $`vx`$ of $`G`$ the complement-neighborhood union omits exactly the common neighbors of $`v,x`$ in $`G`$. Thus every such pair has at least $`c`$ common neighbors, as required in the construction. The two entries in the minimum sum to $`d-c+1+b=n-c=M`$.
 
-Otherwise $`b=M/2`$ and $`q\le b`$. If $`q\ge3`$, choose a $`q`$-clique $`Q\subseteq B`$, a vertex $`x\in Q`$, and a common neighbor $`a`$ of $`v,x`$. Choose $`v,a,x`$, plus a common neighbor with $`v`$ for each vertex of $`B\setminus Q`$. The resulting set totally dominates and costs at most $`3+b-q\le M/2`$. If $`q=2`$, every vertex in $`B`$ sees all of $`N_G(v)`$: otherwise a vertex in $`B`$ missing $`a\in N_G(v)`$ would have the edge $`av`$ among its nonneighbors and would also attain $`q`$, contradicting uniqueness. Thus $`v`$ and any neighbor totally dominate. Here $`b\ge q=2`$, so $`2\le M/2`$. Finally $`q=1`$ is excluded in this exceptional regime, since it forces $`f\ge2`$.
+If $`f\ge2`$, then $`1+\lfloor M/2\rfloor\le(f+M)/2`$. If $`M`$ is odd, the left side equals $`(M+1)/2`$, which also suffices since $`f\ge1`$. It remains to treat $`f=1`$ and even $`M`$. Take the unique maximizing vertex $`v`$ and put $`B=V(G)\setminus N_G[v]`$, $`b=|B|`$. Because $`H`$ has an edge, $`q\ge1`$, so $`v`$ is nonuniversal. If $`b\ne M/2`$, the two integer entries in the minimum are unequal and the smaller is at most $`M/2-1`$. Thus $`\gamma_t(G)\le M/2`$.
+
+Suppose then that $`b=M/2`$. We have $`q\le b`$, and $`q=1`$ is excluded because both endpoints of a complement edge would attain the maximum.
+
+- If $`q\ge3`$, choose a clique $`Q\subseteq B`$ of order $`q`$, a vertex $`x\in Q`$ and a common neighbor $`a`$ of $`v,x`$. Select $`v,a,x`$ and one common neighbor with $`v`$ for each vertex of $`B\setminus Q`$. The vertex $`v`$ dominates $`N_G(v)`$, including the selected common neighbors. The vertex $`a`$ dominates $`v,x`$, and $`x`$ dominates $`Q\setminus\{x\}`$. The remaining vertices of $`B`$ have their chosen neighbors. The cost is at most $`3+b-q\le M/2`$.
+- If $`q=2`$, every vertex of $`B`$ is adjacent to all of $`N_G(v)`$. Otherwise a vertex of $`B`$ nonadjacent to some $`a\in N_G(v)`$ would have the clique $`\{v,a\}`$ among its nonneighbors and would also attain $`q`$, contradicting uniqueness. Thus $`v`$ and any one of its neighbors totally dominate $`G`$. Here $`2=q\le b=M/2`$.
 
 ## Prior work and verification
 

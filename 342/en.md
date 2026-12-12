@@ -16,18 +16,22 @@ DeLaViña, Larson, Pepper and Waller already proved the stronger bound $`\gamma_
 
 Let $`L_1`$ be the leaves adjacent to nonisolated support vertices, and let $`U=V(T)\setminus(S\cup L_1)`$. Because $`n>2`$, no two leaves are adjacent, so $`S`$ and $`L_1`$ are disjoint. Each nonisolated support has its own leaf neighbor in $`L_1`$; distinct supports cannot share a leaf. Thus $`|L_1|\ge |S|-s_0`$.
 
-Root $`T`$ at a leaf and give each vertex of $`U`$ the color $`\lfloor d/2\rfloor\bmod 2`$, where $`d`$ is its depth. Begin the total dominating set with all of $`S`$. Every leaf, including the root, is already dominated. Any vertex $`x`$ not yet dominated is therefore nonroot and nonleaf. It has a parent and at least one child. Neither is in $`S`$, by the choice of $`x`$. Neither is in $`L_1`$ either: if $`x`$ were adjacent to a leaf in $`L_1`$, it would be a nonisolated support and would already have a neighbor in $`S`$. Hence its parent and the chosen child are both in $`U`$. Their depths are $`d(x)-1`$ and $`d(x)+1`$, so their colors differ. Consequently $`S`$ together with **either** color class is a total dominating set. Taking the smaller class yields
+Root $`T`$ at a leaf and give each vertex of $`U`$ the color $`\lfloor d/2\rfloor\bmod 2`$, where $`d`$ is its depth. Begin the total dominating set with all of $`S`$. Every leaf, including the root, is already dominated. Any vertex $`x`$ not yet dominated is therefore nonroot and nonleaf. It has a parent and at least one child. Neither is in $`S`$, by the choice of $`x`$. Neither is in $`L_1`$ either: if $`x`$ were adjacent to a leaf in $`L_1`$, it would be a nonisolated support and would already have a neighbor in $`S`$. Hence its parent and the chosen child are both in $`U`$. Their depths are $`d(x)-1`$ and $`d(x)+1`$. Increasing the depth by two increases its half rounded down by one, so the two neighbors have opposite colors.
+
+Every vertex still needing a neighbor, including any isolated support in $`S`$, therefore has one neighbor of each color. Thus $`S`$ together with **either** color class is a total dominating set. The smaller class has at most $`\lfloor |U|/2\rfloor`$ vertices, and $`|U|=n-|S|-|L_1|\le n-2|S|+s_0`$. Consequently
 
 ```math
 \gamma_t(T)\le |S|+\lfloor |U|/2\rfloor
 \le \lfloor(n+s_0)/2\rfloor.
 ```
 
-Equivalently, one can join the parent and the chosen child for each undominated vertex in an auxiliary graph. More generally any selection of two eligible neighbors works: the endpoints of each auxiliary edge lie in the same original bipartition class, and its selecting vertex lies in the other. Distinct selecting vertices cannot create the same edge, as that would make a four-cycle in the tree. Thus an auxiliary cycle would lift to a simple cycle in $`T`$, which is impossible. The depth colors give an explicit coloring for the parent–child selection.
+There is also an auxiliary-graph interpretation. For each vertex $`x`$ with no neighbor in $`S`$, choose any two distinct neighbors in $`U`$ and join them by an auxiliary edge. Two different vertices cannot select the same pair, since the pair and its two selectors would form a four-cycle in $`T`$.
+
+Suppose the auxiliary graph contains a simple cycle $`v_1,\ldots,v_t,v_1`$. Let $`x_i`$ select the edge $`v_iv_{i+1}`$, with $`v_{t+1}=v_1`$. All $`v_i`$ lie in the same bipartition class of $`T`$: each consecutive pair has the common neighbor $`x_i`$. Thus all $`x_i`$ lie in the opposite class, and they are distinct because each selector chooses only one edge. Replacing each auxiliary edge by $`v_i x_i v_{i+1}`$ now gives a simple cycle of length $`2t`$ in $`T`$, a contradiction. The auxiliary graph is therefore a forest. In a proper two-coloring of this forest, each auxiliary edge has one endpoint of each color; either class therefore supplies a neighbor for every selecting vertex. The depth colors above give such a coloring for the parent–child choice.
 
 ## Deduction of #342
 
-For every $`n`$-vertex graph $`F`$, $`A(F)\ge\lfloor n/2\rfloor`$: choose two disjoint sets of size $`\lfloor n/2\rfloor`$. Their combined degree sum is at most $`2|E(F)|`$, so at least one degree sum is at most $`|E(F)|`$; the same is true of the smallest degrees of that size. Apply this to $`F=\overline T`$ and use
+For every $`n`$-vertex graph $`F`$, $`A(F)\ge\lfloor n/2\rfloor`$: choose two disjoint sets of size $`\lfloor n/2\rfloor`$. Their combined degree sum is at most $`2|E(F)|`$, so at least one degree sum is at most $`|E(F)|`$; the same is true of the smallest degrees of that size. Apply this to $`F=\overline T`$. Replacing $`s_0/2`$ by its ceiling before rounding the sum down can only increase the bound. Since the ceiling is an integer,
 
 ```math
 \lfloor(n+s_0)/2\rfloor\le \lfloor n/2\rfloor+\lceil s_0/2\rceil.

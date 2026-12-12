@@ -28,21 +28,31 @@ For a graph with at least two vertices, remove $`R(r)`$ temporarily. Each remain
 
 ## Stronger bound and sharpness
 
-In both constructions,
+Let $`q=L_s(G)-f_1(G)`$. In either construction the $`k`$ outer endpoints are additional leaves, so $`q\ge k`$. As $`\binom{j}{2}`$ is nondecreasing for nonnegative integers $`j`$, the edge count $`m\le\binom{k}{2}`$ implies
 
 ```math
 m\le \binom{L_s(G)-f_1(G)}{2}.
 ```
 
-In particular $`2m\le k(k-1)\le k^2`$, which proves the original square-root bound. For $`m>0`$, inverting the binomial inequality gives the stronger integer lower bound
+In particular $`2m\le q(q-1)\le q^2`$ and $`q\ge0`$, proving the square-root bound. If $`m>0`$, then $`q\ge2`$ and the binomial inequality gives $`(2q-1)^2\ge1+8m`$. The positive square root yields $`q\ge(1+\sqrt{1+8m})/2`$. Since $`q`$ is an integer,
 
 ```math
 L_s(G)\ge f_1(G)+\left\lceil\frac{1+\sqrt{1+8m}}{2}\right\rceil.
 ```
 
-For $`m=0`$ the conclusion used here is simply $`L_s(G)\ge f_1(G)`$.
+When $`m=0`$ the binomial inequality allows $`q=0`$, so the conclusion in this case is simply $`L_s(G)\ge f_1(G)`$.
 
-To achieve equality in the stronger integer bound, prescribe $`m\ge1`$ and $`t\ge0`$, and let $`k`$ be the least integer with $`\binom{k}{2}\ge m`$. Start with a clique of order $`k-1`$ and join a new vertex to exactly $`m-\binom{k-1}{2}`$ vertices of the clique, so there are $`m`$ edges on $`k`$ vertices and no isolated vertices. Add a vertex $`r`$ adjacent to all $`k`$ vertices, and then add $`t`$ pendant vertices adjacent only to $`r`$. The ambient degree-one count is $`t`$. The radius is one. If $`t>0`$, $`r`$ is the unique center: every other vertex misses at least one neighbor. If $`t=0`$, every center is universal, so in each case the radial edge count is the total edge count minus $`k`$, namely $`m`$. The star rooted at $`r`$ has $`k+t`$ leaves, the largest possible for a tree on $`k+t+1\ge3`$ vertices. Thus the stronger integer bound is sharp for every $`m>0`$ and every prescribed $`t`$.
+To attain the integer bound, prescribe $`m\ge1`$ and $`t\ge0`$. Let $`k`$ be the least nonnegative integer with $`\binom{k}{2}\ge m`$. By minimality,
+
+```math
+1\le m-\binom{k-1}{2}\le\binom{k}{2}-\binom{k-1}{2}=k-1.
+```
+
+Start with a clique of order $`k-1`$ and join a new vertex to exactly $`m-\binom{k-1}{2}`$ clique vertices. This gives $`m`$ edges on $`k`$ vertices and no isolates: even when $`k=2`$ the construction gives a single edge. Add a vertex $`r`$ adjacent to all $`k`$ vertices, then $`t`$ pendant vertices adjacent only to $`r`$. The first $`k`$ vertices now have degree at least two, as does $`r`$, so $`f_1(G)=t`$.
+
+The radius is one. Each center is therefore universal, and its outer layer consists of all other vertices. When $`t>0`$, only $`r`$ is universal; when $`t=0`$, additional centers are possible. In either case deleting any center removes exactly $`k+t`$ edges from the total of $`m+k+t`$. The induced outer layer consequently has exactly $`m`$ edges for every center.
+
+The star rooted at $`r`$ has $`k+t`$ leaves. No spanning tree has more, since a tree on $`k+t+1\ge3`$ vertices has at least one nonleaf. Thus $`L_s(G)-f_1(G)=k`$, the least integer permitted by the binomial inequality.
 
 ## Lean verification and reproducibility
 

@@ -12,7 +12,7 @@ See the [official definitions](https://www.uhd.edu/academics/sciences/mathematic
 
 ## The pendant argument and a matching refinement
 
-The leaves are independent and disjoint from $`S`$: two adjacent degree-one vertices form a connected component of order two, excluded here. Extend $`L`$ to a maximal independent set $`I`$. Maximality implies domination, and $`I`$ avoids $`S`$ because every member of $`S`$ has a neighbor in $`L\subseteq I`$. Thus $`i(G)\le |I|\le n-|S|`$. This proves the original conjecture whenever $`G`$ is not bipartite.
+The leaves are independent and disjoint from $`S`$: two adjacent degree-one vertices would form an entire component of order two. Starting with $`L`$, add outside vertices having no neighbor in the current set until no more can be added. The resulting independent set $`I`$ dominates, since an undominated outside vertex could still be added. Every support has a neighbor in $`L\subseteq I`$ and therefore lies outside $`I`$. Thus $`i(G)\le |I|\le n-|S|`$. For a nonbipartite graph the correction term is zero, so this proves the conjecture in that case.
 
 In fact, set $`H=G[V(G)\setminus S]`$ and denote its maximum matching size by $`\mu(H)`$. The independent set $`I`$ omits at least one endpoint of every edge of a maximum matching in $`H`$. These omitted vertices are distinct, giving the companion bound
 
@@ -20,13 +20,17 @@ In fact, set $`H=G[V(G)\setminus S]`$ and denote its maximum matching size by $`
 i(G)\le |I|\le n-|S|-\mu(H).
 ```
 
-Every vertex of $`L`$ is isolated in $`H`$, so deleting $`L`$ as well does not change the matching number. More precisely, if $`H_0=G[V(G)\setminus(S\cup L)]`$, the smallest independent dominating set constrained to contain $`L`$ has size $`|L|+i(H_0)`$: the part outside $`L`$ must independently dominate $`H_0`$, and conversely joining $`L`$ to any independent dominating set of $`H_0`$ covers the whole graph. For the empty residual graph take $`i(H_0)=0`$.
+Every leaf has its sole neighbor in $`S`$ and is therefore isolated in $`H`$. Deleting $`L`$ from $`H`$ does not change the matching number. Put $`H_0=G[V(G)\setminus(S\cup L)]`$. The minimum size of an independent dominating set **required to contain** $`L`$ is exactly $`|L|+i(H_0)`$.
+
+Indeed, such a set contains no supports, and the leaves have no neighbors in $`H_0`$. Its part in $`H_0`$ must therefore dominate $`H_0`$ independently. Conversely, adding $`L`$ to an independent dominating set of $`H_0`$ preserves independence and covers all supports, while the leaves themselves are selected. This includes $`H_0`$ empty, with $`i(H_0)=0`$.
 
 ## The bipartite correction
 
 If $`G`$ is bipartite, write $`a\le b`$ for the sizes of its sides. Either side is an independent dominating set, since there are no isolated vertices. In particular, $`i(G)\le a`$.
 
-For each support choose one of its leaf neighbors. The chosen edges form a matching: distinct supports cannot share a leaf, and supports and leaves are disjoint. Each edge uses one vertex of each side, so $`|S|\le a`$. In a connected bipartite graph the even-distance vertices are precisely those on the root's side and the odd-distance vertices are those on the other side. Both sides are nonempty, so the minimum imbalance is $`a-b`$. The original right-hand side is therefore
+For each support choose one of its leaf neighbors. The chosen edges form a matching: distinct supports cannot share a leaf, and supports and leaves are disjoint. Each edge uses one vertex of each side, so $`|S|\le a`$.
+
+Every path alternates sides. For a root on the side of size $`a`$, the even-distance vertices, including the root, are precisely that side, giving $`e(v)-o(v)=a-b`$. For a root on the other side the value is $`b-a`$. Connectedness makes all distances finite, and both sides are nonempty. Since $`a\le b`$, the minimum is $`a-b`$. The original right-hand side is therefore
 
 ```math
 (a+b)-|S|+(a-b)=2a-|S|\ge a\ge i(G).

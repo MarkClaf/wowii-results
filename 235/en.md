@@ -26,15 +26,19 @@ Henning and Yeo [2] proved both the three-distance bound used below and a sharpe
 
 Fix a total dominating set $`S`$ of size $`m`$. Let $`k`$ be the number of connected components of $`G[S]`$. Every vertex of $`S`$ has a neighbor in $`S`$, so $`2k\le m`$. Assign each vertex of $`S`$ to itself and every other vertex to a chosen neighbor in $`S`$. Label each vertex by the component of its assigned vertex. The graph on these labels, with an edge for each pair of distinct labels joined by an original edge, is connected: a walk in $`G`$ projects to a walk after consecutive repeated labels are removed.
 
-Take a spanning tree of this graph. For each of its $`k-1`$ edges, keep the two endpoints of one original edge witnessing it. Together with $`S`$ these vertices induce a connected subgraph: each chosen endpoint is in $`S`$ or is joined to its assigned vertex, and paths within components of $`G[S]`$ connect successive witnesses. Add three prescribed vertices $`a,b,c`$; any one not already kept is adjacent to its assigned vertex in $`S`$. The resulting connected induced subgraph has at most
+Take a spanning tree of this graph. For each of its $`k-1`$ edges, keep the two endpoints of one original edge witnessing it. Together with $`S`$ these vertices induce a connected subgraph: each chosen endpoint is in $`S`$ or is joined to its assigned vertex, and paths within components of $`G[S]`$ connect successive witnesses. Add three prescribed vertices $`a,b,c`$; any one not already kept is adjacent to its assigned vertex in $`S`$. Denote the resulting connected induced subgraph by $`H`$, its distance by $`d_H`$ and its order by $`N`$. We have
 
 ```math
-m+2(k-1)+3\le 2m+1
+N\le m+2(k-1)+3\le 2m+1.
 ```
 
-vertices.
+In $`H`$ take an $`a`$–$`b`$ shortest path $`P`$, and choose a vertex $`z`$ of $`P`$ closest to $`c`$. A shortest path from $`c`$ to $`z`$ meets $`P`$ only at $`z`$, since an earlier intersection would be closer to $`c`$. Write $`p,q`$ for the lengths of these two paths. Their union contains $`p+q+1\le N`$ vertices. If the two sections of $`P`$ cut off by $`z`$ have lengths $`i`$ and $`p-i`$, the routes from $`c`$ through $`z`$ to $`a`$ and $`b`$ have lengths $`q+i`$ and $`q+p-i`$. Adding $`d_H(a,b)=p`$ gives
 
-In any connected graph on $`N`$ vertices, take an $`a`$–$`b`$ shortest path $`P`$, and choose a vertex $`z`$ of $`P`$ closest to $`c`$. A shortest path from $`c`$ to $`z`$ meets $`P`$ only at $`z`$, since an earlier intersection would be closer to $`c`$. If their lengths are $`p,q`$, then $`p+q+1\le  N`$. The triangle inequalities through $`z`$ give $`d(a,b)+d(a,c)+d(b,c)\le 2(p+q)`$. Applying this in the subgraph just constructed, and noting that distances cannot increase when returning to $`G`$, yields
+```math
+d_H(a,b)+d_H(a,c)+d_H(b,c)\le p+(q+i)+(q+p-i)=2(p+q).
+```
+
+By the order bound, $`p+q\le N-1\le 2m`$. Every path in $`H`$ is a path in $`G`$, so $`d(u,v)\le d_H(u,v)`$ for vertices of $`H`$. We conclude that
 
 ```math
 d(a,b)+d(a,c)+d(b,c)\le 4m. \tag{1}
@@ -42,12 +46,24 @@ d(a,b)+d(a,c)+d(b,c)\le 4m. \tag{1}
 
 ## 3. The inequality and its two exceptional cases
 
-If $`r>0`$, choose $`x`$ with $`d(x,B)=r`$ and diameter endpoints $`a,b`$. Since $`x\notin B`$, we have $`r+1\le  D`$, while both $`d(x,a)`$ and $`d(x,b)`$ are at least $`r`$. Thus (1) gives $`3r+1\le 4m`$. When $`r=0`$, the desired inequality follows from $`m\ge 2`$. When $`G`$ is not bipartite, $`3r+1\le 4m`$ implies $`2r\le 3m`$.
+Since each member of $`S`$ needs a neighbor in $`S`$, we have $`m\ge2`$, which settles $`r=0`$. For $`r>0`$, choose $`x`$ with $`d(x,B)=r`$ and let $`a,b`$ be the endpoints of a diameter. Since $`a,b\in B`$, $`d(x,a),d(x,b)\ge r`$. On the other hand, $`x\notin B`$ means its eccentricity is at most $`D-1`$. In particular $`r\le d(x,a)\le D-1`$. Applying (1) to $`x,a,b`$ now gives
 
-In the bipartite case, failure of $`2r+3\le 3m`$ requires $`3m\le 2r+2`$. Combining this with $`3r+1\le 4m`$ gives $`r\le 5`$. For $`m=2`$, the only possibility is $`r=2`$. For $`m\ge 3`$, the failure condition gives $`r\ge 4`$; $`r=4`$ would require $`m\le 3`$ and $`m\ge 4`$ at once, leaving $`r=5,m=4`$.
+```math
+3r+1\le 2r+D\le d(x,a)+d(x,b)+d(a,b)\le 4m.
+```
 
-- **$`r=2,m=2`$.** The two members of $`S`$ are adjacent. Every vertex has a neighbor in $`S`$, so $`D\le 3`$. As $`D\ge  r+1`$, it equals 3. The two distances from $`x`$ to $`a,b`$ are exactly 2, since $`x`$ is not peripheral. Bipartiteness puts $`a,b`$ in the same part, contradicting $`d(a,b)=3`$.
-- **$`r=5,m=4`$.** The vertices $`x,a,b`$ are pairwise at distance at least 5. For each of these vertices $`v`$, take a neighbor $`u\in S`$, then a neighbor $`w\in S`$ of $`u`$. These are distinct and both within distance 2 of $`v`$. The three radius-two balls are disjoint, so $`S`$ has at least six vertices, contradicting $`m=4`$.
+If $`G`$ is not bipartite, this suffices: $`m\ge(3r+1)/4\ge 2r/3`$.
+
+Now suppose $`G`$ is bipartite and the desired inequality $`2r+3\le3m`$ fails. By integrality, $`3m\le2r+2`$. Multiplying the lower bound on $`4m`$ by three and the upper bound on $`3m`$ by four gives
+
+```math
+9r+3\le 12m\le 8r+8,\qquad r\le 5.
+```
+
+If $`m=2`$, then $`6\le2r+2`$ and $`3r+1\le8`$ force $`r=2`$. If $`m\ge3`$, then $`9\le2r+2`$ forces $`r\ge4`$. At $`r=4`$ the bounds become $`13\le4m`$ and $`3m\le10`$, requiring both $`m\ge4`$ and $`m\le3`$. At $`r=5`$ they become $`16\le4m`$ and $`3m\le12`$, forcing $`m=4`$. It remains to exclude two pairs.
+
+- **$`r=2,m=2`$.** The two members of $`S`$ are adjacent. Any two vertices can be joined by going to their respective neighbors in $`S`$ and, if these differ, traversing the edge within $`S`$. Hence $`D\le3`$. As $`D\ge r+1`$, it equals 3. The two distances from $`x`$ to $`a,b`$ are exactly 2, since $`x`$ is not peripheral. Bipartiteness puts $`a,b`$ in the same part, contradicting $`d(a,b)=3`$.
+- **$`r=5,m=4`$.** The vertices $`x,a,b`$ are pairwise at distance at least 5. For each of these vertices $`v`$, take a neighbor $`u\in S`$, then a neighbor $`w\in S`$ of $`u`$. These are distinct and both within distance 2 of $`v`$. If two radius-two balls met, their centers would be at distance at most $`2+2=4`$. The balls are therefore disjoint, so $`S`$ has at least six vertices, contradicting $`m=4`$.
 
 This proves the bound for every total dominating set, hence also for a minimum one.
 

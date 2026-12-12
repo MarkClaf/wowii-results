@@ -24,15 +24,38 @@ A total dominating set $`S`$ is inclusion-minimal exactly when for each $`s\in S
 
 **Orders two through four.** A total dominating set has at least two vertices. An inclusion-minimal set of size three would induce a triangle or a three-vertex path, since its induced graph has no isolated vertex. The triangle needs three witnesses outside the set. In the path both ends need witnesses outside the set, since their common middle neighbor cannot witness either end. There are not enough outside vertices in either case. For order four the whole vertex set is not minimal: the center and a leaf of a spanning star, or the middle pair of a spanning four-vertex path, totally dominate that tree and thus also the graph. Every spanning tree of order four is of one of these forms.
 
-**Order five.** Diameter one gives $`M=4>3\bar e=3`$. At diameter four a shortest path spans the graph and no chord is possible, so the graph is $`P_5`$, with $`M=10>48/5=3\bar e`$. At diameter three take a geodesic $`a-b-c-d`$ and write $`x`$ for the remaining vertex. If $`d(b,x)>2`$, then $`x`$ cannot be adjacent to $`a,b,c`$, and connectedness forces its only neighbor to be $`d`$. This implies $`d(a,x)=4`$, a contradiction. The symmetric argument applies to $`c`$. Thus $`\sum_v e(v)\leq13`$, whereas the diameter-pair bound gives $`M\geq8`$, contradicting $`M\leq 39/5`$.
+**Order five.** Diameter one gives $`M=4>3\bar e=3`$. At diameter four a geodesic spans the graph, and any chord would shorten it. Thus the graph is $`P_5`$, with eccentricities $`4,3,2,3,4`$ and maximum transmission $`1+2+3+4=10>48/5=3\bar e`$.
 
-Hence the diameter is two. For each vertex the transmission is $`8-\deg(v)`$, so $`M=8-\delta`$, where $`\delta`$ is the minimum degree. The hypothesis yields $`\delta\geq2`$. If there is a universal vertex, its eccentricity is one and $`\bar e<2`$, so the integer $`M\leq5`$ and $`\delta\geq3`$.
+At diameter three take a geodesic $`a-b-c-d`$ and write $`x`$ for the remaining vertex. If $`d(b,x)>2`$, then $`x`$ cannot be adjacent to any of $`a,b,c`$. Connectedness forces its only neighbor to be $`d`$, so $`d(a,x)=4`$, a contradiction. The symmetric argument applies to $`c`$. Hence $`b,c`$ have eccentricity at most two, and the other three vertices have eccentricity at most three. Thus
 
-A minimal total dominating triple cannot induce a triangle: there are only two outside witnesses. If it induces a path, its two end witnesses must be the two outside vertices. Each outside vertex is adjacent to just its corresponding end inside the set; minimum degree two forces the outside vertices to be adjacent to each other. The resulting graph is exactly $`C_5`$. A minimal set of four would require four distinct witnesses. By minimum degree two, each witness must have a neighbor outside the set. The only outside vertex cannot witness itself by having such a neighbor; it must therefore be adjacent to all four witnesses. This makes it universal, implying minimum degree three. But a witness has one neighbor inside the set and at most one outside, a contradiction. The whole five-vertex set cannot be minimal either, since degree is at least two. Finally, $`C_5`$ has no total dominating pair: two open neighborhoods have union of size at most four. Thus all its minimal sets have size three; in every other qualifying graph of order five they have size two.
+```math
+\sum_v e(v)\le 2\cdot2+3\cdot3=13,\qquad
+M\le 39/5<8.
+```
 
-**Order six.** Equality throughout the order bound forces $`M=3D`$ and $`e(v)=D`$ for all $`v`$. Taking any vertex and a farthest vertex as a diametral pair also forces both transmissions to equal $`M`$, and forces $`d(a,x)+d(x,b)=D`$ for every $`x`$ for that pair $`a,b`$.
+But $`2M\ge nD=15`$ forces the integer $`M`$ to be at least eight.
 
-Partition the graph into distance layers from $`a`$ for one such pair. If the interior layer $`i\in\{1,\ldots,D-1\}`$ consisted of a single vertex $`x`$, every geodesic from $`a`$ to $`b`$ would pass through $`x`$. Every vertex $`y`$ lies on some such geodesic, so $`d(x,y)=|i-d(a,y)|`$. This would give $`e(x)=\max(i,D-i)<D`$, impossible. Hence the interior layers each have at least two vertices, and $`6\geq2D`$. Diameter one is excluded by $`M=3D`$, since $`K_6`$ has $`M=5`$. For diameter three, applying the same argument with each vertex as the root gives layer sizes $`1,2,2,1`$; every vertex has degree two, and connectedness gives $`C_6`$. For diameter two the row sum is $`10-\deg(v)=M=6`$, so every vertex has degree four. The complement is a perfect matching, yielding $`K_{2,2,2}`$.
+The diameter must therefore be two. Each vertex $`v`$ has $`\deg(v)`$ vertices at distance one and $`4-\deg(v)`$ at distance two, giving transmission $`\deg(v)+2(4-\deg(v))=8-\deg(v)`$. Thus $`M=8-\delta`$, where $`\delta`$ is the minimum degree. Since $`M\le3\bar e\le6`$, we have $`\delta\ge2`$. If there is a universal vertex, its eccentricity is one, so $`\bar e<2`$. Integrality then gives $`M\le5`$ and $`\delta\ge3`$.
+
+Consider an inclusion-minimal total dominating set $`S`$.
+
+- If $`|S|=3`$, a triangle would need three outside witnesses but only two are available. In a three-vertex path the two ends require distinct outside witnesses. Each witness is adjacent to just its corresponding end in $`S`$, so minimum degree two forces the witnesses to be adjacent to each other. These are all the possible edges, giving exactly $`C_5`$.
+- If $`|S|=4`$, write $`z`$ for the only outside vertex. Every witness has just one neighbor in $`S`$, so it must also be adjacent to $`z`$ by the minimum-degree bound. Since $`z`$ cannot be adjacent to itself, the four distinct witnesses are precisely the four vertices of $`S`$. Thus $`z`$ is universal, forcing $`\delta\ge3`$. Yet each witness has degree at most two, a contradiction.
+- If $`|S|=5`$, no vertex can be a witness because every vertex has at least two neighbors in $`S`$.
+
+In $`C_5`$ a pair of open neighborhoods covers at most four vertices, and three consecutive vertices totally dominate. Thus all minimal sets there have size three. In every other qualifying graph of order five, all minimal sets have size two.
+
+**Order six.** Write $`T(v)=\sum_x d(v,x)`$. For any diametral pair $`a,b`$ the order bound becomes
+
+```math
+6D\le T(a)+T(b)\le2M\le6\bar e\le6D.
+```
+
+Equality throughout gives $`M=3D`$ and $`\bar e=D`$. Since no eccentricity exceeds $`D`$, each equals $`D`$. Thus every vertex can serve as $`a`$ with a farthest vertex as $`b`$, and $`T(a)=T(b)=M`$. Moreover, each summand $`d(a,x)+d(x,b)-D`$ is nonnegative and their sum is zero. Every summand vanishes, so every $`x`$ lies on a shortest $`a`$–$`b`$ path.
+
+Partition the vertices into layers by distance from $`a`$. If the interior layer $`i\in\{1,\ldots,D-1\}`$ consisted of a single vertex $`x`$, every shortest path from $`a`$ to $`b`$ would contain $`x`$. For each vertex $`y`$ choose such a path through $`y`$. Its segment between $`x`$ and $`y`$ is shortest, so $`d(x,y)=|i-d(a,y)|`$. The largest value occurs at an endpoint, giving $`e(x)=\max(i,D-i)<D`$, impossible.
+
+Each interior layer therefore has at least two vertices, so $`6\ge1+2(D-1)+1=2D`$. Diameter one is impossible since $`K_6`$ has $`M=5\ne3D`$. For diameter three the layer counts must be $`1,2,2,1`$ for every choice of root. In particular each vertex has degree two, and connectedness gives $`C_6`$. For diameter two every row sum is $`10-\deg(v)=M=6`$. Each vertex has degree four, so the complement is a perfect matching. Its three matched pairs form the three parts of $`K_{2,2,2}`$ in the original graph.
 
 In $`K_{2,2,2}`$, every edge is a total dominating set and every total dominating set contains an edge, so the minimal size is always two. In $`C_6`$, a pair covers at most four vertices; a total dominating triple would induce a three-vertex path, whose middle vertex's antipode would be undominated. Four consecutive vertices totally dominate, and every set of at least five vertices contains four consecutive vertices. Thus all minimal sets have size four. This completes the proof.
 

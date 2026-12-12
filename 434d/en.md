@@ -20,11 +20,18 @@ Taking $`X=B`$, the set of maximum-eccentricity vertices, on graphs with more th
 
 Take a nonempty distance-four packing $`P=\{b_1,\dots,b_c\}`$. Choose one neighbor $`x_i`$ of each $`b_i`$, and write $`E_i=\{b_i,x_i\}`$. No two of these edges share a vertex or have a cross-edge: either would give a walk of length at most three between their packing vertices.
 
-Repeatedly delete a minimum-degree vertex of the remaining induced subgraph of $`H`$. In the resulting order, every vertex has at most $`k`$ later neighbors in $`H`$. Let $`t`$ be the earliest endpoint among all $`E_i`$, and renumber so that $`t\in E_1`$. Choose $`t`$ from $`E_1`$ and $`x_i`$ from each other edge. The chosen endpoints form an independent set in $`G`$; extend it to a maximal independent set $`D`$, which is dominating by maximality. Write $`v`$ for the earliest vertex of $`D`$, so $`v`$ is no later than $`t`$.
+Repeatedly delete a vertex of minimum degree from the remaining induced subgraph of $`H`$. Its degree at deletion is at most $`k`$ by the definition of degeneracy. The remaining vertices are exactly those later in the deletion order, so every vertex has at most $`k`$ later neighbors in $`H`$.
 
-The unchosen endpoints are the packing vertices except that $`b_1`$ is replaced by $`x_1`$ if $`t=b_1`$. At most one endpoint has thus moved, by just one edge, so the unchosen endpoints remain pairwise at distance at least three. In particular, no vertex is adjacent to two of them.
+Let $`t`$ be the earliest endpoint among all $`E_i`$, and renumber so that $`t\in E_1`$. Select $`t`$ from $`E_1`$ and $`x_i`$ from each other edge. These endpoints form an independent set in $`G`$ because there are no cross-edges. Extend it to a maximal independent set $`D`$. Every outside vertex has a neighbor in $`D`$, since otherwise it could be added. Let $`v`$ be the earliest vertex of $`D`$. We have $`v`$ no later than $`t`$, but $`v`$ might be a vertex added during the extension.
 
-If $`v=t`$, both endpoints of each edge other than $`E_1`$ are later than $`v`$ and nonadjacent to it in $`G`$. If $`v`$ precedes $`t`$, all endpoints are later than $`v`$, no chosen endpoint is adjacent to it because the chosen endpoints are in $`D`$, and at most one unchosen endpoint is adjacent to it. In both cases there are at least $`c-1`$ edges whose endpoints are both later neighbors of $`v`$ in $`H`$. Each such edge supplies an endpoint outside $`D`$ because its endpoints are adjacent in $`G`$. These extra neighbors are distinct because the edges are disjoint. Every vertex of $`D\setminus\{v\}`$ is also a later neighbor in $`H`$, giving
+The unchosen endpoints are the packing vertices, except that $`b_1`$ is replaced by $`x_1`$ if $`t=b_1`$. Only this one endpoint can move, by one edge. Thus for $`i>1`$ we still have $`d_G(x_1,b_i)\ge d_G(b_1,b_i)-1\ge3`$, while pairs of unchanged endpoints remain at distance at least four. No vertex can be adjacent to two unchosen endpoints, as that would give a path of length two between them.
+
+We now count later neighbors of $`v`$ in $`H`$ that are **outside** $`D`$.
+
+- If $`v=t`$, both endpoints of every edge other than $`E_1`$ are later than $`v`$ and nonadjacent to it in $`G`$, by the absence of cross-edges.
+- If $`v`$ precedes $`t`$, every endpoint is later. All chosen endpoints belong to $`D`$, so none is adjacent to $`v`$ in $`G`$. Among the unchosen endpoints at most one is adjacent to $`v`$. Thus at most one edge fails the same test.
+
+In either case at least $`c-1`$ edges have both endpoints among the later neighbors of $`v`$ in $`H`$. On each such edge the chosen endpoint lies in $`D`$ and the other cannot, since the edge is present in $`G`$. The edges are disjoint, so this gives $`c-1`$ distinct additional neighbors. All $`|D|-1`$ members of $`D\setminus\{v\}`$ are already later neighbors of $`v`$ in $`H`$, by the choice of $`v`$ and the independence of $`D`$ in $`G`$. Hence
 
 ```math
 k\ge (|D|-1)+(c-1)\ge i(G)+c-2.
@@ -36,7 +43,7 @@ Maximizing $`c`$ proves the result.
 
 Every component of $`G[N_G[X]]`$ meets $`X`$, since each vertex of the closed neighborhood outside $`X`$ has a neighbor in $`X`$. Choose one representative in $`X`$ from each component. If two representatives had distance at most three, the internal vertices of a shortest path would be adjacent to at least one of its endpoints. This would place the entire path in $`N_G[X]`$, contradicting the separation of the components. The representatives thus form a distance-four packing.
 
-The first bound is sharp on the path $`P_5`$. Its two endpoints form a maximum packing of size two; its independent domination number is two (vertices 2 and 4 suffice, and it has no universal vertex). The complement has degeneracy two: it contains a triangle, and after deleting the degree-two vertices 2, 3 and 4 only the edge between 1 and 5 remains.
+The first bound is sharp on the path $`P_5`$, numbered in path order. Only its two endpoints are at distance four, so $`\rho_4=2`$. Vertices 2 and 4 form an independent dominating set and no vertex is universal, so $`i=2`$. The complement contains the triangle on $`1,3,5`$, giving $`k\ge2`$. Conversely, vertices 2, 3 and 4 have degree two in the complement. Deleting them in that order removes a vertex of current degree at most two each time, leaving only the edge $`15`$. This order gives $`k\le2`$, hence $`i+\rho_4=4=k+2`$.
 
 ## Prior work and verification
 
