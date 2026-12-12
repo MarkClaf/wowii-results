@@ -39,11 +39,11 @@ D'=(D\setminus N_G(I))\cup I.
 从生成树回到 $`G`$ 不会增大距离。利用树的半径与直径的中点公式，可得
 
 ```math
-q\le\operatorname{rad}(G)\le\operatorname{rad}(T)
-=\left\lceil\frac{\operatorname{diam}(T)}2\right\rceil\le s+2.
+q\le\mathrm{rad}(G)\le\mathrm{rad}(T)
+=\left\lceil\frac{\mathrm{diam}(T)}2\right\rceil\le s+2.
 ```
 
-第一个不等式成立，是因为到最近中心的距离不会超过到任一固定中心的距离。若 $`\operatorname{rad}(G)\le s+1`$，结论已得。否则 $`\operatorname{rad}(G)=s+2`$，这迫使 $`\operatorname{diam}(T)=2s+3`$：若直径再小，树的半径就至多为 $`s+1`$。
+第一个不等式成立，是因为到最近中心的距离不会超过到任一固定中心的距离。若 $`\mathrm{rad}(G)\le s+1`$，结论已得。否则 $`\mathrm{rad}(G)=s+2`$，这迫使 $`\mathrm{diam}(T)=2s+3`$：若直径再小，树的半径就至多为 $`s+1`$。
 
 此时树的直径路径上两个中间顶点在 $`T`$ 中的离心率都是 $`s+2`$，在 $`G`$ 中的离心率至多为 $`s+2`$。由于这已是 $`G`$ 的半径，两个中间顶点都属于 $`C`$。每个顶点到这两个中点中较近者的树距离至多为 $`s+1`$，故仍有 $`q\le s+1`$。Lean 中的树中点性质复用了[第 356 号](../356/zh.md)已独立审计的形式化。
 
@@ -73,7 +73,7 @@ q\le\operatorname{rad}(G)\le\operatorname{rad}(T)
 i(G)+s\le |D|+1+|U|=|R|+1=d_H(v)+1\le k+1.
 ```
 
-若 $`s>0`$，由 $`q\le s+1`$ 得 $`i(G)+q\le k+2`$。若 $`s=0`$，则 $`q\le\operatorname{rad}(G)\le2`$ 且 $`i(G)\le k+1`$。唯一可能违反原式的情形为 $`i(G)=k+1`$ 且 $`q=2`$。这迫使半径为二，而第 2 节在此情形下给出 $`q\le1`$。故所有情形都满足原猜想。
+若 $`s>0`$，由 $`q\le s+1`$ 得 $`i(G)+q\le k+2`$。若 $`s=0`$，则 $`q\le\mathrm{rad}(G)\le2`$ 且 $`i(G)\le k+1`$。唯一可能违反原式的情形为 $`i(G)=k+1`$ 且 $`q=2`$。这迫使半径为二，而第 2 节在此情形下给出 $`q\le1`$。故所有情形都满足原猜想。
 
 ## 先行工作与验证
 

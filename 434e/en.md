@@ -39,11 +39,11 @@ Both parts are independent and all edges between them have been excluded. The se
 Returning from the spanning tree to $`G`$ cannot increase distances. The midpoint formula for the radius of a tree gives
 
 ```math
-q\le\operatorname{rad}(G)\le\operatorname{rad}(T)
-=\left\lceil\frac{\operatorname{diam}(T)}2\right\rceil\le s+2.
+q\le\mathrm{rad}(G)\le\mathrm{rad}(T)
+=\left\lceil\frac{\mathrm{diam}(T)}2\right\rceil\le s+2.
 ```
 
-The first inequality follows by measuring all distances to any one center rather than to the closest center. If $`\operatorname{rad}(G)\le s+1`$, we are done. Otherwise $`\operatorname{rad}(G)=s+2`$, forcing $`\operatorname{diam}(T)=2s+3`$: a smaller diameter would give tree radius at most $`s+1`$.
+The first inequality follows by measuring all distances to any one center rather than to the closest center. If $`\mathrm{rad}(G)\le s+1`$, we are done. Otherwise $`\mathrm{rad}(G)=s+2`$, forcing $`\mathrm{diam}(T)=2s+3`$: a smaller diameter would give tree radius at most $`s+1`$.
 
 The two middle vertices of a tree diameter path then have eccentricity $`s+2`$ in $`T`$ and at most $`s+2`$ in $`G`$. As this is the radius of $`G`$, both belong to $`C`$. Every vertex is within tree distance $`s+1`$ of the nearer midpoint, so $`q\le s+1`$ here as well. The tree midpoint geometry in Lean reuses the independently audited development for [356](../356/en.md).
 
@@ -73,7 +73,7 @@ Choose $`v`$ of complement degree at most $`k`$, which exists by degeneracy. In 
 i(G)+s\le |D|+1+|U|=|R|+1=d_H(v)+1\le k+1.
 ```
 
-For $`s>0`$ we have $`q\le s+1`$, giving $`i(G)+q\le k+2`$. For $`s=0`$ we have $`q\le\operatorname{rad}(G)\le2`$ and $`i(G)\le k+1`$. The only possible violation is $`i(G)=k+1`$ and $`q=2`$. This forces radius two, where Section 2 gives $`q\le1`$. Hence all cases satisfy the conjecture.
+For $`s>0`$ we have $`q\le s+1`$, giving $`i(G)+q\le k+2`$. For $`s=0`$ we have $`q\le\mathrm{rad}(G)\le2`$ and $`i(G)\le k+1`$. The only possible violation is $`i(G)=k+1`$ and $`q=2`$. This forces radius two, where Section 2 gives $`q\le1`$. Hence all cases satisfy the conjecture.
 
 ## Prior work and verification
 
