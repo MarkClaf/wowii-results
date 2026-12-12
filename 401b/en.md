@@ -12,20 +12,25 @@ The [UHD catalogue](https://www.uhd.edu/academics/sciences/mathematics-statistic
 
 Take a central triangle and $`m\ge1`$ outer triangles, all disjoint. In each triangle designate one connector. Join each outer connector to the central connector, adding no other edges. The graph is connected and all new edges are bridges. Thus every vertex lies in exactly one triangle, so the denominator is $`3(m+1)`$.
 
-Every triangle requires at least two vertices in any 2-dominating set. If both nonconnectors of a triangle are selected, this is immediate. Otherwise an omitted nonconnector has only its two neighbors within the triangle, so both must be selected. Conversely, choosing any two vertices in each triangle 2-dominates the whole graph. Hence $`\gamma_2=2(m+1)`$; there are exactly $`3^{m+1}`$ minimum sets.
+Every triangle requires at least two selected vertices. If a nonconnector is omitted, its only two neighbors are in the same triangle and both must be selected. If neither nonconnector is omitted, we already have two. Conversely, choosing any two vertices in each triangle gives the remaining vertex its two required neighbors. Thus $`\gamma_2=2(m+1)`$. A minimum set must use exactly two vertices per triangle, so it is specified by independently choosing the omitted vertex in each triangle. There are $`3^{m+1}`$ such sets.
 
-The four transmission values are:
+Each vertex contributes 2 to its transmission within its own triangle. To reach another triangle a shortest path must enter through its connector. If that connector is at distance $`j`$, the distances to the three vertices are $`j,j+1,j+1`$ and sum to $`3j+2`$. From an outer triangle there are $`m-1`$ other outer triangles; the route to each passes through the central connector. This gives the following sums.
 
-| Vertex type | Transmission |
-| --- | ---: |
-| Central connector | $`5m+2`$ |
-| Central nonconnector | $`8m+2`$ |
-| Outer connector | $`8m-1`$ |
-| Outer nonconnector | $`11m-1`$ |
+| Vertex type | Contributions from the triangles | Transmission |
+| --- | ---: | ---: |
+| Central connector | $`2+5m`$ | $`5m+2`$ |
+| Central nonconnector | $`2+8m`$ | $`8m+2`$ |
+| Outer connector | $`2+5+8(m-1)`$ | $`8m-1`$ |
+| Outer nonconnector | $`2+8+11(m-1)`$ | $`11m-1`$ |
 
-Each vertex contributes 2 within its own triangle. For an outer nonconnector the distances to the central triangle are (2,3,3) and to any other outer triangle (3,4,4). For an outer connector the corresponding lists are (1,2,2) and (2,3,3). From a central connector or nonconnector the respective lists to an outer triangle are (1,2,2) or (2,3,3). For $`m\ge1`$, the maximum is $`11m-1`$.
+The last value is maximal for $`m\ge1`$: its difference from $`8m+2`$ is $`3(m-1)`$, and the other two values are at most $`8m+2`$. Thus the conjectured upper bound equals
 
-Thus the claimed right-hand side is $`\lfloor11-12/(m+1)\rfloor`$. For $`m=4`$ it equals 8 and $`\gamma_2=10`$. For $`m\ge5`$ it is at most 10 and $`\gamma_2\ge12`$. The difference of the left and right sides is unbounded as $`m`$ increases.
+```math
+\left\lfloor\frac{3(11m-1)}{3(m+1)}\right\rfloor
+=\left\lfloor11-\frac{12}{m+1}\right\rfloor.
+```
+
+For $`m=4`$ the graph has 15 vertices and maximum transmission 43. The bound is $`\lfloor43/5\rfloor=8`$, while $`\gamma_2=10`$. For $`m\ge5`$ the bound is at most 10, since the expression inside the floor is strictly less than 11, whereas $`\gamma_2=2(m+1)\ge12`$. The difference is unbounded as $`m`$ increases.
 
 ## Prior work and verification
 

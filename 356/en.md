@@ -22,9 +22,23 @@ A longest path has $`D+1`$ vertices. A vertex on this path has at most two neigh
 
 ## Upper bound on the average leaf distance
 
-Fix a diametral path from $`a`$ to $`b`$. For any vertex $`x`$, let the unique path from it to a first meet the diametral path at $`w`$. The distance from $`x`$ to any point of the path is the sum of the distances via $`w`$, by uniqueness of paths in a tree. If $`t=d(a,w)`$ and $`q=d(x,w)`$, maximality of $`D`$ gives $`q\le\min(t,D-t)`$.
+Fix a diametral path from $`a`$ to $`b`$. For a vertex $`x`$, let $`w`$ be the first point of that path encountered on the unique path from $`x`$ to $`a`$. If $`x`$ is on the diametral path, take $`w=x`$. By uniqueness of paths in a tree, the path from $`x`$ to any point of the diametral path passes through $`w`$. Set $`t=d(a,w)`$ and $`q=d(x,w)`$. Both endpoint distances are bounded by the diameter:
 
-This also gives the center and depth facts used below. For two vertices whose projections have coordinates $`t\le t'`$, a walk through their projections has length at most the sum of their offsets plus $`t'-t`$. The second offset is at most $`D-t'`$, so that length is at most the first vertex's distance to $`b`$. For $`t\ge t'`$ the symmetric bound is its distance to $`a`$. Hence the eccentricity of any $`x`$ is $`\max(d(x,a),d(x,b))`$. In particular the center is exactly the one midpoint at coordinate $`h`$ when $`D=2h`$, or the two adjacent midpoints at coordinates $`h,h+1`$ when $`D=2h+1`$. Indeed, attaining the minimum of $`\max(q+t,q+D-t)`$ requires $`q=0`$ and a midpoint coordinate. The distance to the closer midpoint is at most $`h`$: for $`t\le h`$ use $`q+h-t\le h`$; for $`t\ge D-h`$ use $`q+t-(D-h)\le h`$. There is no integer coordinate between $`h`$ and $`D-h`$.
+```math
+q+t=d(x,a)\le D,\qquad q+D-t=d(x,b)\le D.
+```
+
+These two inequalities give $`q\le\min(t,D-t)`$.
+
+For another vertex $`y`$, denote its corresponding coordinates by $`t',q'`$. If $`t\le t'`$, the walk through the two projection points gives
+
+```math
+d(x,y)\le q+(t'-t)+q'\le q+(t'-t)+(D-t')=d(x,b).
+```
+
+If $`t\ge t'`$, use $`q'\le t'`$ to get $`d(x,y)\le q+(t-t')+q'\le d(x,a)`$. Thus one of $`a,b`$ is farthest from $`x`$, and its eccentricity is $`q+\max(t,D-t)`$.
+
+This expression is minimized precisely when $`q=0`$ and $`t`$ is a midpoint coordinate. The center set therefore consists of the single position $`h`$ when $`D=2h`$, or the adjacent positions $`h,h+1`$ when $`D=2h+1`$. Every vertex lies within distance $`h`$ of the nearer center: for $`t\le h`$ use $`q+h-t\le h`$, and for $`t\ge D-h`$ use $`q+t-(D-h)\le h`$. There is no integer position strictly between $`h`$ and $`D-h`$.
 
 Root at the center in the one-center case. In the two-center case delete the central edge and root its two components at the corresponding endpoints. In either case the root components have depth at most $`h`$. Every original nonleaf has a child: a nonroot nonleaf has only one parent, and each midpoint root has at least one outward neighbor on the diametral path because the tree has at least three vertices.
 
@@ -34,13 +48,25 @@ Choose one child of every nonleaf. These chosen edges are disjoint downward chai
 1+2+\cdots+k=\frac{k(k+1)}2\le\frac{k(h+1)}2.
 ```
 
-Summing over the chains gives $`2\mu\le h+1`$. Since $`|C|\le2`$ and $`\mu\ge0`$, this completes the theorem.
+Let $`u=|V(T)\setminus L|`$. Every nonleaf occurs in exactly one chain, so the numbers $`k`$ sum to $`u`$. Summing the bounds and dividing by $`u>0`$ gives
+
+```math
+2\mu=\frac{2}{u}\sum_{v\notin L}d(v,L)\le\frac{u(h+1)}{u}=h+1.
+```
+
+Since $`|C|\le2`$ and $`\mu\ge0`$, this completes the theorem.
 
 ## Equivalent telescoping argument and sharpness
 
 An equivalent calculation, used in the Lean proof, sets $`k(v)`$ to the number of chosen-child steps from $`v`$ to its chain's terminal leaf. Thus $`0\le k(v)\le h`$, and for a nonleaf $`v`$, $`k(\mathrm{child}(v))=k(v)-1`$. With $`f(k)=k(k-h)`$, the identity $`f(k)-f(k-1)=2k-(h+1)`$ telescopes on each chain to $`f(k_{\rm start})-f(0)\le0`$. Since $`d(v,L)\le k(v)`$, the same upper bound follows. The chain rank is not assumed to be the nearest-leaf distance.
 
-Let $`T=P_{4k}`$ for $`k\ge1`$. The diameter bound gives $`\gamma_t(T)\ge2k`$. In each consecutive block of four vertices, take the two middle vertices; together they totally dominate $`T`$, giving $`\gamma_t(T)=2k`$. The nonleaf distances to the nearest leaf take each value $`1,\ldots,2k-1`$ twice, so $`\mu=k`$. Also $`|C|=2`$. Thus the coefficient 2 cannot be increased, and this family attains equality in the original conjecture as well.
+Let $`T=P_{4k}`$ with $`k\ge1`$. Then $`D=4k-1`$ and $`h=2k-1`$, so the diameter bound gives $`\gamma_t(T)\ge2k`$. Partition the path into $`k`$ successive blocks of four vertices. The two middle vertices in each block dominate one another and both ends of the block. Hence $`\gamma_t(T)=2k`$. Each distance $`1,\ldots,2k-1`$ to the nearest leaf occurs twice among the $`4k-2`$ nonleaves. Therefore
+
+```math
+\mu=\frac{2\sum_{j=1}^{2k-1}j}{4k-2}=k.
+```
+
+The diameter is odd, so $`|C|=2`$. Thus $`|C|\mu=2\mu=\gamma_t(T)`$, proving sharpness of the coefficient and equality in the original conjecture.
 
 ## Verification and contributions
 

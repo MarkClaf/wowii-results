@@ -26,11 +26,19 @@ The degree is taken in $`T`$, not in $`T[S]`$, in agreement with glossary entrie
 
 ## 2. Proof
 
-Let $`D`$ be a minimum total dominating set. Every support $`s`$ lies in $`D`$: a leaf adjacent to $`s`$ has no other possible neighbor in $`D`$. Put $`S_0=S\setminus N_T(S)`$, and let $`I`$ be the set of isolates of $`T[N_T(S)]`$.
+Let $`D`$ be a minimum total dominating set. Every support $`s`$ belongs to $`D`$, because a leaf adjacent to $`s`$ has no other neighbor. We distinguish two sets of isolated vertices. The set $`S_0=S\setminus N_T(S)`$ consists of the isolates of $`T[S]`$, that is, the supports with no support neighbor. The set $`I`$ consists of the isolates of $`T[N_T(S)]`$. It is $`|I|`$, not $`|S_0|`$, that occurs in the numerator.
 
 Every $`v\in I`$ lies in $`N_T(S)`$, so there is at least one $`s\in S`$ adjacent to $`v`$. If such an $`s`$ belonged to $`N_T(S)`$, then $`v`$ and $`s`$ would be adjacent in $`T[N_T(S)]`$, a contradiction. Hence each such $`s`$ belongs to $`S_0`$.
 
-For each $`s\in S_0`$, choose an adjacent $`a_s\in D`$; total domination makes this possible. Since $`s`$ has no support neighbor, $`a_s\in D\setminus S`$. With $`A=\{a_s:s\in S_0\}`$, every $`v\in I\setminus A`$ lies in some $`N_T(s)\setminus\{a_s\}`$ with $`s\in S_0`$. Consequently
+For each $`s\in S_0`$ reserve one neighbor $`a_s\in D`$, which exists by total domination. Since $`s`$ has no support neighbor, $`a_s\in D\setminus S`$. The choices may coincide. We count their distinct values in $`A=\{a_s:s\in S_0\}`$, so $`|A|\le |D\setminus S|`$.
+
+For $`v\in I\setminus A`$ take a support neighbor $`s`$ as above. Then $`s\in S_0`$ and $`v\ne a_s`$, proving the inclusion
+
+```math
+I\subseteq A\ \cup\bigcup_{s\in S_0}\left(N_T(s)\setminus\{a_s\}\right).
+```
+
+Each remaining neighborhood has exactly $`d_T(s)-1`$ elements. They need not be disjoint: summing their sizes gives an upper bound. Consequently
 
 ```math
 \begin{aligned}
@@ -42,7 +50,7 @@ For each $`s\in S_0`$, choose an adjacent $`a_s\in D`$; total domination makes t
 \end{aligned}
 ```
 
-The third line uses $`S_0\subseteq S`$ and $`\Delta_T(S)-1\ge1`$. Division by the positive denominator proves the theorem. The empty $`S_0`$ case is included: the same covering shows $`I=\varnothing`$. $`\square`$
+The third line uses $`S_0\subseteq S`$ and $`\Delta_T(S)-1\ge1`$. The last uses $`S\subseteq D`$, so $`|D\setminus S|+|S|=|D|=\gamma_t(T)`$. Division by the positive denominator proves the theorem. If $`S_0`$ is empty, then so is $`A`$, and the displayed inclusion gives $`I=\varnothing`$. $`\square`$
 
 ## 3. Lean verification and reproducibility
 

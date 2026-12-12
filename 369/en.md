@@ -12,7 +12,9 @@ Two trees of orders 31 and 29 refute the conjecture: both have total domination 
 
 Begin with the path $`x_1x_2x_3`$. Attach the path $`x_i-y_i-z_i`$ to each $`x_i`$. For the 31-vertex witness attach three leaves to each $`y_i`$, four to each $`z_i`$, and one extra to $`z_1`$. For the 29-vertex witness delete one of the leaves at $`y_1`$ and one at $`z_1`$. In each tree the leaves force the six vertices $`y_i,z_i`$ into every total dominating set. These six vertices totally dominate the tree by themselves: each $`y_i,z_i`$ pair dominates its members, every $`x_i`$ sees $`y_i`$, and every leaf sees its support. Hence $`\gamma_t=6`$ in both trees.
 
-The following lists use exponents for multiplicity. Each step deletes the largest degree, subtracts one from that many remaining largest entries, and sorts again.
+There are nine vertices before the leaves are attached. In the larger tree the number of leaves is $`3\cdot3+3\cdot4+1=22`$. The degrees of $`x_1,x_2,x_3`$ are $`2,3,2`$; each $`y_i`$ has degree five, as do $`z_2,z_3`$, while $`z_1`$ has degree six. Removing the two specified leaves changes only the support degrees $`d(y_1):5\to4`$ and $`d(z_1):6\to5`$ among the remaining vertices.
+
+The following lists use exponents for multiplicity. Each step deletes the largest degree, subtracts one from that many remaining largest entries, and sorts again. For example, the first reduction on the larger tree deletes the 6, decreases the five 5s to 4s and decreases the 3 to a 2.
 
 | Step | 31 vertices | 29 vertices |
 | --- | --- | --- |
@@ -28,7 +30,9 @@ In each case degree 1 is the unique mode; the first zero occurs in step 6. Both 
 
 ## Independent minimum-order certificate
 
-In an $`n`$-vertex tree, the degrees are positive, and their sum is $`2(n-1)`$. Its sorted degree list therefore appears when one partitions $`n-2`$ into positive parts, adds one to each part and appends enough ones to produce $`n`$ entries. Let $`s=dd_{\rm mode}+(n\bmod 2)k-1`$. A counterexample would have a total dominating set $`D`$ of size at most $`s`$, so $`s\ge2`$. Since the open neighborhoods of $`D`$ cover all vertices,
+In an $`n`$-vertex tree all degrees are positive, and their sum is $`2(n-1)`$. Subtract one from each degree. The resulting entries are nonnegative and sum to $`2(n-1)-n=n-2`$. Dropping zeros therefore gives a partition of $`n-2`$. Conversely, adding one to each part and appending ones to reach $`n`$ entries recovers the list. This enumeration covers every tree degree list, and both $`dd_{\rm mode}`$ and $`k`$ depend only on that list.
+
+Let $`s=dd_{\rm mode}+(n\bmod 2)k-1`$. A counterexample must admit a total dominating set $`D`$ with $`|D|\le s`$, since the conjectured lower bound is integral. A singleton cannot totally dominate, so $`s\ge2`$. Counting incidences of the open neighborhoods of $`D`$ yields the second necessary condition
 
 ```math
 n\le \sum_{v\in D}\deg(v)\le\text{sum of the }s\text{ largest degrees}.
@@ -41,7 +45,13 @@ The [standalone Python certificate](lean/tools/minimality369.py) generates all 1
 | 7 | $`3,2^3,1^3`$ | 3 | 7 |
 | 13 | $`3^3,2^5,1^5`$ | 5 | 13 |
 
-All degrees are positive and the sum in the last column equals $`n`$, so in either case $`|D|=s`$. Equality in the neighborhood-cover count means every vertex has exactly one neighbor in $`D`$. In particular $`T[D]`$ is 1-regular, forcing $`|D|`$ even, contradiction. Together with the 29-vertex witness, this proves the minimum order computationally. This finite-exhaustion argument is not a Lean verification claim.
+For both lists the last column equals $`n`$. Since every degree is positive, using fewer than $`s`$ vertices would give a degree sum strictly below $`n`$. Thus $`|D|=s`$. Equality in the cover count also gives
+
+```math
+n=\sum_{v\in D}\deg(v)=\sum_{u\in V(T)}|N_T(u)\cap D|.
+```
+
+The last sum has $`n`$ positive integer terms, so each is one. In particular every vertex in $`D`$ has exactly one neighbor in $`D`$. The induced graph $`T[D]`$ is a disjoint union of edges, forcing $`|D|`$ to be even. Both surviving values of $`s`$ are odd, a contradiction. Together with the 29-vertex witness, this proves the minimum order computationally. This finite-exhaustion argument is not a Lean verification claim.
 
 ## Prior work and credit
 
