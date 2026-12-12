@@ -22,11 +22,18 @@ For $`k\ge2`$ and any finite simple graph, let $`S_{\ge k}`$ be the vertices wit
 
 For each $`s\in S_{\ge k}`$ choose $`k`$ adjacent leaves. The resulting stars on $`k+1`$ vertices are vertex-disjoint: a leaf has only one neighbor, and none of their centers can itself be a leaf because its degree is at least two. A $`k`$-independent set cannot contain the whole vertex set of any such star, since it would then give its center at least $`k`$ neighbors inside the set. Thus at least $`|S_{\ge k}|`$ vertices must be omitted.
 
-Equivalently, and without making all the stars in advance, for every large support choose it as the omitted vertex when it is outside the set; otherwise choose one adjacent leaf outside the set, which must exist. This is an injection into the omitted vertices for the same disjointness reason. This is the proof used by the Lean package. It also works for $`k=1`$ on the original connected domain: in any connected graph of order greater than two, a leaf is not a support. No connectedness or order restriction is needed for $`k\ge2`$.
+The Lean proof expresses this count as an injection. Fix a $`k`$-independent set $`I`$. Map each $`s\in S_{\ge k}\setminus I`$ to itself. For $`s\in S_{\ge k}\cap I`$, at most $`k-1`$ of its leaf neighbors lie in $`I`$, so map $`s`$ to one of its leaves outside $`I`$. Two images of the first type are distinct by construction. Two of the second type cannot coincide because a leaf has a unique neighbor. An image of the first type cannot equal one of the second because the former is a support of degree at least two. Thus $`|S_{\ge k}|\le |V(G)\setminus I|`$.
+
+For $`k=1`$ the last disjointness argument still holds on the original connected domain: a leaf that was also a support would form a component of order two with its own leaf neighbor. For $`k\ge2`$ neither connectedness nor an order restriction is needed.
 
 ## Deduction of #446
 
-If $`G`$ has no leaves, then $`S=\varnothing`$ and $`\alpha_2(G)\le n\le n+pN(A)`$. Otherwise connectedness and the presence of a leaf imply minimum degree one, so $`A=L`$. A vertex is counted by $`pN(L)`$ exactly when it is a support with exactly one leaf neighbor. Consequently $`|S_{\ge2}|=|S|-pN(A)`$, and the general bound for $`k=2`$ gives the conjecture.
+If $`G`$ has no leaves, then $`S=\varnothing`$ and $`\alpha_2(G)\le n\le n+pN(A)`$. Otherwise connectedness excludes isolated vertices, so the minimum degree is one and $`A=L`$. Every support has at least one leaf neighbor. Those with exactly one are counted by $`pN(A)`$, and those with at least two form $`S_{\ge2}`$. These two classes partition $`S`$. Substituting $`|S_{\ge2}|=|S|-pN(A)`$ in the general bound gives
+
+```math
+\alpha_2(G)\le n-|S_{\ge2}|=n-|S|+pN(A)
+=|V(G)\setminus S|+pN(A).
+```
 
 ## Sharpness
 

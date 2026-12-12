@@ -20,29 +20,60 @@ Fix a vertex $`v`$. Let $`R=V(G)\setminus N_G[v]`$, choose a minimum independent
 
 For zero slack, $`R=D`$ is independent. Every vertex in $`R`$ has a neighbor by connectedness, except in the trivial one-vertex graph, where the result holds directly. Such a neighbor belongs to $`N_G(v)`$, so every vertex is within distance two of $`v`$.
 
-For positive slack, extend the star at $`v`$ with vertex set $`N_G[v]`$ to a spanning tree $`T`$. A path of $`T`$ meets this star in at most three consecutive vertices, since the unique path between any two star vertices lies in the star. Thus the part of the path in $`R`$ has at most two intervals. Each interval has at most one more vertex of $`D`$ than of $`U`$, since consecutive vertices cannot both be in $`D`$. Every path therefore has at most $`3+s+(s+2)=2s+5`$ vertices.
+For $`s>0`$, start with the star consisting of $`v`$ and its incident edges. Extend it to a spanning tree $`T`$ by repeatedly joining one new vertex to the current tree. A path of $`T`$ meets the star in a single interval, possibly empty: the unique tree path between any two star vertices is already in the star. This interval has at most three vertices. Hence the part of the path in $`R`$ has at most two intervals.
 
-If a path has exactly that many vertices, both outside intervals alternate between $`D`$ and $`U`$ and start and end in $`D`$. The path contains all of $`U`$. Orient each interval in path order and match each $`U`$ vertex to its successor in $`D`$. Since $`s>0`$, some interval contains a $`U`$ vertex. Let $`u`$ be its first such vertex and $`d`$ be the preceding, unmatched vertex of $`D`$. Extend $`\{u\}`$ to a maximal independent set $`I`$ in $`G[U]`$. The matched successors and the extra vertex $`d`$ give at least $`|I|+1`$ neighbors in $`D`$. Replacing all these neighbors, meaning all of $`D\cap N_G(I)`$, by $`I`$ preserves independence and domination of $`R`$: $`I`$ dominates $`U`$ by maximality, and each removed vertex has a neighbor in $`I`$. This contradicts minimality of $`D`$. Hence the diameter of $`T`$ is at most $`2s+3`$.
+Within each outside interval, consecutive vertices cannot both lie in $`D`$. An interval with $`j`$ vertices in $`U`$ thus has at most $`j+1`$ vertices in $`D`$, one in each gap before, between or after those $`j`$ vertices. In total a path has at most three star vertices, $`s`$ vertices of $`U`$ and $`s+2`$ vertices of $`D`$, for at most $`2s+5`$ vertices.
 
-Consequently the radius of $`G`$ is at most $`s+2`$, since distances cannot increase when passing from $`T`$ to $`G`$. If it is at most $`s+1`$, then so is $`q`$. Otherwise the radius is exactly $`s+2`$ and the tree diameter is $`2s+3`$. The two middle vertices of a diameter path are tree centers and every vertex is within tree distance $`s+1`$ of their pair. Each midpoint is also a center of $`G`$, since its eccentricity cannot increase and the radius is already $`s+2`$. This proves the local slack bound. The tree midpoint geometry in Lean reuses the independently audited development for [356](../356/en.md).
+Suppose equality holds. Both outside intervals must occur, all of $`U`$ must be on the path, and every gap just counted must be occupied. Each interval therefore alternates between $`D`$ and $`U`$ and begins and ends in $`D`$. In path order match each $`U`$ vertex to its successor in $`D`$. These successors are distinct, and the first vertex of each interval is unmatched.
+
+Since $`s>0`$, some interval contains a vertex of $`U`$. Denote its first such vertex by $`u`$ and its predecessor by $`d`$. Then $`d`$ is the unmatched initial vertex of the interval. Extend $`\{u\}`$ to a maximal independent set $`I`$ in $`G[U]`$. Each member of $`I`$ has its matched successor in $`D`$, and $`u`$ has the additional neighbor $`d`$. Hence $`|D\cap N_G(I)|\ge |I|+1`$.
+
+Consider the replacement
+
+```math
+D'=(D\setminus N_G(I))\cup I.
+```
+
+Both parts are independent and all edges between them have been excluded. The set $`I`$ dominates $`U`$ by maximality, and every removed member of $`D`$ has a neighbor in $`I`$. Thus $`D'`$ independently dominates $`G[R]`$ with $`|D'|\le |D|-1`$, contrary to minimality. Every tree path therefore has at most $`2s+4`$ vertices, or $`2s+3`$ edges.
+
+Returning from the spanning tree to $`G`$ cannot increase distances. The midpoint formula for the radius of a tree gives
+
+```math
+q\le\operatorname{rad}(G)\le\operatorname{rad}(T)
+=\left\lceil\frac{\operatorname{diam}(T)}2\right\rceil\le s+2.
+```
+
+The first inequality follows by measuring all distances to any one center rather than to the closest center. If $`\operatorname{rad}(G)\le s+1`$, we are done. Otherwise $`\operatorname{rad}(G)=s+2`$, forcing $`\operatorname{diam}(T)=2s+3`$: a smaller diameter would give tree radius at most $`s+1`$.
+
+The two middle vertices of a tree diameter path then have eccentricity $`s+2`$ in $`T`$ and at most $`s+2`$ in $`G`$. As this is the radius of $`G`$, both belong to $`C`$. Every vertex is within tree distance $`s+1`$ of the nearer midpoint, so $`q\le s+1`$ here as well. The tree midpoint geometry in Lean reuses the independently audited development for [356](../356/en.md).
 
 ## 2. The extremal radius-two case
 
 Suppose the radius of $`G`$ is two and $`i(G)=k+1`$. Each maximal clique of $`H`$ is a maximal independent set of $`G`$, hence an independent dominating set. Its size is at least $`k+1`$ and at most $`k+1`$, the latter because a clique of size $`t`$ has minimum degree $`t-1`$. Thus every maximal clique of $`H`$ has size $`k+1`$.
 
-Assume $`C`$ does not dominate. Among vertices outside $`N_G[C]`$ choose $`x`$ of least degree. Set $`A=N_G(x)`$, $`P=N_H[A]`$, and $`W=V(G)\setminus P`$. No vertex in $`A`$ is central, $`x`$ belongs to $`W`$, and every member of $`W`$ is adjacent in $`G`$ to all of $`A`$. Choose $`a\in A`$ and a vertex $`z`$ at distance at least three from $`a`$. Then $`z\in P`$, and $`z`$ is adjacent in $`H`$ to every member of $`W`$: a $`G`$-edge to one of them would give a two-step route from $`a`$.
+Assume $`C`$ does not dominate. Among vertices outside $`N_G[C]`$ choose $`x`$ of least degree in $`G`$. Put $`A=N_G(x)`$, $`P=N_H[A]`$ and $`W=V(G)\setminus P`$. No vertex of $`A`$ is central. A vertex belongs to $`W`$ exactly when it is outside $`A`$ and adjacent in $`G`$ to every vertex of $`A`$. In particular $`x\in W`$.
 
-Suppose there is $`y\in N_G(z)\setminus A`$. Necessarily $`y\ne x`$, so $`xy`$ is an edge of $`H`$. Extend it to a maximal clique $`Q`$ of $`H`$. Since $`yz`$ is a $`G`$-edge, $`z\notin Q`$. We claim that every vertex of $`H[P\cup Q]`$ has degree at least $`k+1`$:
+Choose $`a\in A`$. Since $`a`$ is not central and the radius is two, some $`z`$ satisfies $`d_G(a,z)\ge3`$. Then $`az`$ is an edge of $`H`$, so $`z\in P`$. Moreover $`z`$ is adjacent in $`H`$ to every member of $`W`$: a $`G`$-edge from $`z`$ to $`w\in W`$ would give the two-step path $`a,w,z`$.
 
-1. A vertex $`u\in P\setminus A`$ has an $`H`$-neighbor in $`A`$. Extend that edge to a maximal clique, which is contained in $`P`$. This gives $`k`$ neighbors and $`x\notin P`$ gives one more.
-2. A vertex $`u\in A`$ belongs to a maximal clique inside $`P`$. Since $`u`$ is not central, choose $`b`$ at distance at least three from $`u`$ in $`G`$ and a $`G`$-neighbor $`t`$ of $`b`$. Both $`b,t`$ are $`H`$-neighbors of $`u`$ in $`P`$, and they cannot both be in that clique, since $`bt`$ is a $`G`$-edge.
-3. A vertex in $`Q\setminus P`$ has its $`k`$ clique neighbors and the additional neighbor $`z`$.
+Suppose there is $`y\in N_G(z)\setminus A`$. Because $`x\in W`$, we know $`xz`$ is not a $`G`$-edge, so $`y\ne x`$. Also $`y\notin A=N_G(x)`$, making $`xy`$ an edge of $`H`$. Extend this edge to a maximal clique $`Q`$ of $`H`$. Since $`yz`$ is a $`G`$-edge, $`z\notin Q`$.
+
+We show that the induced subgraph $`H[P\cup Q]`$ has minimum degree at least $`k+1`$. Any clique of $`H`$ meeting $`A`$ lies entirely in $`P=N_H[A]`$, since all its vertices are in the closed neighborhood of a member of $`A`$.
+
+1. If $`u\in P\setminus A`$, extend an $`H`$-edge from $`u`$ to $`A`$ to a maximal clique. This gives $`k`$ neighbors inside $`P`$. Since $`u\notin A`$ and $`x\notin P`$, the vertex $`x\in Q`$ is an additional $`H`$-neighbor.
+2. If $`u\in A`$, take a maximal clique through $`u`$, again inside $`P`$. Since $`u`$ is not central, take $`b`$ with $`d_G(u,b)\ge3`$ and a $`G`$-neighbor $`t`$ of $`b`$. Then $`d_G(u,t)\ge2`$. Thus both $`b,t`$ are $`H`$-neighbors of $`u`$ in $`P`$. They cannot both lie in the clique, since $`bt`$ is a $`G`$-edge. At least one augments its $`k`$ clique neighbors.
+3. If $`u\in Q\setminus P`$, then $`u\in W`$. Besides its $`k`$ neighbors in $`Q`$ it sees $`z\in P\setminus Q`$ in $`H`$.
 
 This contradicts degeneracy. Therefore $`N_G(z)\subseteq A`$. The vertex $`z`$ is not central and has no central neighbor, but its degree is smaller than that of $`x`$ because $`a\notin N_G(z)`$. This contradicts the choice of $`x`$. Thus $`C`$ dominates and $`q\le1`$.
 
 ## 3. The conjecture
 
-Choose a vertex $`v`$ of complement degree at most $`k`$, which exists by degeneracy. With the local notation above, adjoining $`v`$ to $`D`$ gives an independent dominating set of $`G`$, so $`i(G)+s\le |R|+1\le k+1`$. If $`s>0`$, combine this with $`q\le s+1`$. If $`s=0`$, then $`q\le2`$ because the radius is at most two. This gives the result unless $`i(G)=k+1`$ and $`q=2`$. In that case the radius is two, and Section 2 excludes $`q=2`$. Hence the inequality holds in all cases.
+Choose $`v`$ of complement degree at most $`k`$, which exists by degeneracy. In the notation of Section 1, $`R=N_H(v)`$. Since $`v`$ has no neighbor in $`R`$ in the original graph, $`D\cup\{v\}`$ is independent. It dominates $`G`$ because $`D`$ dominates $`R`$ and $`v`$ covers $`N_G[v]`$. Therefore
+
+```math
+i(G)+s\le |D|+1+|U|=|R|+1=d_H(v)+1\le k+1.
+```
+
+For $`s>0`$ we have $`q\le s+1`$, giving $`i(G)+q\le k+2`$. For $`s=0`$ we have $`q\le\operatorname{rad}(G)\le2`$ and $`i(G)\le k+1`$. The only possible violation is $`i(G)=k+1`$ and $`q=2`$. This forces radius two, where Section 2 gives $`q\le1`$. Hence all cases satisfy the conjecture.
 
 ## Prior work and verification
 
