@@ -42,3 +42,7 @@ Lean 证明将上述计数写成一个单射。固定一个 $`k`$-独立集 $`I`
 ## 验证与贡献
 
 [验证记录](VERIFICATION.md)给出原命题和两个推广的 GitHub Actions 最终编译及审计。另有一个[核对程序](lean/tools/crosscheck446.py)，对小阶图作独立精确检查；这不是证明前提。Mark Claf 提供了不交星形结构的思路和一般 $`k`$ 的推广；OpenAI 模型协助核对出处、独立复核、Lean 形式化和整理两份稿件。
+
+## 题库与文献更新（2026 年 12 月 27 日 UTC）
+
+[johnny-emp（2026 年 12 月 10 日）](https://palomar-registry.org/entry?id=PALOMAR-2026-12-10-000059&version=1)在 Palomar 登记了 #446 的另一份 Lean 证明，采用不交的支撑点与叶子组。较早的 Dubey 证明仍保留归属；本文一般 $`k`$ 的推广是独立题述。
