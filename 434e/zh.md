@@ -79,4 +79,8 @@ i(G)+s\le |D|+1+|U|=|R|+1=d_H(v)+1\le k+1.
 
 [Argon Lab](https://extremal-combinatorics-lab-650ebf.gitlab.io/) 较早列出解题主张，但其公开提纲未建立所用的关键测地层界。在此次检查的来源中，没有找到另一份与原题完全对应的完整证明；本文不主张首证。[官方定义](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/files/definitions.json)、[Lean 源码](lean/Wowii/Proofs/C434e.lean)和[验证及复现记录](VERIFICATION.md)中可查精确记号和验证范围。
 
+## 题库与文献更新（2026 年 12 月 27 日 UTC）
+
+[Ryan Bethencourt（2026 年 12 月 15 日）](https://palomar-registry.org/entry?id=PALOMAR-2026-12-15-000024&version=1)和[Luke Ivers（12 月 15 日）](https://palomar-registry.org/entry?id=PALOMAR-2026-12-15-000041&version=1)登记了同一原界的完整 Lean 证明，登记描述的证明策略有所不同。比较题述与原题的定义域及中心集合离心率约定一致；本库定理及此前发布版本保持不变。不推断优先权关系。
+
 [English](en.md) · [许可范围](../LICENSES.md)
