@@ -14,7 +14,7 @@ Let $`T`$ be a finite simple tree on at least three vertices. Let $`C`$ be its s
 |C|\mu\ \le\ 2\mu\ \le\ h+1\ \le\ \gamma_t(T).
 ```
 
-The first and last expressions are those of WOWII 356. The total-domination bound on the right is known: the earlier bound of DeLaViña, Liu, Pepper, Waller and West in terms of the eccentricity of the center set gives $`h+1`$ on trees [2, 3]. We give a direct argument for it below. The live official comment on entry 356 listed no proof at our last check; targeted literature and formalization searches did not locate an earlier exact proof of the full statement. This does not establish priority or official acceptance.
+The first and last expressions are those of WOWII 356. The total-domination bound on the right is known: the earlier bound of DeLaViña, Liu, Pepper, Waller and West in terms of the eccentricity of the center set gives $`h+1`$ on trees [2, 3]. We give a direct argument for it below. The live official comment on entry 356 listed no proof at our initial check; targeted literature and formalization searches did not locate an earlier exact proof of the full statement. This does not establish priority or official acceptance.
 
 ## Diameter lower bound
 
@@ -83,3 +83,7 @@ Mark Claf supplied the diameter-and-chain proof sketch and directed verification
 ## Literature-check update
 
 [Argon Lab](https://extremal-combinatorics-lab-650ebf.gitlab.io/) lists the same target under definition 109. Its displayed layer monotonicity is false: form a tree from three paths of edge lengths 1, 4 and 4 joined at one endpoint. There are three vertices at distance one from the nearest leaf and four at distance two. This does not refute the conjecture; the proof here does not rely on that step.
+
+## Catalogue and literature update (27 December 2026 UTC)
+
+[Ryan Bethencourt (15 December 2026)](https://palomar-registry.org/entry?id=PALOMAR-2026-12-15-000039&version=1) registered a complete Lean proof of the original conjecture with the coefficient-two diameter bound described in the registry; [Raidh Shaaz Waleed (25 December 2026)](https://palomar-registry.org/entry?id=PALOMAR-2026-12-25-000189&version=1) also registered a proof of the original statement. The external compared statements match the original tree domain and positive-distance average. The [official catalogue](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/index.html) still lists Mark Claf's December 4 submission as pending review. These registration dates are not a priority determination.
