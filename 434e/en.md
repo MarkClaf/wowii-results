@@ -79,4 +79,8 @@ For $`s>0`$ we have $`q\le s+1`$, giving $`i(G)+q\le k+2`$. For $`s=0`$ we have 
 
 [Argon Lab](https://extremal-combinatorics-lab-650ebf.gitlab.io/) lists an earlier resolution claim. Its displayed outline does not establish the key geodesic-layer bound used there. We did not locate a complete earlier matching proof in the sources checked and make no priority claim. The [official definitions](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/files/definitions.json), [Lean source](lean/Wowii/Proofs/C434e.lean), and [verification and reproduction record](VERIFICATION.md) specify the exact meanings and checks.
 
+## Catalogue and literature update (27 December 2026 UTC)
+
+[Ryan Bethencourt (15 December 2026)](https://palomar-registry.org/entry?id=PALOMAR-2026-12-15-000024&version=1) and [Luke Ivers (15 December 2026)](https://palomar-registry.org/entry?id=PALOMAR-2026-12-15-000041&version=1) registered complete Lean proofs of the same original bound, with different descriptions of the proof strategies. The exact compared statements match the original domain and center-set eccentricity convention; the archive's theorem and prior release remain unchanged. No priority relation is inferred.
+
 [中文](zh.md) · [License scope](../LICENSES.md)
