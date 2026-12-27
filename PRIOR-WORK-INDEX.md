@@ -38,3 +38,58 @@ Checked 4 December 2026 UTC. The 27 catalogue entries do not represent priority 
 - **Scope of this review:** public papers, official entries, known repository notes, and targeted searches. A missing source is not proof of originality.
 
 中文速览：27 个发布题号中，9 个原结论已有完整证明或可由已知界加简单补充推出，2 个已有其他公开反例，1 个未检得其他完整反例，13 个在本次范围内未见另一份完整可核查的原题证明，另 2 个是定义域与空最大值的分情形结果。结果重复不等于全部工作重复；逐条保留形式化、加强界和不同反例的独立贡献，且不把共用源码或统一定理重复计为新成果。
+
+## Catalogue and external-proof follow-up (27 December 2026 UTC) / 官方状态及外部证明复核
+
+The [official catalogue](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/index.html), dated 23 December 2026, lists 526 entries: 126 open, 186 proven, 214 false. For this archive's 27 entries, the catalogue has two closed counterexamples, 23 open with pending review, and two open without that flag. Pending review records receipt, not acceptance; the catalogue maintainer explicitly distinguishes her review from journal peer review. This snapshot does not change the archive's theorem statements or independent Lean receipts.
+
+官方网站日期为 2026 年 12 月 23 日，共 526 条：126 条开放、186 条证明关闭、214 条反例关闭。本库 27 条中，2 条以反例关闭、23 条开放待审、2 条开放且无待审标记。待审表示收到稿件，不代表验收；官网审核亦非期刊同行评审。本次同步不改变原命题及独立 Lean 回执。
+
+| WOWII | Official status / 官方状态 | Catalogue note / 官方记录（2026） |
+| --- | --- | --- |
+| [111](111/en.md) | Open, pending review / 开放待审 | Ji Qa, Dec 2; no linked candidate text |
+| [157](157/en.md) | Open, pending review / 开放待审 | Koyar Afrasyab, Nov 25 |
+| [182](182/en.md) | Open, pending review / 开放待审 | Mark Claf, Dec 4 |
+| [186](186/en.md) | Closed, counterexample / 反例关闭 | Mark Claf's Dec 4 counterexample, catalogue Dec 12 |
+| [235](235/en.md) | Open, pending review / 开放待审 | Jinyuan Ma, Dec 1 |
+| [241](241/en.md) | Open, pending review / 开放待审 | Mark Claf, Dec 4 |
+| [259](259/en.md) | Open, pending review / 开放待审 | Jinyuan Ma, Dec 1; no linked candidate text |
+| [260](260/en.md) | Open, pending review / 开放待审 | Jinyuan Ma, Dec 1; no linked candidate text |
+| [299](299/en.md) | Open, pending review / 开放待审 | Mark Claf, Dec 5; comment Dec 13 |
+| [304](304/en.md) | Open, pending review / 开放待审 | Ji Qa, Dec 2; non-complete graph scope; no linked candidate text |
+| [305](305/en.md) | Open, pending review / 开放待审 | Mark Claf, Dec 4; non-complete graph scope |
+| [321](321/en.md) | Open, pending review / 开放待审 | Mark Claf, Dec 4 |
+| [323](323/en.md) | Open, pending review / 开放待审 | Mark Claf, Dec 4 |
+| [324](324/en.md) | Open, pending review / 开放待审 | Mark Claf, Dec 5; comment Dec 13 |
+| [342](342/en.md) | Open, pending review / 开放待审 | Mark Claf, Dec 4 |
+| [344](344/en.md) | Open, pending review / 开放待审 | Jes Antler, Dec 3 |
+| [356](356/en.md) | Open, pending review / 开放待审 | Mark Claf, Dec 4 |
+| [369](369/en.md) | Closed, counterexample / 反例关闭 | Jiaxiang Du's 29-vertex tree, catalogue Dec 12; Dec 23 note credits Mark Claf's independent minimum-order corroboration of Argon |
+| [381](381/en.md) | Open, pending review / 开放待审 | Mark Claf, Dec 4 |
+| [392b](392b/en.md) | Open / 开放 | No new submission note in catalogue |
+| [401b](401b/en.md) | Open / 开放 | No new submission note in catalogue |
+| [432b](432b/en.md) | Open, pending review / 开放待审 | Shlok Bendkule, Dec 3 |
+| [434a](434a/en.md) | Open, pending review / 开放待审 | Mark Claf, Dec 4 |
+| [434b](434b/en.md) | Open, pending review / 开放待审 | Mark Claf, Dec 4 |
+| [434d](434d/en.md) | Open, pending review / 开放待审 | Mark Claf, Dec 5; comment Dec 13 |
+| [434e](434e/en.md) | Open, pending review / 开放待审 | Mark Claf, Dec 5; comment Dec 13 |
+| [446](446/en.md) | Open, pending review / 开放待审 | Mark Claf, Dec 4; prior Dubey proof and general-k contribution noted |
+
+### Later registered external proofs / 后续登记的外部证明
+
+The following records were opened in the [Palomar Registry](https://palomar-registry.org/) and report successful comparator and three-kernel checks for the recorded targets. Their pinned challenge statements were examined for the four newly overlapping conjectures. They establish additional complete registered proofs, not a finding that the present archive's proofs depended on them, nor a determination of priority. The registration date is distinct from a proof's first public appearance.
+
+以下登记页已实际打开，记载了对所列题述的比较器及三个内核验证成功；新增重复的四道题亦核对了固定版本题述。它们是其他已登记完整证明，并不说明本库证明依赖这些成果，也不决定优先权；登记日期不等同于首次公开日期。
+
+| WOWII | External record (registration date) / 外部登记日期及来源 |
+| --- | --- |
+| 111 | Luke Ivers, [15 Dec](https://palomar-registry.org/entry?id=PALOMAR-2026-12-15-000041&version=1); Raidh Shaaz Waleed, [25 Dec](https://palomar-registry.org/entry?id=PALOMAR-2026-12-25-000189&version=1) |
+| 157 | Isabella Yin, Amelia Geng, Youming Liu, [20 Dec](https://palomar-registry.org/entry?id=PALOMAR-2026-12-20-000163&version=1); Raidh Shaaz Waleed, [25 Dec](https://palomar-registry.org/entry?id=PALOMAR-2026-12-25-000189&version=1). Earlier Afrasyab proof remains credited. |
+| 356 | Ryan Bethencourt, [15 Dec](https://palomar-registry.org/entry?id=PALOMAR-2026-12-15-000039&version=1); Raidh Shaaz Waleed, [25 Dec](https://palomar-registry.org/entry?id=PALOMAR-2026-12-25-000189&version=1) |
+| 434d | Ryan Bethencourt, [14 Dec](https://palomar-registry.org/entry?id=PALOMAR-2026-12-14-000066&version=1); Luke Ivers, [15 Dec](https://palomar-registry.org/entry?id=PALOMAR-2026-12-15-000041&version=1); Yahya Baher Al-Askary, [16 Dec](https://palomar-registry.org/entry?id=PALOMAR-2026-12-16-000038&version=1) |
+| 434e | Ryan Bethencourt, [15 Dec](https://palomar-registry.org/entry?id=PALOMAR-2026-12-15-000024&version=1); Luke Ivers, [15 Dec](https://palomar-registry.org/entry?id=PALOMAR-2026-12-15-000041&version=1) |
+| 446 | johnny-emp, [10 Dec](https://palomar-registry.org/entry?id=PALOMAR-2026-12-10-000059&version=1); earlier Dubey proof remains credited. |
+
+Current archive summary: 9 without another complete proof located in the inspected sources (182, 259, 260, 299, 321, 323, 324, 434a, 434b); 4 with additional complete external proofs registered after v1.1.1 (111, 356, 434d, 434e); 9 with earlier complete proofs or known bounds; 1 without another complete matching counterexample; 2 with previously reported counterexamples; 2 scope analyses. The 4 December review above remains a dated historical record. Catalogue-only candidate claims without an accessible full proof do not justify changing the result-level classification. This targeted follow-up is not an exhaustive literature survey.
+
+当前统计：9 道题在所核来源内仍未找到其他完整证明；4 道题在 v1.1.1 后有其他完整形式化登记；9 道已有证明或已知界；1 道未检得其他完整对应反例；2 道已有其他反例；2 道定义域分析。保留上文 12 月 4 日历史审查记录。仅有待审声明、而无可核查完整文本的，不改变成果分类。本次为定向复查，非穷尽所有文献。
