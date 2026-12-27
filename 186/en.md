@@ -59,6 +59,10 @@ A smaller connected dominating set would extend to one of size three by repeated
 
 The [Lean package](lean/) verifies the exact distances and center using bounded searches justified by walk lemmas, the bipartite number via the odd-cycle and coloring certificates, and the leaf number via the displayed tree and the exclusion of connected dominating sets of size at most three. The [verification record](VERIFICATION.md) gives the exact original target, full build, transitive axiom audit, and reproduction commands.
 
-A separate [small-order scan](lean/experiments/small-order.cpp) found no counterexample among 1,893,731 labeled connected graphs of orders 2 through 7 under the same convention. This computational observation is not part of the Lean theorem. An earlier [co-Petersen audit](https://github.com/Kuberwastaken/c5-k4/blob/main/results/expansion/wowii_186_status_audit.md) rejected its candidate after correcting the meaning of set eccentricity. We found no matching complete earlier refutation in the sources checked; no priority or official endorsement is claimed.
+A separate [small-order scan](lean/experiments/small-order.cpp) found no counterexample among 1,893,731 labeled connected graphs of orders 2 through 7 under the same convention. This computational observation is not part of the Lean theorem. An earlier [co-Petersen audit](https://github.com/Kuberwastaken/c5-k4/blob/main/results/expansion/wowii_186_status_audit.md) rejected its candidate after correcting the meaning of set eccentricity. We found no matching complete earlier refutation in the sources checked; no priority is claimed.
+
+## Catalogue and literature update (27 December 2026 UTC)
+
+The [official catalogue](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/index.html) closed #186 as a counterexample on 12 December 2026, explicitly recording Mark Claf's 4 December submission and the values in this witness. This is catalogue recognition, not journal peer review or a priority certificate.
 
 [中文](zh.md) · [Official catalogue and definitions](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/index.html) · [License scope](../LICENSES.md)
