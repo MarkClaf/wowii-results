@@ -19,7 +19,13 @@ GROUPS = {
     "no_other_complete_proof_located": (
         "No other complete proof located",
         "No other complete proof of the exact statement was found in the sources checked. "
-        "This is not a claim of priority.",
+        "Some submissions remain pending review. This is not a claim of priority.",
+    ),
+    "later_registered_external_proof": (
+        "Additional complete external proofs registered after v1.1.1",
+        "The external registry now contains independently checkable formal proofs of these same targets. "
+        "Registration dates do not establish when the arguments were first discovered; "
+        "the archive\'s original contributions remain unchanged.",
     ),
     "known_proof_or_prior_bound": (
         "Known proofs or results from prior bounds",
@@ -90,7 +96,7 @@ def render(rows):
                 description, "",
                 " · ".join(f"[#{value}]({value}/en.md)" for value in ids) or "No entries yet.",
                 "", "</details>", ""]
-    out += ["[Full results table](#results) · [Prior-work audit](PRIOR-WORK-INDEX.md) "
+    out += ["[Full results table](#results) · [Prior-work and official-status audit](PRIOR-WORK-INDEX.md) "
             "· [Public Lean verification](#public-lean-verification)", "", END]
     return "\n".join(out)
 
