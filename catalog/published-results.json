@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "results": {
-    "111": "no_other_complete_proof_located",
+    "111": "later_registered_external_proof",
     "157": "known_proof_or_prior_bound",
     "182": "no_other_complete_proof_located",
     "186": "no_other_complete_counterexample_located",
@@ -17,7 +17,7 @@
     "324": "no_other_complete_proof_located",
     "342": "known_proof_or_prior_bound",
     "344": "known_proof_or_prior_bound",
-    "356": "no_other_complete_proof_located",
+    "356": "later_registered_external_proof",
     "369": "known_counterexample",
     "381": "known_proof_or_prior_bound",
     "446": "known_proof_or_prior_bound",
@@ -26,7 +26,7 @@
     "432b": "known_proof_or_prior_bound",
     "434a": "no_other_complete_proof_located",
     "434b": "no_other_complete_proof_located",
-    "434d": "no_other_complete_proof_located",
-    "434e": "no_other_complete_proof_located"
+    "434d": "later_registered_external_proof",
+    "434e": "later_registered_external_proof"
   }
 }
