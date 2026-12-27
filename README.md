@@ -12,11 +12,20 @@ See the [prior-work and overlap audit](PRIOR-WORK-INDEX.md) for earlier proofs, 
 Expand a category to find a conjecture by number. Each number opens its English write-up.
 
 <details>
-<summary><strong>No other complete proof located</strong> (13)</summary>
+<summary><strong>No other complete proof located</strong> (9)</summary>
 
-No other complete proof of the exact statement was found in the sources checked. This is not a claim of priority.
+No other complete proof of the exact statement was found in the sources checked, including the 27 December 2026 UTC catalogue and registry follow-up. Some submissions remain pending review. This is not a claim of priority.
 
-[#111](111/en.md) · [#182](182/en.md) · [#259](259/en.md) · [#260](260/en.md) · [#299](299/en.md) · [#321](321/en.md) · [#323](323/en.md) · [#324](324/en.md) · [#356](356/en.md) · [#434a](434a/en.md) · [#434b](434b/en.md) · [#434d](434d/en.md) · [#434e](434e/en.md)
+[#182](182/en.md) · [#259](259/en.md) · [#260](260/en.md) · [#299](299/en.md) · [#321](321/en.md) · [#323](323/en.md) · [#324](324/en.md) · [#434a](434a/en.md) · [#434b](434b/en.md)
+
+</details>
+
+<details>
+<summary><strong>Additional complete external proofs registered after v1.1.1</strong> (4)</summary>
+
+The external registry now contains independently checkable formal proofs of these same targets. Registration dates do not establish when the arguments were first discovered; the archive's original contributions remain unchanged.
+
+[#111](111/en.md) · [#356](356/en.md) · [#434d](434d/en.md) · [#434e](434e/en.md)
 
 </details>
 
@@ -56,7 +65,9 @@ Results that depend on how a boundary case or a special convention is handled.
 
 </details>
 
-[Full results table](#results) · [Prior-work audit](PRIOR-WORK-INDEX.md) · [Public Lean verification](#public-lean-verification)
+[Full results table](#results) · [Prior-work and official-status audit](PRIOR-WORK-INDEX.md) · [Public Lean verification](#public-lean-verification)
+
+Official catalogue snapshot (23 December 2026, checked 27 December UTC): two of these 27 entries are closed as counterexamples, 23 are open pending review, and two are open without a pending-review flag. These statuses are separate from the archive's Lean checks.
 
 <!-- research-progress:end -->
 

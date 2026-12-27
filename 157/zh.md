@@ -66,3 +66,7 @@ Lean 中的生成树引理用一个开关选择两种保边构造。关闭时只
 
 1. E. DeLaVina，[《Written on the Wall II: Conjectures of Graffiti.pc》第 157 号](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/index.html)，休斯敦大学市中心分校。
 2. D. J. Kleitman 与 D. B. West，[“Spanning Trees with Many Leaves”](https://doi.org/10.1137/0404010)，*SIAM Journal on Discrete Mathematics* 4 (1991)，99–106。
+
+## 题库与文献更新（2026 年 12 月 27 日 UTC）
+
+[Isabella Yin、Amelia Geng 与 Youming Liu（2026 年 12 月 20 日）](https://palomar-registry.org/entry?id=PALOMAR-2026-12-20-000163&version=1)以及[Raidh Shaaz Waleed（12 月 25 日）](https://palomar-registry.org/entry?id=PALOMAR-2026-12-25-000189&version=1)在 Palomar 登记了原猜想的其他 Lean 证明。这不改变对较早 Afrasyab 证明的归属，也不扩大本库 Lean 包对加强结论的验证范围。

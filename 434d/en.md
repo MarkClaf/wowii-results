@@ -47,6 +47,10 @@ The first bound is sharp on the path $`P_5`$, numbered in path order. Only its t
 
 ## Prior work and verification
 
-[Argon Lab](https://extremal-combinatorics-lab-650ebf.gitlab.io/) previously listed this conjecture as resolved. Its reported route restricts an independent dominating set to individual closed-neighborhood components; such a restriction need not dominate the component. The proof here instead counts endpoints in a degeneracy order. We found no other complete proof in the sources checked and do not assert priority.
+[Argon Lab](https://extremal-combinatorics-lab-650ebf.gitlab.io/) previously listed this conjecture as resolved. Its reported route restricts an independent dominating set to individual closed-neighborhood components; such a restriction need not dominate the component. The proof here instead counts endpoints in a degeneracy order. At the initial literature check we found no other complete proof and do not assert priority.
 
 Mark Claf supplied the packing argument. AI assistance was used for review, Lean formalization, and the bilingual write-up. The [Lean source](lean/Wowii/Proofs/C434d.lean) and [verification record](VERIFICATION.md) cover the exact conjecture and both strengthened statements.
+
+## Catalogue and literature update (27 December 2026 UTC)
+
+[Ryan Bethencourt (14 December 2026)](https://palomar-registry.org/entry?id=PALOMAR-2026-12-14-000066&version=1), [Luke Ivers (15 December 2026)](https://palomar-registry.org/entry?id=PALOMAR-2026-12-15-000041&version=1), and [Yahya Baher Al-Askary (16 December 2026)](https://palomar-registry.org/entry?id=PALOMAR-2026-12-16-000038&version=1) registered complete Lean proofs of the original independent-domination bound. Ivers's registry description also identifies a stronger four-distance packing result. We record the overlap without assuming identical proofs or a priority relation.

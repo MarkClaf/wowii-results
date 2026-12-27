@@ -70,3 +70,7 @@ For any integer $`a\ge2`$, take an edge and $`a-1`$ triangles sharing only one v
 The [Lean replay package](lean/) checks the official ceiling bound, the stronger bound, and the equality construction as three separate declarations. See the [verification record](VERIFICATION.md) for the exact source fingerprints and final compiler audit.
 
 Mark Claf supplied the main paper argument. OpenAI assistants helped independently review it, find the equality construction, implement and audit the Lean formalization, and prepare this write-up. No claim of official acceptance or priority is made.
+
+## Catalogue and literature update (27 December 2026 UTC)
+
+[Luke Ivers (15 December 2026)](https://palomar-registry.org/entry?id=PALOMAR-2026-12-15-000041&version=1) and [Raidh Shaaz Waleed (25 December 2026)](https://palomar-registry.org/entry?id=PALOMAR-2026-12-25-000189&version=1) subsequently registered complete Lean proofs of the original ceiling inequality in Palomar. Both pinned targets agree with the original statement; this updates the earlier literature search without changing the stronger bound and equality construction here or determining priority. The [official catalogue](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/index.html) remains open pending review and records Ji Qa's December 2 candidate (no linked full proof).

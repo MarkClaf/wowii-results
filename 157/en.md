@@ -66,3 +66,7 @@ The [verification record](VERIFICATION.md) gives the final GitHub Actions audit,
 
 1. E. DeLaVina, [*Written on the Wall II: Conjectures of Graffiti.pc*, conjecture 157](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/index.html), University of Houston–Downtown.
 2. D. J. Kleitman and D. B. West, [“Spanning Trees with Many Leaves,”](https://doi.org/10.1137/0404010) *SIAM Journal on Discrete Mathematics* 4 (1991), 99–106.
+
+## Catalogue and literature update (27 December 2026 UTC)
+
+[Isabella Yin, Amelia Geng and Youming Liu (20 December 2026)](https://palomar-registry.org/entry?id=PALOMAR-2026-12-20-000163&version=1) and [Raidh Shaaz Waleed (25 December 2026)](https://palomar-registry.org/entry?id=PALOMAR-2026-12-25-000189&version=1) registered additional Lean proofs of the original conjecture in Palomar. These later registrations do not supersede the earlier Afrasyab credit or imply that the sharper results here have been independently checked in this repository's Lean package.

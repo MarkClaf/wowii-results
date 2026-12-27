@@ -70,3 +70,7 @@ am\ge (a-1)n-(t-a+1).
 [Lean 复现包](lean/)分别核验原猜想、加强界和对每个独立数的取等构造。[验证记录](VERIFICATION.md)给出准确的源文件指纹与最终编译审计。
 
 Mark Claf 提供主要纸笔论证；OpenAI 助手协助独立复核、寻找取等构造、实现并审核 Lean 证明，以及整理本文。不主张官方已收录或优先权。
+
+## 题库与文献更新（2026 年 12 月 27 日 UTC）
+
+[Luke Ivers（2026 年 12 月 15 日）](https://palomar-registry.org/entry?id=PALOMAR-2026-12-15-000041&version=1)及[Raidh Shaaz Waleed（12 月 25 日）](https://palomar-registry.org/entry?id=PALOMAR-2026-12-25-000189&version=1)后来在 Palomar 登记了原向上取整不等式的完整 Lean 证明，固定版本题述与原题一致。这更新了早期文献检索，不改变本文加强界及取等构造，也不决定优先权。[官方题库](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/index.html)仍为开放待审，记录了 Ji Qa 12 月 2 日的候选证明（未链接完整文本）。

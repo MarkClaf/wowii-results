@@ -14,7 +14,7 @@
 |C|\mu\ \le\ 2\mu\ \le\ h+1\ \le\ \gamma_t(T).
 ```
 
-比较最左与最右两项即得第 356 号猜想。右侧全支配数下界已有先行工作：DeLaViña、Liu、Pepper、Waller 与 West 给出了以中心集合离心率表述的下界 [2, 3]，用于树时恰为 $`h+1`$。本文也给出该下界的直接证明。最后一次核对时，官方第 356 条评论未列出证明；定向文献及形式化检索未找到同一完整结论的先行证明，但这不确立首证或官方采纳。
+比较最左与最右两项即得第 356 号猜想。右侧全支配数下界已有先行工作：DeLaViña、Liu、Pepper、Waller 与 West 给出了以中心集合离心率表述的下界 [2, 3]，用于树时恰为 $`h+1`$。本文也给出该下界的直接证明。初次核对时，官方第 356 条评论未列出证明；定向文献及形式化检索未找到同一完整结论的先行证明，但这不确立首证或官方采纳。
 
 ## 全支配数的直径下界
 
@@ -83,3 +83,7 @@ Mark Claf 提供了直径与路径分解的证明提纲，并确定验证和发�
 ## 查重补记
 
 [Argon Lab](https://extremal-combinatorics-lab-650ebf.gitlab.io/)按定义 109 也列出了该结论，但所写的距叶分层单调性不成立：把长度为 1、4、4 的三条路径接在同一个端点，到最近叶子距离为 1 的有三个顶点、距离为 2 的反有四个。这不是原猜想的反例，本文证明也不依赖这一步。
+
+## 题库与文献更新（2026 年 12 月 27 日 UTC）
+
+[Ryan Bethencourt（2026 年 12 月 15 日）](https://palomar-registry.org/entry?id=PALOMAR-2026-12-15-000039&version=1)登记了原猜想的完整 Lean 证明，登记说明也包含系数二的直径界；[Raidh Shaaz Waleed（12 月 25 日）](https://palomar-registry.org/entry?id=PALOMAR-2026-12-25-000189&version=1)亦登记了原命题的证明。外部比较的题述与原题的树域及正距离平均一致。[官方题库](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/index.html)仍把 Mark Claf 12 月 4 日的提交列为待审。登记日期不决定优先权。

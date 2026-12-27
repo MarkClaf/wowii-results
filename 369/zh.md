@@ -56,3 +56,7 @@ n=\sum_{v\in D}\deg(v)=\sum_{u\in V(T)}|N_T(u)\cap D|.
 ## 先行工作与分工
 
 [Argon Lab](https://extremal-combinatorics-lab-650ebf.gitlab.io/) 先公开过另一棵 29 顶点毛毛虫树，也报告了同一最小阶。那棵树有 19 片叶子，本文缩减版有 20 片；本文提供独立度序列证书，不主张优先权。31 顶点构造由 Mark Claf 提供，受 Pepper 和 Waller 对相关第 368 号反例的启发。AI 协助复算、缩减、构造最小性证书、形式化与整理。[审计记录](VERIFICATION.md)列明 Lean 检查的三项声明。
+
+## 题库与文献更新（2026 年 12 月 27 日 UTC）
+
+[官方题库](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/index.html)于 2026 年 12 月 12 日将 #369 标为反例关闭，记录了 Jiaxiang Du 的 29 顶点树。12 月 23 日更新也记载 Mark Claf 对 Gemini 4 Argon 此前公布最小阶结果的独立计算辅助复核，并引用本文。最小阶论证仍是独立计算证书，不计作 Lean 目标或优先权声明。
