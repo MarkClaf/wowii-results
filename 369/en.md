@@ -56,3 +56,7 @@ The last sum has $`n`$ positive integer terms, so each is one. In particular eve
 ## Prior work and credit
 
 [Argon Lab](https://extremal-combinatorics-lab-650ebf.gitlab.io/) publicly reported a different 29-vertex caterpillar and the same minimum-order conclusion. Its tree has 19 leaves; the reduced tree above has 20. We give an independent degree-sequence certificate, not a priority claim. Mark Claf proposed the 31-vertex construction, inspired by Pepper and Waller's counterexample to the related #368. AI assisted in checking the proofs, finding the reduction, constructing the certificate, and formalizing and preparing this note. The [audit record](VERIFICATION.md) describes exactly which claims Lean checked.
+
+## Catalogue and literature update (27 December 2026 UTC)
+
+The [official catalogue](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/index.html) closed #369 as a counterexample on 12 December 2026, recording Jiaxiang Du's 29-vertex tree. Its 23 December update also credits Mark Claf's independent computer-assisted minimum-order corroboration of Gemini 4 Argon's previously reported result, citing this write-up. The minimum-order argument remains a separate computational certificate, not a Lean target or a claim of priority.
