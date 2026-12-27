@@ -42,3 +42,7 @@ For every positive $`k`$, take a star $`K_{1,r}`$ with $`r\ge\max(k,3)`$. Its ce
 ## Verification and contributions
 
 The [verification record](VERIFICATION.md) gives the final GitHub Actions build and audit for the exact original statement and both general-domain formulations. An optional [checker](lean/tools/crosscheck446.py) verifies small graphs independently; it is not part of the proofs above. Mark Claf provided the disjoint-star sketch and general-$`k`$ extension. OpenAI models assisted with source comparison, independent mathematical review, formalization and preparation of the English and Chinese notes.
+
+## Catalogue and literature update (27 December 2026 UTC)
+
+[johnny-emp (10 December 2026)](https://palomar-registry.org/entry?id=PALOMAR-2026-12-10-000059&version=1) registered an additional Lean proof of #446 in Palomar using disjoint support-leaf groups. The earlier Dubey result remains credited; the general-$`k`$ extensions in this note are separate statements.
