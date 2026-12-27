@@ -59,6 +59,10 @@ N_G(2)=\{3,5,6\},\quad N_G(4)=\{0,1,6\},\quad N_G(6)=\{0,2,4\}.
 
 [Lean 包](lean/)用具有路径引理支持的有界搜索核验精确距离和中心；利用奇圈及染色证书核验二分数；利用给出的生成树及对至多三个顶点的连通支配集的排除核验最大叶数。[验证记录](VERIFICATION.md)列出精确原题、完整构建、公理依赖审计及复现命令。
 
-另一个独立的[小阶穷举程序](lean/experiments/small-order.cpp)按同一约定检查了 2 至 7 阶共 1,893,731 张带标号的连通图，没有找到反例。该计算观察不属于 Lean 定理。较早的[补 Petersen 图审计](https://github.com/Kuberwastaken/c5-k4/blob/main/results/expansion/wowii_186_status_audit.md)在更正集合离心率定义后否定了自己的候选。此次检查没有找到对应的更早完整反例，不主张优先权，也不表示官方已认定。
+另一个独立的[小阶穷举程序](lean/experiments/small-order.cpp)按同一约定检查了 2 至 7 阶共 1,893,731 张带标号的连通图，没有找到反例。该计算观察不属于 Lean 定理。较早的[补 Petersen 图审计](https://github.com/Kuberwastaken/c5-k4/blob/main/results/expansion/wowii_186_status_audit.md)在更正集合离心率定义后否定了自己的候选。此次检查没有找到对应的更早完整反例，不主张优先权。
+
+## 题库与文献更新（2026 年 12 月 27 日 UTC）
+
+[官方题库](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/index.html)于 2026 年 12 月 12 日将 #186 标为反例关闭，明确记录 Mark Claf 12 月 4 日提交的反例及其参数值。这是题库认可，不等同于期刊同行评审或优先权证明。
 
 [English](en.md) · [官方题库与定义](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/index.html) · [许可范围](../LICENSES.md)
