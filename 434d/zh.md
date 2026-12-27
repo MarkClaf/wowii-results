@@ -47,6 +47,10 @@ $`G[N_G[X]]`$ 的每个分量都与 $`X`$ 相交，因为闭邻域中不在 $`X`
 
 ## 先行工作与验证
 
-[Argon Lab](https://extremal-combinatorics-lab-650ebf.gitlab.io/) 曾列出解答声明。其公开论证将独立支配集限制在单个闭邻域分量内，但限制后的集合未必支配该分量。本文改用补图退化度排序来计数。我们没有在所查资料中找到另一份覆盖原命题的完整证明，不主张优先权。
+[Argon Lab](https://extremal-combinatorics-lab-650ebf.gitlab.io/) 曾列出解答声明。其公开论证将独立支配集限制在单个闭邻域分量内，但限制后的集合未必支配该分量。本文改用补图退化度排序来计数。初次查重时，我们没有在所查资料中找到另一份覆盖原命题的完整证明，不主张优先权。
 
 四距离装填证明由 Mark Claf 提供，证明复核、Lean 形式化及中英文稿件整理使用了 AI 辅助。[Lean 源码](lean/Wowii/Proofs/C434d.lean)和[验证记录](VERIFICATION.md)分别覆盖原命题与两个加强结论。
+
+## 题库与文献更新（2026 年 12 月 27 日 UTC）
+
+[Ryan Bethencourt（2026 年 12 月 14 日）](https://palomar-registry.org/entry?id=PALOMAR-2026-12-14-000066&version=1)、[Luke Ivers（12 月 15 日）](https://palomar-registry.org/entry?id=PALOMAR-2026-12-15-000041&version=1)和[Yahya Baher Al-Askary（12 月 16 日）](https://palomar-registry.org/entry?id=PALOMAR-2026-12-16-000038&version=1)登记了原独立支配界的完整 Lean 证明。Ivers 的登记说明还指出四距离装填的加强结论。记录这一重合，但不推断证明完全相同或优先权关系。
